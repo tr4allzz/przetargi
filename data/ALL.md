@@ -13,7 +13,7 @@
 
 #### [OnPack – Zadanie 1: Projektowanie konstrukcyjne, prototypowanie, badania i walidacja oraz doradztwo technologiczno-mate…](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/298586)
 
-**Onpack sp. z o.o.** · PL · termin ofert: **04.12.2026 23:59** (**za 6 dni**) · score 5.0
+**Onpack sp. z o.o.** · PL · termin ofert: **04.12.2026 23:59** (**za 5 dni**) · score 5.0
 
 - <sub>dopasowania: validation, LIMS/MES/CDS · źródło: bk · publikacja 27.11.2026</sub>
 
@@ -48,8 +48,8 @@
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
-| [Apotheker / Naturwissenschaftler (m/w/d) im Bereich Qualitätskontrolle](https://www.freelancermap.de/projekt/apotheker-naturwissenschaftler-m-w-d-im-bereich-qualitaetskontrolle) | Peak One GmbH | kontrakt · Göttingen | start: ab sofort · 12 mies. | 27.11.2026 |
 | [SME Validation/Process expert (3 Positionen vakant)](https://www.freelancermap.de/projekt/sme-validation-process-expert-3-positionen-vakant) | Peak One GmbH | kontrakt · Göttingen | start: ab sofort · 6 mies. | 27.11.2026 |
+| [Apotheker / Naturwissenschaftler (m/w/d) im Bereich Qualitätskontrolle](https://www.freelancermap.de/projekt/apotheker-naturwissenschaftler-m-w-d-im-bereich-qualitaetskontrolle) | Peak One GmbH | kontrakt · Göttingen | start: ab sofort · 12 mies. | 27.11.2026 |
 | [Ingenieur für Pharma Anlagen, Medienversorgung und Infrastruktur](https://www.freelancermap.de/projekt/ingenieur-fuer-pharma-anlagen-medienversorgung-und-infrastruktur) | Peak One GmbH | kontrakt · Göttingen | start: ab sofort · 6 mies. | 27.11.2026 |
 | [Senior SAP Program Director / IT Project Director – Warehouse Transfo…](https://www.freelancermap.de/projekt/senior-sap-program-director-it-project-director-warehouse-transformation-pharmabranche-m-w-d) | Tenth Revolution Group | kontrakt · Brandenburg, 100% remote | start: ab sofort · 4 mies. | 26.11.2026 |
 | [AWS Data Engineer / Data Pipeline](https://www.freelancermap.de/projekt/aws-data-engineer-data-pipeline) | Akkodis Germany Tech Freelanc… | kontrakt · frankfurt, remote 20% | 12 mies. | 25.11.2026 |
