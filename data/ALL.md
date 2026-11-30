@@ -1,11 +1,11 @@
 # Wszystkie trafienia — baza
 
 > **W skrócie**
-> - Otwarte przetargi: **1** — najbliższy termin: **04.12.2026 23:59** (Onpack sp. z o.o.)
+> - Otwarte przetargi: **2** — najbliższy termin: **04.12.2026 23:59** (Onpack sp. z o.o.)
 > - Trafne zlecenia freelance: **18** (z ostatnich 7 dni: **4**)
 > - Wyniki CSV do wyceny: **5** · czeka na wynik: **8**
 
-<sub>Otwarte: **1** · zlecenia freelance: **34** · zamknięte CSV: **13**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
+<sub>Otwarte: **2** · zlecenia freelance: **36** · zamknięte CSV: **13**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
 
 ## 1. Otwarte przetargi
 
@@ -13,9 +13,17 @@
 
 #### [OnPack – Zadanie 1: Projektowanie konstrukcyjne, prototypowanie, badania i walidacja oraz doradztwo technologiczno-mate…](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/298586)
 
-**Onpack sp. z o.o.** · PL · termin ofert: **04.12.2026 23:59** (**za 5 dni**) · score 5.0
+**Onpack sp. z o.o.** · PL · termin ofert: **04.12.2026 23:59** (**za 4 dni**) · score 5.0
 
 - <sub>dopasowania: validation, LIMS/MES/CDS · źródło: bk · publikacja 27.11.2026</sub>
+
+### Systemy z walidacją (1)
+
+#### [Subskrypcja specjalistycznego oprogramowania MES do symulacji procesu spawania i deformacji spawalniczych](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/299514)
+
+**Polmotors Sp. z o.o.** · PL · termin ofert: **08.12.2026 23:59** (**za 8 dni**) · score 4.0
+
+- <sub>dopasowania: validation, LIMS/MES/CDS · źródło: bk · publikacja 30.11.2026</sub>
 
 ## 2. Zlecenia freelance (ostatnie 45 dni)
 
@@ -44,10 +52,12 @@
 | [Freelancer Qualification / CSV Specialist (gn) – GMP / Pharma](https://www.freelancermap.de/projekt/freelancer-qualification-csv-specialist-gn-gmp-pharma) | ageneo Life Science Experts I… | kontrakt · Bremen | start: ab sofort · 12 mies. | 29.10.2026 |
 | [Scrum Master (m/f/x) with LIMS](https://www.freelancermap.de/projekt/scrum-master-m-f-x-with-lims) | Rezolve AI Limited | kontrakt · Frankfurt, 100% remote | 6 mies. | 22.10.2026 |
 
-<details><summary>Słabiej dopasowane (16)</summary>
+<details><summary>Słabiej dopasowane (18)</summary>
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
+| [Senior Business Central Consultant (On-Premise zu SaaS, PoC)](https://www.freelancermap.de/projekt/senior-business-central-consultant-on-premise-zu-saas-poc) | — | kontrakt · berlin, 100% remote | start: asap | 30.11.2026 |
+| [SAP EHS / Sustainability Consultant](https://www.freelancermap.de/projekt/sap-ehs-sustainability-consultant) | Masentó GmbH | kontrakt · Munich, remote 80% | 12 mies. | 29.11.2026 |
 | [SME Validation/Process expert (3 Positionen vakant)](https://www.freelancermap.de/projekt/sme-validation-process-expert-3-positionen-vakant) | Peak One GmbH | kontrakt · Göttingen | start: ab sofort · 6 mies. | 27.11.2026 |
 | [Apotheker / Naturwissenschaftler (m/w/d) im Bereich Qualitätskontrolle](https://www.freelancermap.de/projekt/apotheker-naturwissenschaftler-m-w-d-im-bereich-qualitaetskontrolle) | Peak One GmbH | kontrakt · Göttingen | start: ab sofort · 12 mies. | 27.11.2026 |
 | [Ingenieur für Pharma Anlagen, Medienversorgung und Infrastruktur](https://www.freelancermap.de/projekt/ingenieur-fuer-pharma-anlagen-medienversorgung-und-infrastruktur) | Peak One GmbH | kontrakt · Göttingen | start: ab sofort · 6 mies. | 27.11.2026 |
@@ -217,8 +227,8 @@
 
 | Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
 |---|---:|---:|---:|---:|---:|---:|
-| DE | · | 34 | 4 | 9 | 7 | **54** |
-| PL | 1 | · | 5 | 3 | 4 | **13** |
+| DE | · | 36 | 4 | 9 | 7 | **56** |
+| PL | 2 | · | 5 | 3 | 4 | **14** |
 | CH | · | · | 1 | 2 | 1 | **4** |
 | BE | · | · | · | 1 | 2 | **3** |
 | BG | · | · | · | 2 | · | **2** |
