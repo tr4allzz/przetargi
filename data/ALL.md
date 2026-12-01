@@ -2,10 +2,10 @@
 
 > **W skrócie**
 > - Otwarte przetargi: **2** — najbliższy termin: **04.12.2026 23:59** (Onpack sp. z o.o.)
-> - Trafne zlecenia freelance: **18** (z ostatnich 7 dni: **4**)
+> - Trafne zlecenia freelance: **18** (z ostatnich 7 dni: **2**)
 > - Wyniki CSV do wyceny: **5** · czeka na wynik: **8**
 
-<sub>Otwarte: **2** · zlecenia freelance: **36** · zamknięte CSV: **13**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
+<sub>Otwarte: **2** · zlecenia freelance: **38** · zamknięte CSV: **13**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
 
 ## 1. Otwarte przetargi
 
@@ -13,7 +13,7 @@
 
 #### [OnPack – Zadanie 1: Projektowanie konstrukcyjne, prototypowanie, badania i walidacja oraz doradztwo technologiczno-mate…](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/298586)
 
-**Onpack sp. z o.o.** · PL · termin ofert: **04.12.2026 23:59** (**za 4 dni**) · score 5.0
+**Onpack sp. z o.o.** · PL · termin ofert: **04.12.2026 23:59** (**za 3 dni**) · score 5.0
 
 - <sub>dopasowania: validation, LIMS/MES/CDS · źródło: bk · publikacja 27.11.2026</sub>
 
@@ -21,7 +21,7 @@
 
 #### [Subskrypcja specjalistycznego oprogramowania MES do symulacji procesu spawania i deformacji spawalniczych](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/299514)
 
-**Polmotors Sp. z o.o.** · PL · termin ofert: **08.12.2026 23:59** (**za 8 dni**) · score 4.0
+**Polmotors Sp. z o.o.** · PL · termin ofert: **08.12.2026 23:59** (**za 7 dni**) · score 4.0
 
 - <sub>dopasowania: validation, LIMS/MES/CDS · źródło: bk · publikacja 30.11.2026</sub>
 
@@ -52,10 +52,12 @@
 | [Freelancer Qualification / CSV Specialist (gn) – GMP / Pharma](https://www.freelancermap.de/projekt/freelancer-qualification-csv-specialist-gn-gmp-pharma) | ageneo Life Science Experts I… | kontrakt · Bremen | start: ab sofort · 12 mies. | 29.10.2026 |
 | [Scrum Master (m/f/x) with LIMS](https://www.freelancermap.de/projekt/scrum-master-m-f-x-with-lims) | Rezolve AI Limited | kontrakt · Frankfurt, 100% remote | 6 mies. | 22.10.2026 |
 
-<details><summary>Słabiej dopasowane (18)</summary>
+<details><summary>Słabiej dopasowane (20)</summary>
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
+| [Technischer Projektmanager Qualifizierung (Freelance)](https://www.freelancermap.de/projekt/technischer-projektmanager-qualifizierung-freelance) | NEO - Professional Solutions … | kontrakt · Köln | 12 mies. | 01.12.2026 |
+| [Chemielaborant / Laboratory Application Specialist – Metrohm tiamo / …](https://www.freelancermap.de/projekt/chemielaborant-laboratory-application-specialist-metrohm-tiamo-omnis-m-w-d) | Effection Network | kontrakt · darmstadt, remote 40% | 12 mies. | 01.12.2026 |
 | [Senior Business Central Consultant (On-Premise zu SaaS, PoC)](https://www.freelancermap.de/projekt/senior-business-central-consultant-on-premise-zu-saas-poc) | — | kontrakt · berlin, 100% remote | start: asap | 30.11.2026 |
 | [SAP EHS / Sustainability Consultant](https://www.freelancermap.de/projekt/sap-ehs-sustainability-consultant) | Masentó GmbH | kontrakt · Munich, remote 80% | 12 mies. | 29.11.2026 |
 | [SME Validation/Process expert (3 Positionen vakant)](https://www.freelancermap.de/projekt/sme-validation-process-expert-3-positionen-vakant) | Peak One GmbH | kontrakt · Göttingen | start: ab sofort · 6 mies. | 27.11.2026 |
@@ -95,8 +97,8 @@
 
 <details><summary>Bez wyniku jeszcze (8)</summary>
 
-- 20.11.2026 · usługa CSV · **Tirol Kliniken GmbH** — [IT- und QM-Dienstleistungen](https://ted.europa.eu/en/notice/-/detail/810008-2026)
-- 31.10.2026 · usługa CSV · **Universitätsklinikum Halle (Saale) AöR** — [Wiederkehrende GMP-Requalifizierung des Monitoringsystems in der Universitätsapotheke (LO…](https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c8df9f04-934c-497e-b5c2-e755d565ae56&noticeVersion=01)
+- 01.12.2026 · usługa CSV · **Tirol Kliniken GmbH** — [IT- und QM-Dienstleistungen](https://ted.europa.eu/en/notice/-/detail/831873-2026)
+- 01.12.2026 · usługa CSV · **Universitätsklinikum Halle (Saale) AöR** — [Wiederkehrende GMP-Requalifizierung des Monitoringsystems in der Universitätsapotheke (LO…](https://oeffentlichevergabe.de/ui/de/search/details?noticeId=f286cc81-6f44-45fe-9b3a-162396cbf721&noticeVersion=01)
 - 25.10.2026 · system + walidacja · **Berliner Wasserbetriebe** — [Beschaffung, Implementierung und Einführung eines integrierten Cloud-LIMS (native SaaS) f…](https://oeffentlichevergabe.de/ui/de/search/details?noticeId=68096071-5c7e-4742-a7b9-ef6fe506dbaf&noticeVersion=01)
 - 14.08.2026 · system + walidacja · **Universitätsklinikum Essen AÖR** — [NUM RC - Pharma-Monitoring](https://oeffentlichevergabe.de/ui/de/search/details?noticeId=cce0a95a-93c3-4038-8dee-ccbddbc1bff9&noticeVersion=01)
 - 08.06.2026 · system + walidacja · **INSTYTUT BIOTECHNOLOGII SUROWIC I SZCZEPIONEK BIO…** — [Zapytanie ofertowe nr 2/2026 z dnia 22.05.2026 r. dotyczące dostawy, wdrożenia i walidacj…](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/278867)
@@ -227,7 +229,7 @@
 
 | Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
 |---|---:|---:|---:|---:|---:|---:|
-| DE | · | 36 | 4 | 9 | 7 | **56** |
+| DE | · | 38 | 4 | 9 | 7 | **58** |
 | PL | 2 | · | 5 | 3 | 4 | **14** |
 | CH | · | · | 1 | 2 | 1 | **4** |
 | BE | · | · | · | 1 | 2 | **3** |
