@@ -2,10 +2,10 @@
 
 > **W skrócie**
 > - Otwarte przetargi: **2** — najbliższy termin: **04.12.2026 23:59** (Onpack sp. z o.o.)
-> - Trafne zlecenia freelance: **18** (z ostatnich 7 dni: **2**)
+> - Trafne zlecenia freelance: **19** (z ostatnich 7 dni: **1**)
 > - Wyniki CSV do wyceny: **5** · czeka na wynik: **8**
 
-<sub>Otwarte: **2** · zlecenia freelance: **38** · zamknięte CSV: **13**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
+<sub>Otwarte: **2** · zlecenia freelance: **39** · zamknięte CSV: **13**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
 
 ## 1. Otwarte przetargi
 
@@ -13,7 +13,7 @@
 
 #### [OnPack – Zadanie 1: Projektowanie konstrukcyjne, prototypowanie, badania i walidacja oraz doradztwo technologiczno-mate…](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/298586)
 
-**Onpack sp. z o.o.** · PL · termin ofert: **04.12.2026 23:59** (**za 3 dni**) · score 5.0
+**Onpack sp. z o.o.** · PL · termin ofert: **04.12.2026 23:59** (**jutro**) · score 5.0
 
 - <sub>dopasowania: validation, LIMS/MES/CDS · źródło: bk · publikacja 27.11.2026</sub>
 
@@ -21,7 +21,7 @@
 
 #### [Subskrypcja specjalistycznego oprogramowania MES do symulacji procesu spawania i deformacji spawalniczych](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/299514)
 
-**Polmotors Sp. z o.o.** · PL · termin ofert: **08.12.2026 23:59** (**za 7 dni**) · score 4.0
+**Polmotors Sp. z o.o.** · PL · termin ofert: **08.12.2026 23:59** (**za 5 dni**) · score 4.0
 
 - <sub>dopasowania: validation, LIMS/MES/CDS · źródło: bk · publikacja 30.11.2026</sub>
 
@@ -29,10 +29,11 @@
 
 <sub>Ogłoszenia z portali freelance, nie przetargi: zwykle pośrednik, bez terminu — liczy się szybka odpowiedź. Najnowsze na górze.</sub>
 
-### Trafne (18)
+### Trafne (19)
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
+| [SAP Test Manager (m/w/d) - S/4HANA - Tricentis Tosca (GxP)](https://www.freelancermap.de/projekt/sap-test-manager-m-w-d-s-4hana-tricentis-tosca-gxp) | Career Factory GmbH | kontrakt · München, 100% remote | start: ab sofort · 6 mies. | 02.12.2026 |
 | [Senior GMP Pharma Systems Advisor](https://www.freelancermap.de/projekt/senior-gmp-pharma-systems-advisor) | — | kontrakt · berlin, 100% remote | start: asap | 25.11.2026 |
 | [SAP Toolchain Expert _ GxP Validation & Traceability / Hamburg Area /…](https://www.freelancermap.de/projekt/sap-toolchain-expert-gxp-validation-und-traceability-hamburg-area-remote) | SATZ Software & Consulting Gm… | kontrakt · Hamburg Area / Remote | start: ASAP | 24.11.2026 |
 | [GxP specialist for software development](https://www.freelancermap.de/projekt/gxp-specialist-for-software-development) | Open Link Systems Ltd | kontrakt · Munich, 100% remote | start: asap | 23.11.2026 |
@@ -56,8 +57,8 @@
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
-| [Technischer Projektmanager Qualifizierung (Freelance)](https://www.freelancermap.de/projekt/technischer-projektmanager-qualifizierung-freelance) | NEO - Professional Solutions … | kontrakt · Köln | 12 mies. | 01.12.2026 |
 | [Chemielaborant / Laboratory Application Specialist – Metrohm tiamo / …](https://www.freelancermap.de/projekt/chemielaborant-laboratory-application-specialist-metrohm-tiamo-omnis-m-w-d) | Effection Network | kontrakt · darmstadt, remote 40% | 12 mies. | 01.12.2026 |
+| [Technischer Projektmanager Qualifizierung (Freelance)](https://www.freelancermap.de/projekt/technischer-projektmanager-qualifizierung-freelance) | NEO - Professional Solutions … | kontrakt · Köln | 12 mies. | 01.12.2026 |
 | [Senior Business Central Consultant (On-Premise zu SaaS, PoC)](https://www.freelancermap.de/projekt/senior-business-central-consultant-on-premise-zu-saas-poc) | — | kontrakt · berlin, 100% remote | start: asap | 30.11.2026 |
 | [SAP EHS / Sustainability Consultant](https://www.freelancermap.de/projekt/sap-ehs-sustainability-consultant) | Masentó GmbH | kontrakt · Munich, remote 80% | 12 mies. | 29.11.2026 |
 | [SME Validation/Process expert (3 Positionen vakant)](https://www.freelancermap.de/projekt/sme-validation-process-expert-3-positionen-vakant) | Peak One GmbH | kontrakt · Göttingen | start: ab sofort · 6 mies. | 27.11.2026 |
@@ -229,7 +230,7 @@
 
 | Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
 |---|---:|---:|---:|---:|---:|---:|
-| DE | · | 38 | 4 | 9 | 7 | **58** |
+| DE | · | 39 | 4 | 9 | 7 | **59** |
 | PL | 2 | · | 5 | 3 | 4 | **14** |
 | CH | · | · | 1 | 2 | 1 | **4** |
 | BE | · | · | · | 1 | 2 | **3** |
