@@ -2,10 +2,10 @@
 
 > **W skrócie**
 > - Otwarte przetargi: **2** — najbliższy termin: **04.12.2026 23:59** (Onpack sp. z o.o.)
-> - Trafne zlecenia freelance: **19** (z ostatnich 7 dni: **1**)
+> - Trafne zlecenia freelance: **18** (z ostatnich 7 dni: **0**)
 > - Wyniki CSV do wyceny: **5** · czeka na wynik: **8**
 
-<sub>Otwarte: **2** · zlecenia freelance: **39** · zamknięte CSV: **13**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
+<sub>Otwarte: **2** · zlecenia freelance: **43** · zamknięte CSV: **13**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
 
 ## 1. Otwarte przetargi
 
@@ -13,7 +13,7 @@
 
 #### [OnPack – Zadanie 1: Projektowanie konstrukcyjne, prototypowanie, badania i walidacja oraz doradztwo technologiczno-mate…](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/298586)
 
-**Onpack sp. z o.o.** · PL · termin ofert: **04.12.2026 23:59** (**jutro**) · score 5.0
+**Onpack sp. z o.o.** · PL · termin ofert: **04.12.2026 23:59** (**dziś**) · score 5.0
 
 - <sub>dopasowania: validation, LIMS/MES/CDS · źródło: bk · publikacja 27.11.2026</sub>
 
@@ -21,7 +21,7 @@
 
 #### [Subskrypcja specjalistycznego oprogramowania MES do symulacji procesu spawania i deformacji spawalniczych](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/299514)
 
-**Polmotors Sp. z o.o.** · PL · termin ofert: **08.12.2026 23:59** (**za 5 dni**) · score 4.0
+**Polmotors Sp. z o.o.** · PL · termin ofert: **08.12.2026 23:59** (**za 4 dni**) · score 4.0
 
 - <sub>dopasowania: validation, LIMS/MES/CDS · źródło: bk · publikacja 30.11.2026</sub>
 
@@ -29,11 +29,10 @@
 
 <sub>Ogłoszenia z portali freelance, nie przetargi: zwykle pośrednik, bez terminu — liczy się szybka odpowiedź. Najnowsze na górze.</sub>
 
-### Trafne (19)
+### Trafne (18)
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
-| [SAP Test Manager (m/w/d) - S/4HANA - Tricentis Tosca (GxP)](https://www.freelancermap.de/projekt/sap-test-manager-m-w-d-s-4hana-tricentis-tosca-gxp) | Career Factory GmbH | kontrakt · München, 100% remote | start: ab sofort · 6 mies. | 02.12.2026 |
 | [Senior GMP Pharma Systems Advisor](https://www.freelancermap.de/projekt/senior-gmp-pharma-systems-advisor) | — | kontrakt · berlin, 100% remote | start: asap | 25.11.2026 |
 | [SAP Toolchain Expert _ GxP Validation & Traceability / Hamburg Area /…](https://www.freelancermap.de/projekt/sap-toolchain-expert-gxp-validation-und-traceability-hamburg-area-remote) | SATZ Software & Consulting Gm… | kontrakt · Hamburg Area / Remote | start: ASAP | 24.11.2026 |
 | [GxP specialist for software development](https://www.freelancermap.de/projekt/gxp-specialist-for-software-development) | Open Link Systems Ltd | kontrakt · Munich, 100% remote | start: asap | 23.11.2026 |
@@ -53,10 +52,15 @@
 | [Freelancer Qualification / CSV Specialist (gn) – GMP / Pharma](https://www.freelancermap.de/projekt/freelancer-qualification-csv-specialist-gn-gmp-pharma) | ageneo Life Science Experts I… | kontrakt · Bremen | start: ab sofort · 12 mies. | 29.10.2026 |
 | [Scrum Master (m/f/x) with LIMS](https://www.freelancermap.de/projekt/scrum-master-m-f-x-with-lims) | Rezolve AI Limited | kontrakt · Frankfurt, 100% remote | 6 mies. | 22.10.2026 |
 
-<details><summary>Słabiej dopasowane (20)</summary>
+<details><summary>Słabiej dopasowane (25)</summary>
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
+| [MBR Designer Siemens Opcenter im Pharmaumfeld](https://www.freelancermap.de/projekt/mbr-designer-siemens-opcenter-im-pharmaumfeld) | Aristo Group | kontrakt · Nordrhein-Westfalen, remote 60% | 6 mies. | 03.12.2026 |
+| [QC Equipment Engineer](https://www.freelancermap.de/projekt/qc-equipment-engineer) | JCW Search GmbH | ANÜ · Düsseldorf | start: ab sofort · 15 mies. | 03.12.2026 |
+| [Utilities Engineer (m/w/d) – Heat Pumps, Steam Boiler & KNEAT](https://www.freelancermap.de/projekt/utilities-engineer-m-w-d-heat-pumps-steam-boiler-und-kneat) | NXT Hero GmbH | kontrakt · Rheinland-Pfalz, remote 40% | start: ab sofort · 18 mies. | 03.12.2026 |
+| [Freelance Black Utilities Engineer (m/w/d) – Heat Pumps, Steam Boiler…](https://www.freelancermap.de/projekt/freelance-black-utilities-engineer-m-w-d-heat-pumps-steam-boiler-und-kneat) | NXT Hero GmbH | kontrakt · Rheinland-Pfalz, remote 40% | start: ab sofort · 18 mies. | 03.12.2026 |
+| [SAP Test Manager - S/4HANA](https://www.freelancermap.de/projekt/sap-test-manager-m-w-d-s-4hana-tricentis-tosca-gxp) | Career Factory GmbH | kontrakt · München, 100% remote | start: ab sofort · 6 mies. | 02.12.2026 |
 | [Chemielaborant / Laboratory Application Specialist – Metrohm tiamo / …](https://www.freelancermap.de/projekt/chemielaborant-laboratory-application-specialist-metrohm-tiamo-omnis-m-w-d) | Effection Network | kontrakt · darmstadt, remote 40% | 12 mies. | 01.12.2026 |
 | [Technischer Projektmanager Qualifizierung (Freelance)](https://www.freelancermap.de/projekt/technischer-projektmanager-qualifizierung-freelance) | NEO - Professional Solutions … | kontrakt · Köln | 12 mies. | 01.12.2026 |
 | [Senior Business Central Consultant (On-Premise zu SaaS, PoC)](https://www.freelancermap.de/projekt/senior-business-central-consultant-on-premise-zu-saas-poc) | — | kontrakt · berlin, 100% remote | start: asap | 30.11.2026 |
@@ -230,7 +234,7 @@
 
 | Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
 |---|---:|---:|---:|---:|---:|---:|
-| DE | · | 39 | 4 | 9 | 7 | **59** |
+| DE | · | 43 | 4 | 9 | 7 | **63** |
 | PL | 2 | · | 5 | 3 | 4 | **14** |
 | CH | · | · | 1 | 2 | 1 | **4** |
 | BE | · | · | · | 1 | 2 | **3** |

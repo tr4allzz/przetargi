@@ -1,13 +1,13 @@
-# Przetargi GxP/CSV — 2026-12-03
+# Przetargi GxP/CSV — 2026-12-04
 
-Nowe dziś (wszystkie przebiegi): **1**, w tym z ostatniego przebiegu: **1** (okno 2 dni).
+Nowe dziś (wszystkie przebiegi): **4**, w tym z ostatniego przebiegu: **4** (okno 2 dni).
 
 > **W skrócie**
 > - Otwarte przetargi: **0**
-> - Trafne zlecenia freelance: **1** (z ostatnich 7 dni: **1**)
+> - Trafne zlecenia freelance: **0** (z ostatnich 7 dni: **0**)
 > - Wyniki CSV do wyceny: **0** · czeka na wynik: **0**
 
-<sub>Otwarte: **0** · zlecenia freelance: **1** · zamknięte CSV: **0**, z czego z wynikiem: **0** · sprzęt i serwis: **0** · inne: **0**</sub>
+<sub>Otwarte: **0** · zlecenia freelance: **4** · zamknięte CSV: **0**, z czego z wynikiem: **0** · sprzęt i serwis: **0** · inne: **0**</sub>
 
 ## 1. Otwarte przetargi
 
@@ -17,11 +17,16 @@ _Brak otwartych._
 
 <sub>Ogłoszenia z portali freelance, nie przetargi: zwykle pośrednik, bez terminu — liczy się szybka odpowiedź. Najnowsze na górze.</sub>
 
-### Trafne (1)
+<details><summary>Słabiej dopasowane (4)</summary>
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
-| [SAP Test Manager (m/w/d) - S/4HANA - Tricentis Tosca (GxP)](https://www.freelancermap.de/projekt/sap-test-manager-m-w-d-s-4hana-tricentis-tosca-gxp) | Career Factory GmbH | kontrakt · München, 100% remote | start: ab sofort · 6 mies. | 02.12.2026 |
+| [MBR Designer Siemens Opcenter im Pharmaumfeld](https://www.freelancermap.de/projekt/mbr-designer-siemens-opcenter-im-pharmaumfeld) | Aristo Group | kontrakt · Nordrhein-Westfalen, remote 60% | 6 mies. | 03.12.2026 |
+| [QC Equipment Engineer](https://www.freelancermap.de/projekt/qc-equipment-engineer) | JCW Search GmbH | ANÜ · Düsseldorf | start: ab sofort · 15 mies. | 03.12.2026 |
+| [Utilities Engineer (m/w/d) – Heat Pumps, Steam Boiler & KNEAT](https://www.freelancermap.de/projekt/utilities-engineer-m-w-d-heat-pumps-steam-boiler-und-kneat) | NXT Hero GmbH | kontrakt · Rheinland-Pfalz, remote 40% | start: ab sofort · 18 mies. | 03.12.2026 |
+| [Freelance Black Utilities Engineer (m/w/d) – Heat Pumps, Steam Boiler…](https://www.freelancermap.de/projekt/freelance-black-utilities-engineer-m-w-d-heat-pumps-steam-boiler-und-kneat) | NXT Hero GmbH | kontrakt · Rheinland-Pfalz, remote 40% | start: ab sofort · 18 mies. | 03.12.2026 |
+
+</details>
 
 ## 3. Wyniki CSV — do wyceny
 
@@ -50,17 +55,17 @@ _Brak._
 
 | Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
 |---|---:|---:|---:|---:|---:|---:|
-| DE | · | 1 | · | · | · | **1** |
+| DE | · | 4 | · | · | · | **4** |
 
 **Status źródeł (ostatni przebieg):**
 
-- **ted**: ok — przeskanowano 1, istotnych 1, nowych 0 (okno 2 dni)
-- **oev**: ok — przeskanowano 2330, istotnych 1, nowych 0 (okno 2 dni)
-- **simap**: ok — przeskanowano 0, istotnych 0, nowych 0 (okno 2 dni)
-- **boamp**: ok — przeskanowano 62, istotnych 0, nowych 0 (okno 2 dni)
-- **contracts_finder**: ok — przeskanowano 293, istotnych 0, nowych 0 (okno 2 dni)
-- **ezamowienia**: ok — przeskanowano 2548, istotnych 0, nowych 0 (okno 2 dni)
-- **bk**: ok — przeskanowano 68, istotnych 0, nowych 0 (okno 2 dni)
-- **freelancermap**: ok — przeskanowano 48, istotnych 3, nowych 1 (okno 2 dni)
+- **ted**: ok — przeskanowano 0, istotnych 0, nowych 0 (okno 2 dni)
+- **oev**: ok — przeskanowano 2458, istotnych 0, nowych 0 (okno 2 dni)
+- **simap**: ok — przeskanowano 3, istotnych 0, nowych 0 (okno 2 dni)
+- **boamp**: ok — przeskanowano 67, istotnych 0, nowych 0 (okno 2 dni)
+- **contracts_finder**: ok — przeskanowano 307, istotnych 0, nowych 0 (okno 2 dni)
+- **ezamowienia**: ok — przeskanowano 2613, istotnych 0, nowych 0 (okno 2 dni)
+- **bk**: ok — przeskanowano 73, istotnych 0, nowych 0 (okno 2 dni)
+- **freelancermap**: ok — przeskanowano 32, istotnych 5, nowych 4 (okno 2 dni)
 
 </details>
