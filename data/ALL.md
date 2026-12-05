@@ -1,27 +1,19 @@
 # Wszystkie trafienia — baza
 
 > **W skrócie**
-> - Otwarte przetargi: **2** — najbliższy termin: **04.12.2026 23:59** (Onpack sp. z o.o.)
+> - Otwarte przetargi: **1** — najbliższy termin: **08.12.2026 23:59** (Polmotors Sp. z o.o.)
 > - Trafne zlecenia freelance: **18** (z ostatnich 7 dni: **0**)
-> - Wyniki CSV do wyceny: **5** · czeka na wynik: **8**
+> - Wyniki CSV do wyceny: **5** · czeka na wynik: **9**
 
-<sub>Otwarte: **2** · zlecenia freelance: **43** · zamknięte CSV: **13**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
+<sub>Otwarte: **1** · zlecenia freelance: **43** · zamknięte CSV: **14**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
 
 ## 1. Otwarte przetargi
-
-### Usługi walidacji CSV (1)
-
-#### [OnPack – Zadanie 1: Projektowanie konstrukcyjne, prototypowanie, badania i walidacja oraz doradztwo technologiczno-mate…](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/298586)
-
-**Onpack sp. z o.o.** · PL · termin ofert: **04.12.2026 23:59** (**dziś**) · score 5.0
-
-- <sub>dopasowania: validation, LIMS/MES/CDS · źródło: bk · publikacja 27.11.2026</sub>
 
 ### Systemy z walidacją (1)
 
 #### [Subskrypcja specjalistycznego oprogramowania MES do symulacji procesu spawania i deformacji spawalniczych](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/299514)
 
-**Polmotors Sp. z o.o.** · PL · termin ofert: **08.12.2026 23:59** (**za 4 dni**) · score 4.0
+**Polmotors Sp. z o.o.** · PL · termin ofert: **08.12.2026 23:59** (**za 3 dni**) · score 4.0
 
 - <sub>dopasowania: validation, LIMS/MES/CDS · źródło: bk · publikacja 30.11.2026</sub>
 
@@ -57,9 +49,9 @@
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
 | [MBR Designer Siemens Opcenter im Pharmaumfeld](https://www.freelancermap.de/projekt/mbr-designer-siemens-opcenter-im-pharmaumfeld) | Aristo Group | kontrakt · Nordrhein-Westfalen, remote 60% | 6 mies. | 03.12.2026 |
-| [QC Equipment Engineer](https://www.freelancermap.de/projekt/qc-equipment-engineer) | JCW Search GmbH | ANÜ · Düsseldorf | start: ab sofort · 15 mies. | 03.12.2026 |
-| [Utilities Engineer (m/w/d) – Heat Pumps, Steam Boiler & KNEAT](https://www.freelancermap.de/projekt/utilities-engineer-m-w-d-heat-pumps-steam-boiler-und-kneat) | NXT Hero GmbH | kontrakt · Rheinland-Pfalz, remote 40% | start: ab sofort · 18 mies. | 03.12.2026 |
 | [Freelance Black Utilities Engineer (m/w/d) – Heat Pumps, Steam Boiler…](https://www.freelancermap.de/projekt/freelance-black-utilities-engineer-m-w-d-heat-pumps-steam-boiler-und-kneat) | NXT Hero GmbH | kontrakt · Rheinland-Pfalz, remote 40% | start: ab sofort · 18 mies. | 03.12.2026 |
+| [Utilities Engineer (m/w/d) – Heat Pumps, Steam Boiler & KNEAT](https://www.freelancermap.de/projekt/utilities-engineer-m-w-d-heat-pumps-steam-boiler-und-kneat) | NXT Hero GmbH | kontrakt · Rheinland-Pfalz, remote 40% | start: ab sofort · 18 mies. | 03.12.2026 |
+| [QC Equipment Engineer](https://www.freelancermap.de/projekt/qc-equipment-engineer) | JCW Search GmbH | ANÜ · Düsseldorf | start: ab sofort · 15 mies. | 03.12.2026 |
 | [SAP Test Manager - S/4HANA](https://www.freelancermap.de/projekt/sap-test-manager-m-w-d-s-4hana-tricentis-tosca-gxp) | Career Factory GmbH | kontrakt · München, 100% remote | start: ab sofort · 6 mies. | 02.12.2026 |
 | [Chemielaborant / Laboratory Application Specialist – Metrohm tiamo / …](https://www.freelancermap.de/projekt/chemielaborant-laboratory-application-specialist-metrohm-tiamo-omnis-m-w-d) | Effection Network | kontrakt · darmstadt, remote 40% | 12 mies. | 01.12.2026 |
 | [Technischer Projektmanager Qualifizierung (Freelance)](https://www.freelancermap.de/projekt/technischer-projektmanager-qualifizierung-freelance) | NEO - Professional Solutions … | kontrakt · Köln | 12 mies. | 01.12.2026 |
@@ -100,10 +92,11 @@
 | 02.09.2025 | AMGROS I/S | [Quality Management System](https://ted.europa.eu/en/notice/-/detail/814489-2025) | 4 800 000 DKK | 5 (2 142 286 DKK – 9 315 420 DKK) | 4 800 000 DKK | Dot Compliance UK Limited (GBR, medium) | Pris, Solution, Implementation plan, Ve… |
 | 29.12.2023 | Rządowa Agencja Rezerw Strategiczn… | [Usługa wykonania walidacji systemów skomputeryzowanych wspi…](https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08dc18ce-6962-1bd1-6929-350011fa3145) | — | 5 (307 500 PLN – 358 600 PLN) | 307 500 PLN | eConsulting Sp. z o.o. | Cena 100 |
 
-<details><summary>Bez wyniku jeszcze (8)</summary>
+<details><summary>Bez wyniku jeszcze (9)</summary>
 
 - 01.12.2026 · usługa CSV · **Tirol Kliniken GmbH** — [IT- und QM-Dienstleistungen](https://ted.europa.eu/en/notice/-/detail/831873-2026)
 - 01.12.2026 · usługa CSV · **Universitätsklinikum Halle (Saale) AöR** — [Wiederkehrende GMP-Requalifizierung des Monitoringsystems in der Universitätsapotheke (LO…](https://oeffentlichevergabe.de/ui/de/search/details?noticeId=f286cc81-6f44-45fe-9b3a-162396cbf721&noticeVersion=01)
+- 27.11.2026 · usługa CSV · **Onpack sp. z o.o.** — [OnPack – Zadanie 1: Projektowanie konstrukcyjne, prototypowanie, badania i walidacja oraz…](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/298586)
 - 25.10.2026 · system + walidacja · **Berliner Wasserbetriebe** — [Beschaffung, Implementierung und Einführung eines integrierten Cloud-LIMS (native SaaS) f…](https://oeffentlichevergabe.de/ui/de/search/details?noticeId=68096071-5c7e-4742-a7b9-ef6fe506dbaf&noticeVersion=01)
 - 14.08.2026 · system + walidacja · **Universitätsklinikum Essen AÖR** — [NUM RC - Pharma-Monitoring](https://oeffentlichevergabe.de/ui/de/search/details?noticeId=cce0a95a-93c3-4038-8dee-ccbddbc1bff9&noticeVersion=01)
 - 08.06.2026 · system + walidacja · **INSTYTUT BIOTECHNOLOGII SUROWIC I SZCZEPIONEK BIO…** — [Zapytanie ofertowe nr 2/2026 z dnia 22.05.2026 r. dotyczące dostawy, wdrożenia i walidacj…](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/278867)
@@ -235,7 +228,7 @@
 | Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
 |---|---:|---:|---:|---:|---:|---:|
 | DE | · | 43 | 4 | 9 | 7 | **63** |
-| PL | 2 | · | 5 | 3 | 4 | **14** |
+| PL | 1 | · | 6 | 3 | 4 | **14** |
 | CH | · | · | 1 | 2 | 1 | **4** |
 | BE | · | · | · | 1 | 2 | **3** |
 | BG | · | · | · | 2 | · | **2** |
