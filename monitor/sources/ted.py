@@ -23,6 +23,7 @@ FIELDS = [
     "buyer-country",
     "publication-date",
     "deadline-receipt-tender-date-lot",
+    "deadline-receipt-request-date-lot",
     "classification-cpv",
     "notice-type",
     "description-lot",
@@ -137,7 +138,7 @@ def _clean_title(title: str) -> str:
 
 def to_tender(n: dict) -> Tender:
     pn = n.get("publication-number") or ""
-    deadline = _list(n.get("deadline-receipt-tender-date-lot"))
+    deadline = _list(n.get("deadline-receipt-tender-date-lot")) or _list(n.get("deadline-receipt-request-date-lot"))
     cur = n.get("tender-value-cur") or n.get("estimated-value-cur-lot")
     has_winner = bool(_list(n.get("winner-name")))
     # total-value on a contract notice is the estimate, not the contract amount

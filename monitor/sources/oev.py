@@ -61,6 +61,10 @@ def to_tender(rel: dict, notice_id: str, version: str) -> Tender:
     if not t.winners:
         t.winners = sorted({x.get("name", "") for x in tender.get("tenderers") or [] if x.get("name")})[:10] \
             if "award" in (rel.get("tag") or []) else []
+    if not t.deadline:
+        ends = sorted(e for l in tender.get("lots") or []
+                      if (e := ((l.get("tenderPeriod") or {}).get("endDate") or "")))
+        t.deadline = ends[0][:16].replace("T", " ") if ends else ""
     lot_text = " ".join(f"{l.get('title', '')} {l.get('description', '')}" for l in tender.get("lots") or [])
     if lot_text and lot_text not in t.description:
         t.description = (t.description + " " + lot_text)[:3000]
