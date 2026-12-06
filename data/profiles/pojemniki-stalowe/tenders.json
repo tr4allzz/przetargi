@@ -3874,86 +3874,6 @@
   "key": "ted:150328-2025",
   "first_seen": "2026-12-06"
  },
- "ted:264986-2024": {
-  "source": "ted",
-  "source_id": "264986-2024",
-  "title": "Transport und Verwertung von Elektroschrott der Sammelgruppen IV und V vom 01.01.2025 bis zum 31.12.2026 einschließlich Gestellung von Abrollcontainern und Euro-Gitterboxen aufgeteilt auf drei Lose",
-  "url": "https://ted.europa.eu/en/notice/-/detail/264986-2024",
-  "description": "siehe oben",
-  "buyer": "Stadt Bielefeld - Amt für Organisation, IT und Zentrale Leistungen",
-  "country": "DEU",
-  "published": "2024-05-03",
-  "deadline": "2024-06-04",
-  "notice_type": "cn-standard",
-  "cpv": [
-   "90500000"
-  ],
-  "value": "",
-  "winners": [],
-  "tender_id": "",
-  "procedure": "otwarty",
-  "estimated_value": "",
-  "award_value": "",
-  "lowest_offer": "",
-  "highest_offer": "",
-  "offers": "",
-  "criteria": [
-   "price"
-  ],
-  "duration": "",
-  "contract_date": "",
-  "framework": "nie",
-  "deposit": "",
-  "conditions": "",
-  "winner_info": [],
-  "kind": "inne",
-  "score": 3.0,
-  "matched": [
-   "Gitterbox"
-  ],
-  "key": "ted:264986-2024",
-  "first_seen": "2026-12-06"
- },
- "ted:319602-2024": {
-  "source": "ted",
-  "source_id": "319602-2024",
-  "title": "Transport und Verwertung von Elektroschrott der Sammelgruppen IV und V vom 01.01.2025 bis zum 31.12.2026 einschließlich Gestellung von Abrollcontainern und Euro-Gitterboxen aufgeteilt auf drei Lose",
-  "url": "https://ted.europa.eu/en/notice/-/detail/319602-2024",
-  "description": "siehe oben",
-  "buyer": "Stadt Bielefeld - Amt für Organisation, IT und Zentrale Leistungen",
-  "country": "DEU",
-  "published": "2024-05-30",
-  "deadline": "2024-06-11",
-  "notice_type": "cn-standard",
-  "cpv": [
-   "90500000"
-  ],
-  "value": "",
-  "winners": [],
-  "tender_id": "",
-  "procedure": "otwarty",
-  "estimated_value": "",
-  "award_value": "",
-  "lowest_offer": "",
-  "highest_offer": "",
-  "offers": "",
-  "criteria": [
-   "price"
-  ],
-  "duration": "",
-  "contract_date": "",
-  "framework": "nie",
-  "deposit": "",
-  "conditions": "",
-  "winner_info": [],
-  "kind": "inne",
-  "score": 3.0,
-  "matched": [
-   "Gitterbox"
-  ],
-  "key": "ted:319602-2024",
-  "first_seen": "2026-12-06"
- },
  "ted:383289-2024": {
   "source": "ted",
   "source_id": "383289-2024",
@@ -4209,50 +4129,6 @@
    "Gitterbox"
   ],
   "key": "ted:457979-2024",
-  "first_seen": "2026-12-06"
- },
- "ted:496770-2024": {
-  "source": "ted",
-  "source_id": "496770-2024",
-  "title": "Transport und Verwertung von Elektroschrott der Sammelgruppen IV und V vom 01.01.2025 bis zum 31.12.2026 einschließlich Gestellung von Abrollcontainern und Euro-Gitterboxen aufgeteilt auf drei Lose",
-  "url": "https://ted.europa.eu/en/notice/-/detail/496770-2024",
-  "description": "siehe oben",
-  "buyer": "Stadt Bielefeld - Amt für Organisation, IT und Zentrale Leistungen",
-  "country": "DEU",
-  "published": "2024-08-19",
-  "deadline": "",
-  "notice_type": "can-standard",
-  "cpv": [
-   "90500000"
-  ],
-  "value": "",
-  "winners": [
-   "HENNEMANN Umweltservice Elektronik GmbH"
-  ],
-  "tender_id": "",
-  "procedure": "otwarty",
-  "estimated_value": "",
-  "award_value": "",
-  "lowest_offer": "",
-  "highest_offer": "",
-  "offers": "3 / 3 / 3",
-  "criteria": [
-   "price"
-  ],
-  "duration": "",
-  "contract_date": "",
-  "framework": "nie",
-  "deposit": "",
-  "conditions": "",
-  "winner_info": [
-   "DEU, medium"
-  ],
-  "kind": "inne",
-  "score": 3.0,
-  "matched": [
-   "Gitterbox"
-  ],
-  "key": "ted:496770-2024",
   "first_seen": "2026-12-06"
  },
  "ted:496953-2024": {

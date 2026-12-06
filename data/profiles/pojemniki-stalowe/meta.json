@@ -4,14 +4,14 @@
  "description": "Stalowe pojemniki transportowe wielokrotnego użytku (metal RTP): skrzynie/kontenery z blachy i siatki stalowej, często składane (ET BOX), do transportu i magazynowania części, preform PET, komponentów. Regeneracja i naprawa pojemników stalowych: przegląd, prostowanie, spawanie, wymiana elementów, malowanie/ocynk. Klienci: automotive, producenci opakowań PET, logistyka, przemysł ciężki, magazyny centralne.",
  "run": "2026-12-06",
  "stats": {
-  "ted": "ok — przeskanowano 12, istotnych 0, nowych 0 (okno 3 dni)",
-  "oev": "ok — przeskanowano 2739, istotnych 0, nowych 0 (okno 3 dni)",
-  "simap": "ok — przeskanowano 0, istotnych 0, nowych 0 (okno 3 dni)",
-  "boamp": "ok — przeskanowano 1, istotnych 0, nowych 0 (okno 3 dni)",
-  "contracts_finder": "ok — przeskanowano 273, istotnych 0, nowych 0 (okno 3 dni)",
-  "ezamowienia": "ok — przeskanowano 2363, istotnych 0, nowych 0 (okno 3 dni)",
-  "bk": "ok — przeskanowano 24, istotnych 0, nowych 0 (okno 3 dni)"
+  "ted": "ok — przeskanowano 5, istotnych 0, nowych 0 (okno 2 dni)",
+  "oev": "ok — przeskanowano 1635, istotnych 0, nowych 0 (okno 2 dni)",
+  "simap": "ok — przeskanowano 0, istotnych 0, nowych 0 (okno 2 dni)",
+  "boamp": "ok — przeskanowano 1, istotnych 0, nowych 0 (okno 2 dni)",
+  "contracts_finder": "ok — przeskanowano 121, istotnych 0, nowych 0 (okno 2 dni)",
+  "ezamowienia": "ok — przeskanowano 1059, istotnych 0, nowych 0 (okno 2 dni)",
+  "bk": "ok — przeskanowano 15, istotnych 0, nowych 0 (okno 2 dni)"
  },
  "new": 0,
- "count": 105
+ "count": 102
 }

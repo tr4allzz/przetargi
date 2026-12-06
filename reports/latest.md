@@ -1,6 +1,6 @@
 # Przetargi GxP/CSV — 2026-12-06
 
-Nowe dziś (wszystkie przebiegi): **0**, w tym z ostatniego przebiegu: **0** (okno 20 dni).
+Nowe dziś (wszystkie przebiegi): **0**, w tym z ostatniego przebiegu: **0** (okno 2 dni).
 
 > **W skrócie**
 > - Otwarte przetargi: **0**
@@ -48,7 +48,13 @@ _Brak danych._
 
 **Status źródeł (ostatni przebieg):**
 
-- **ted**: ok — przeskanowano 5, istotnych 2, nowych 0 (okno 20 dni)
-- **oev**: ok — przeskanowano 15689, istotnych 2, nowych 0 (okno 20 dni)
+- **ted**: ok — przeskanowano 0, istotnych 0, nowych 0 (okno 2 dni)
+- **oev**: ok — przeskanowano 1635, istotnych 0, nowych 0 (okno 2 dni)
+- **simap**: ok — przeskanowano 3, istotnych 0, nowych 0 (okno 2 dni)
+- **boamp**: ok — przeskanowano 39, istotnych 0, nowych 0 (okno 2 dni)
+- **contracts_finder**: ok — przeskanowano 121, istotnych 0, nowych 0 (okno 2 dni)
+- **ezamowienia**: ok — przeskanowano 1058, istotnych 0, nowych 0 (okno 2 dni)
+- **bk**: ok — przeskanowano 47, istotnych 0, nowych 0 (okno 2 dni)
+- **freelancermap**: ok — przeskanowano 23, istotnych 0, nowych 0 (okno 2 dni)
 
 </details>
