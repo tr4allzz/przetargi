@@ -1,0 +1,225 @@
+{
+  "slug": "pojemniki-stalowe",
+  "name": "Stalowe pojemniki transportowe i ich regeneracja",
+  "description": "Stalowe pojemniki transportowe wielokrotnego użytku (metal RTP): skrzynie/kontenery z blachy i siatki stalowej, często składane (ET BOX), do transportu i magazynowania części, preform PET, komponentów. Regeneracja i naprawa pojemników stalowych: przegląd, prostowanie, spawanie, wymiana elementów, malowanie/ocynk. Klienci: automotive, producenci opakowań PET, logistyka, przemysł ciężki, magazyny centralne.",
+  "keywords": {
+    "pl": [
+      "pojemnik stalowy",
+      "pojemniki stalowe",
+      "pojemnik metalowy",
+      "pojemniki metalowe",
+      "skrzynia metalowa",
+      "skrzynie metalowe",
+      "skrzynia stalowa",
+      "kontener siatkowy",
+      "kontenery siatkowe",
+      "pojemnik siatkowy",
+      "pojemniki siatkowe",
+      "pojemnik składany",
+      "opakowanie zwrotne",
+      "opakowania zwrotne",
+      "opakowania wielokrotnego użytku",
+      "paletopojemnik",
+      "paletopojemniki",
+      "regeneracja pojemników",
+      "naprawa pojemników",
+      "skrzyń metalowych",
+      "skrzyń stalowych"
+    ],
+    "en": [
+      "steel container",
+      "steel containers",
+      "metal container",
+      "wire mesh box",
+      "mesh pallet",
+      "collapsible metal container",
+      "returnable transport packaging",
+      "reusable transport packaging",
+      "returnable packaging",
+      "stillage",
+      "stillages",
+      "metal pallet box",
+      "steel pallet box",
+      "container repair",
+      "container refurbishment"
+    ],
+    "de": [
+      "Gitterbox",
+      "Gitterboxen",
+      "Gitterboxpalette",
+      "Gitterboxpaletten",
+      "Stahlbehälter",
+      "Metallbehälter",
+      "Mehrwegbehälter",
+      "Mehrwegverpackung",
+      "Boxpalette",
+      "Boxpaletten",
+      "Stahlgitterbox",
+      "Behälterreparatur",
+      "Ladungsträger aus Stahl",
+      "Sonderladungsträger"
+    ],
+    "fr": [
+      "caisse grillagée",
+      "conteneur grillagé",
+      "caisse palette métallique",
+      "conteneur métallique",
+      "emballage réutilisable",
+      "bac métallique"
+    ]
+  },
+  "terms": [
+    {
+      "label": "RTP / ET BOX",
+      "rx": "\\bRTP\\b|\\bET[ -]?BOX",
+      "weight": 3
+    },
+    {
+      "label": "preformy PET",
+      "rx": "preform",
+      "weight": 1
+    }
+  ],
+  "negative": [
+    "jednorazowe",
+    "karton",
+    "kartony",
+    "tektur",
+    "Karton",
+    "cardboard",
+    "kontener morski",
+    "kontenery morskie",
+    "Seecontainer",
+    "shipping container",
+    "freight container",
+    "ISO container",
+    "odpady",
+    "odpadów",
+    "śmieci",
+    "Abfall",
+    "Müll",
+    "waste",
+    "refuse",
+    "recycling",
+    "déchets",
+    "ordures",
+    "plastikowe",
+    "tworzywa",
+    "Kunststoff",
+    "plastic",
+    "plastique",
+    "kontener biurowy",
+    "kontener socjalny",
+    "kontener sanitarny",
+    "kontener mieszkalny",
+    "Wohncontainer",
+    "Bürocontainer",
+    "office container",
+    {
+      "label": "beczki / IBC (słabo)",
+      "rx": "beczk|\\bIBC\\b|Fass|Fässer|barrel|drum",
+      "weight": 2
+    }
+  ],
+  "cpv": {
+    "44619300": 4,
+    "44619500": 4,
+    "44619000": 1,
+    "44619100": 2,
+    "44613400": 1,
+    "50514000": 4,
+    "44618100": 1
+  },
+  "cpv_negative": [
+    "446137",
+    "446138",
+    "34928480",
+    "446133",
+    "44619400"
+  ],
+  "kinds": [
+    {
+      "name": "naprawa / regeneracja",
+      "words": [
+        "napraw",
+        "regeneracj",
+        "remont",
+        "repair",
+        "refurbish",
+        "Reparatur",
+        "Instandsetzung",
+        "réparation",
+        "remise en état",
+        "Wartung",
+        "serwis",
+        "konserwacj",
+        "maintenance"
+      ]
+    },
+    {
+      "name": "śledzenie / tracking",
+      "words": [
+        "śledzeni",
+        "tracking",
+        "RFID",
+        "telemetr",
+        "Ortung"
+      ]
+    },
+    {
+      "name": "dostawa pojemników",
+      "words": [
+        "dostaw",
+        "zakup",
+        "supply",
+        "purchase",
+        "Lieferung",
+        "Beschaffung",
+        "fourniture",
+        "acquisition"
+      ]
+    }
+  ],
+  "ted_cpv": [
+    "44619300",
+    "44619500",
+    "50514000"
+  ],
+  "queries": {
+    "ezamowienia": [
+      "pojemnik",
+      "pojemnik",
+      "skrzyń",
+      "skrzyni",
+      "skrzynie",
+      "paletopojemnik",
+      "kontener",
+      "siatkow",
+      "opakowań zwrotnych",
+      "opakowania zwrotne"
+    ],
+    "bk": [
+      "pojemniki stalowe",
+      "pojemniki metalowe",
+      "pojemnik stalowy",
+      "skrzynie metalowe",
+      "kontener siatkowy",
+      "pojemniki siatkowe",
+      "paletopojemniki",
+      "opakowania zwrotne",
+      "pojemniki transportowe",
+      "regeneracja pojemników"
+    ]
+  },
+  "sources": [
+    "ted",
+    "oev",
+    "simap",
+    "boamp",
+    "contracts_finder",
+    "ezamowienia",
+    "bk"
+  ],
+  "countries": [],
+  "min_score": 3.0
+}

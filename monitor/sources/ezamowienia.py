@@ -24,6 +24,7 @@ from datetime import date, timedelta
 import requests
 
 from ..http import get_json
+from .. import profile
 from ..models import Tender
 
 log = logging.getLogger(__name__)
@@ -223,7 +224,7 @@ def fetch(s, since: date) -> list[Tender]:
             log.info("ezamowienia full scan %s %s..%s: %d records", nt, full_from, today, n)
         # 2) title keyword search over the whole window
         for nt in NOTICE_TYPES:
-            for stem in TITLE_STEMS:
+            for stem in profile.q("ezamowienia", TITLE_STEMS):
                 n = c.all_pages({"NoticeType": nt, "PublicationDateFrom": since.isoformat(),
                                  "PublicationDateTo": today.isoformat(), "OrderObject": stem}, out)
                 log.info("ezamowienia title %r %s: %d", stem, nt, n)

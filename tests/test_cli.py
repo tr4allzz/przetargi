@@ -89,3 +89,31 @@ def test_html_report_is_self_contained():
     blob = page.split('<script id="data" type="application/json">')[1].split("</script>")[0]
     data = json.loads(blob)
     assert data["tabs"][0]["rows"][0]["country"] == "PL" and data["tabs"][0]["rows"][0]["first_seen"] == "2026-11-18"
+
+
+def test_profile_scoring_and_bundle(tmp_path):
+    import json
+    import shutil
+    from datetime import date
+    from pathlib import Path
+    from monitor import profile as prof
+    from monitor.models import Tender
+    from monitor.profile_report import build_bundle
+    (tmp_path / "profiles").mkdir()
+    shutil.copy(Path("profiles/pojemniki-stalowe.json"), tmp_path / "profiles")
+    p = prof.load("pojemniki-stalowe", tmp_path)
+    good = prof.score_generic(Tender(source="ted", source_id="1", title="Lieferung von Gitterboxpaletten",
+                                     cpv=["44619500"], deadline="2027-01-10", country="DEU"), p)
+    bad = prof.score_generic(Tender(source="ted", source_id="2", title="Dostawa pojemników na odpady"), p)
+    assert good.score >= 7 and good.kind == "dostawa pojemników" and bad.score == 0
+    assert prof.q("bk", ["x"]) == ["x"]          # no active profile -> built-in GxP terms
+    prof.activate(p)
+    assert "pojemniki stalowe" in prof.q("bk", ["x"])
+    prof.activate(None)
+    d = tmp_path / "data" / "profiles" / "pojemniki-stalowe"
+    d.mkdir(parents=True)
+    row = dict(good.__dict__, key="ted:1", first_seen="2026-12-06")
+    (d / "tenders.json").write_text(json.dumps({"ted:1": row}))
+    page = build_bundle(tmp_path, date(2026, 12, 6))
+    data = json.loads(page.split('<script id="data" type="application/json">')[1].split("</script>")[0])
+    assert data["profiles"][0]["tabs"]["open"][0]["title"].startswith("Lieferung")

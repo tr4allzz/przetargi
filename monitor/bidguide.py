@@ -40,12 +40,13 @@ def _first_int(v: str) -> int | None:
     return int(m.group()) if m else None
 
 
-def guide(cases: list[dict]) -> dict:
+def guide(cases: list[dict], groups: list | None = None) -> dict:
+    groups = groups or GROUPS
     tenders = [c for c in cases if c["kind"] != config.KIND_FREELANCE]
     results = [c for c in tenders if c["winners"] or c["award_value"]]
 
     amounts = []
-    for label, kinds in GROUPS:
+    for label, kinds in groups:
         by_cur: dict[str, list[float]] = defaultdict(list)
         for c in results:
             if c["kind"] in kinds and (m := _money(c["award_value"])):
@@ -55,7 +56,7 @@ def guide(cases: list[dict]) -> dict:
                             "median": _fmt(statistics.median(xs)), "max": _fmt(max(xs))})
 
     offers = []
-    for label, kinds in GROUPS:
+    for label, kinds in groups:
         xs = [n for c in results if c["kind"] in kinds and (n := _first_int(c["offers"])) is not None]
         if xs:
             offers.append({"group": label, "n": len(xs), "median": f"{statistics.median(xs):g}",
@@ -139,6 +140,24 @@ def tips(g: dict) -> list[str]:
     return out
 
 
+def generic_tips(g: dict) -> list[str]:
+    out = []
+    if g["offers"]:
+        n = sum(o["n"] for o in g["offers"])
+        med = statistics.median([float(o["median"]) for o in g["offers"]])
+        out.append(f"Mediana liczby ofert: {med:g} (n={n}) — " +
+                   ("konkurencja jest nieliczna." if med <= 2 else "konkurencja jest realna, liczy się cena."))
+    if g["ratio"]:
+        r = g["ratio"]
+        out.append(f"Kwota umowy to mediana {r['median']} × wartości szacunkowej (n={r['n']}).")
+    cr = g["criteria"]
+    if cr["n"]:
+        out.append(f"Tylko cena: {cr['price_only']}/{cr['n']} postępowań ze znanymi kryteriami.")
+    if g["winners"]:
+        out.append("Najczęściej wygrywają: " + ", ".join(f"{w['name'][:40]} ({w['wins']})" for w in g["winners"][:3]) + ".")
+    return out
+
+
 def to_markdown(g: dict) -> list[str]:
     out = [f"<sub>Z {g['n_results']} rozstrzygniętych postępowań (wszystkie typy, poza freelance). "
            "Mała próba — traktuj jako orientację, nie cennik.</sub>", ""]
@@ -165,7 +184,7 @@ def to_markdown(g: dict) -> list[str]:
     return out
 
 
-def to_html(g: dict) -> str:
+def to_html(g: dict, generic: bool = False) -> str:
     """Same content as to_markdown, as HTML for the interactive report."""
     import html as h
 
@@ -179,7 +198,7 @@ def to_html(g: dict) -> str:
 
     out = [f'<p class="note">Z {g["n_results"]} rozstrzygniętych postępowań (wszystkie typy poza freelance). '
            "Mała próba — orientacja, nie cennik.</p>"]
-    t = tips(g)
+    t = generic_tips(g) if generic else tips(g)
     if t:
         out.append('<div class="ins"><b>Wnioski</b>' + "".join(f"<div>• {e(x)}</div>" for x in t) + "</div>")
     if g["amounts"]:

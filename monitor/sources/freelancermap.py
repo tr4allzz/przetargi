@@ -17,6 +17,7 @@ import re
 import time
 from datetime import date
 
+from .. import profile
 from ..models import Tender
 
 log = logging.getLogger(__name__)
@@ -75,7 +76,7 @@ def parse_page(text: str) -> list[dict]:
 def fetch(s, since: date) -> list[Tender]:
     since_s = since.isoformat()
     out: dict[str, Tender] = {}
-    for slug in SLUGS:
+    for slug in profile.q("freelancermap", SLUGS):
         time.sleep(SLEEP)
         r = s.get(f"{BASE}/projekte/{slug}", timeout=45, headers={"Accept": "text/html"})
         if r.status_code == 404:

@@ -15,6 +15,7 @@ import time
 from datetime import date
 
 from ..http import get_json
+from .. import profile
 from ..models import Tender
 
 log = logging.getLogger(__name__)
@@ -60,7 +61,7 @@ def fetch(s, since: date) -> list[Tender]:
         statuses += ["CLOSED", "RESOLVED"]
     calls = 0
     for status in statuses:
-        for q in QUERIES:
+        for q in profile.q("bk", QUERIES):
             for page in range(1, MAX_PAGES_PER_QUERY + 1):
                 time.sleep(SLEEP)
                 calls += 1

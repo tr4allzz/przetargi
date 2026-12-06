@@ -11,6 +11,7 @@ from datetime import date
 
 from ..config import QUERY_TERMS
 from ..http import post_json
+from .. import profile
 from ..models import Tender
 
 log = logging.getLogger(__name__)
@@ -183,8 +184,11 @@ def build_query(term: str, since: date) -> str:
 
 def fetch(s, since: date, terms: list[str] | None = None) -> list[Tender]:
     out: dict[str, Tender] = {}
-    for term in terms or QUERY_TERMS:
-        q = build_query(term, since)
+    queries = [build_query(term, since) for term in (terms or profile.q("ted", QUERY_TERMS))]
+    if profile.ACTIVE is not None and profile.ACTIVE.ted_cpv:
+        queries.append(f'classification-cpv IN ({" ".join(profile.ACTIVE.ted_cpv)}) '
+                       f'AND publication-date>={since.strftime("%Y%m%d")}')
+    for q in queries:
         for page in range(1, MAX_PAGES_PER_QUERY + 1):
             payload = {
                 "query": q,

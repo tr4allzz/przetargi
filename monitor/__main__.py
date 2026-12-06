@@ -24,8 +24,12 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--min-score", type=float, default=DEFAULT_MIN_SCORE)
     p.add_argument("--root", type=Path, default=Path("."))
     p.add_argument("--fail-if-all-sources-fail", action="store_true", default=True)
+    p.add_argument("--profile", default="", help="slug z profiles/<slug>.json (inna branża) albo 'all'")
     a = p.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
+    if a.profile:
+        from .profile_run import run_profiles
+        return run_profiles(a)
 
     today = date.today()
     s = session()

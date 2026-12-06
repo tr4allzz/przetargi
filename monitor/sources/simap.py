@@ -17,6 +17,7 @@ import time
 from datetime import date
 
 from ..http import get_json
+from .. import profile
 from ..models import Tender
 
 log = logging.getLogger(__name__)
@@ -118,7 +119,7 @@ def fetch(s, since: date) -> list[Tender]:
     since_s = since.isoformat()
     items: dict[str, dict] = {}
     calls = 0
-    for q in QUERIES:
+    for q in profile.q("simap", QUERIES):
         last = None
         for _ in range(MAX_PAGES_PER_QUERY):
             params = [("search", f"\"{q}\""), *LANGS] + ([("lastItem", last)] if last else [])

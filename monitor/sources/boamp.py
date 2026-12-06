@@ -16,6 +16,7 @@ import time
 from datetime import date
 
 from ..http import get_json
+from .. import profile
 from ..models import Tender
 
 log = logging.getLogger(__name__)
@@ -88,7 +89,7 @@ def to_tender(r: dict) -> Tender:
 def fetch(s, since: date) -> list[Tender]:
     out: dict[str, Tender] = {}
     calls = 0
-    for q in QUERIES:
+    for q in profile.q("boamp", QUERIES):
         where = f"({q}) AND dateparution >= date'{since.isoformat()}'"
         for offset in range(0, MAX_OFFSET, PAGE):
             time.sleep(SLEEP)

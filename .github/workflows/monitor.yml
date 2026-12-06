@@ -14,6 +14,15 @@ on:
       min_score:
         description: "Minimum relevance score (0-10)"
         default: "3"
+      profiles:
+        description: "Industry profiles to scan (profiles/*.json): all, none, or comma-separated slugs"
+        default: "all"
+      profiles_only:
+        description: "yes = skip the GxP/CSV scan, run only the profiles"
+        default: "no"
+      profile_days_back:
+        description: "Days back for profiles (e.g. 365 for a first backfill of a new profile)"
+        default: "2"
 
 permissions:
   contents: write
@@ -40,11 +49,18 @@ jobs:
       - run: python -m pytest -q
 
       - name: Scan sources
+        if: ${{ inputs.profiles_only != 'yes' }}
         run: |
           python -m monitor \
             --days-back "${{ inputs.days_back || '2' }}" \
             --sources "${{ inputs.sources || 'ted,oev,simap,boamp,contracts_finder,ezamowienia,bk,freelancermap' }}" \
             --min-score "${{ inputs.min_score || '3' }}"
+
+      - name: Scan industry profiles
+        if: ${{ (inputs.profiles || 'all') != 'none' }}
+        run: |
+          python -m monitor --profile "${{ inputs.profiles || 'all' }}" \
+            --days-back "${{ inputs.profile_days_back || '2' }}"
 
       - name: Commit results
         run: |
@@ -58,6 +74,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          [ "${{ inputs.profiles_only }}" = "yes" ] && exit 0
           n=$(cat reports/NEW_COUNT)
           if [ "$n" -gt 0 ]; then
             gh label create tenders --color 2D5A3E 2>/dev/null || true
