@@ -88,6 +88,14 @@ TEMPLATE = r"""<!DOCTYPE html>
 .kw{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 10px}
 .kw span{background:var(--line);border-radius:9px;padding:1px 8px;font-size:12px}
 .kw span.neg{background:var(--red-bg);color:var(--red)}
+.chat{display:flex;flex-direction:column;gap:10px;max-width:900px}
+.msgs{display:flex;flex-direction:column;gap:10px;min-height:120px}
+.m{padding:10px 14px;border-radius:12px;max-width:85%;white-space:normal;line-height:1.5}
+.m.u{align-self:flex-end;background:var(--accent);color:#fff}
+.m.a{align-self:flex-start;background:var(--card);border:1px solid var(--line)}
+.m.t{align-self:flex-start;color:var(--muted);font-size:12px;padding:0 4px}
+.ask{display:flex;gap:8px}.ask textarea{flex:1;font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px;min-height:46px;resize:vertical}
+.sugg{display:flex;flex-wrap:wrap;gap:6px}.sugg button{font:inherit;font-size:12.5px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 10px;cursor:pointer;color:var(--fg)}
 </style>
 </head>
 <body>
@@ -118,7 +126,7 @@ const isNew = r => r.first_seen && r.first_seen >= D.recent;
 const store = { get(k){ try { return localStorage.getItem('pp.' + k); } catch(e) { return null; } },
   set(k, v){ try { localStorage.setItem('pp.' + k, v); } catch(e) {} } };
 const TABS = [['otwarte','Otwarte','open'],['wyniki','Wyniki (do wyceny)','results'],['pozostale','Pozostałe','rest'],
-  ['jak-startowac','Jak startować',null],['profil','Parametry profilu',null],['edytor','Nowy / edytuj profil',null]];
+  ['czat','Czat',null],['jak-startowac','Jak startować',null],['profil','Parametry profilu',null],['edytor','Nowy / edytuj profil',null]];
 let P = null, cur = 'otwarte', sort = null, openRow = null;
 
 function filtered(rows) {
@@ -268,6 +276,86 @@ async function listDrafts() {
   } catch (e) { el.textContent = 'Nie udało się wczytać szkiców.'; }
 }
 
+
+/* ---------- chat ---------- */
+const CHAT = { msgs: [], busy: false, ctrl: null };
+const ALLROWS = () => D.profiles.flatMap(p => ['open', 'results', 'rest'].flatMap(k => p.tabs[k].map(r => ({ ...r, profile: p.slug, status: k }))));
+const brief = r => ({ profile: r.profile, status: r.status, title: r.title, buyer: r.buyer, country: r.country, kind: r.kind,
+  published: r.published, deadline: r.deadline, estimated: r.estimated_value, award: r.award_value, offers: r.offers,
+  winners: (r.winners || []).slice(0, 3), score: r.score, url: r.url });
+const CHAT_TOOLS = [
+  { name: 'search_tenders', description: 'Przeszukaj zebrane przetargi (wszystkie profile). Zwraca do `limit` pozycji z tytułem, zamawiającym, krajem, terminem, kwotami, liczbą ofert, zwycięzcami i linkiem.',
+    inputSchema: { type: 'object', properties: {
+      text: { type: 'string', description: 'słowa do znalezienia w tytule/zamawiającym/zwycięzcy (opcjonalne)' },
+      profile: { type: 'string', description: 'slug profilu; puste = wszystkie' },
+      status: { type: 'string', enum: ['open', 'results', 'rest', 'all'], description: 'open = termin w przyszłości, results = rozstrzygnięte z wynikiem, rest = zamknięte bez wyniku' },
+      country: { type: 'string', description: 'kod kraju, np. DE, PL, FR' }, kind: { type: 'string' },
+      min_score: { type: 'number' }, published_from: { type: 'string', description: 'YYYY-MM-DD' },
+      limit: { type: 'number', description: 'domyślnie 25, max 60' } } },
+    execute(i) {
+      const q = (i.text || '').toLowerCase().split(/\s+/).filter(Boolean);
+      let rows = ALLROWS().filter(r => (!i.profile || r.profile === i.profile) && (!i.status || i.status === 'all' || r.status === i.status) &&
+        (!i.country || r.country === String(i.country).toUpperCase()) && (!i.kind || r.kind === i.kind) && r.score >= (i.min_score || 0) &&
+        (!i.published_from || (r.published || '') >= i.published_from) &&
+        q.every(w => [r.title, r.buyer, (r.winners || []).join(' ')].join(' ').toLowerCase().includes(w)));
+      rows.sort((a, b) => (b.score - a.score) || String(b.published).localeCompare(String(a.published)));
+      return { total: rows.length, items: rows.slice(0, Math.min(i.limit || 25, 60)).map(brief) };
+    } },
+  { name: 'tender_details', description: 'Pełne szczegóły jednej pozycji (kryteria, wadium, warunki, czas realizacji, wszystkie ogłoszenia) po jej url.',
+    inputSchema: { type: 'object', properties: { url: { type: 'string' } }, required: ['url'] },
+    execute(i) { const r = ALLROWS().find(x => x.url === i.url); if (!r) throw new Error('Nie znaleziono'); return r; } },
+  { name: 'profile_overview', description: 'Parametry profilu (słowa kluczowe, wykluczenia, CPV, źródła), liczby pozycji i podsumowanie kwot/ofert/zwycięzców.',
+    inputSchema: { type: 'object', properties: { profile: { type: 'string' } } },
+    execute(i) { const p = D.profiles.find(x => x.slug === i.profile) || P; const div = document.createElement('div'); div.innerHTML = p.guideHtml;
+      return { slug: p.slug, name: p.name, description: p.description, params: p.raw, last_scan: p.meta,
+        counts: { open: p.tabs.open.length, results: p.tabs.results.length, rest: p.tabs.rest.length }, guide: div.innerText.slice(0, 4000) }; } },
+];
+function intro() {
+  return `Jesteś asystentem do analizy przetargów publicznych w aplikacji „Monitor przetargów”. Dziś jest ${D.today}.
+Masz narzędzia do przeszukiwania przetargów zebranych przez codzienny skan (TED, e-Zamówienia, Baza Konkurencyjności, oeffentlichevergabe.de, simap, BOAMP, Contracts Finder). Profile: ${D.profiles.map(p => `${p.slug} („${p.name}”)`).join(', ')}. Aktualnie wybrany: ${P.slug}.
+Zasady: odpowiadaj po polsku, zwięźle; opieraj się wyłącznie na danych z narzędzi (nie wymyślaj przetargów ani kwot); podawaj tytuł, zamawiającego, kraj, termin lub kwotę i link; gdy danych brak, powiedz to wprost; na końcu jedno zdanie o pewności/zastrzeżeniach. Nie masz dostępu do internetu — tylko do zebranej bazy.`;
+}
+function renderMsg(m) {
+  const html = esc(m.text).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(https:\/\/[^\s<)]+)/g, '<a href="$1" target="_blank" rel="noopener">link</a>').replace(/\n/g, '<br>');
+  return `<div class="m ${m.role === 'user' ? 'u' : m.role === 'tool' ? 't' : 'a'}">${html || '…'}</div>`;
+}
+function chatHtml() {
+  const sugg = ['Co jest teraz otwarte i do kiedy?', 'Kto najczęściej wygrywa i za ile?', 'Pokaż największe kontrakty z ostatniego roku', 'Jakie słowa dodać do profilu, żeby mniej było szumu?'];
+  return `<div class="chat"><p class="note">Pytaj o zebrane przetargi. Claude przeszukuje bazę tej strony (bez dostępu do internetu) i podaje źródła.</p>
+  <div class="msgs" id="c_msgs">${CHAT.msgs.filter(m => m.role !== 'ctx').map(renderMsg).join('')}</div>
+  <div class="sugg" id="c_sugg">${CHAT.msgs.length ? '' : sugg.map(s => `<button>${esc(s)}</button>`).join('')}</div>
+  <div class="ask"><textarea id="c_in" placeholder="Np. które przetargi z Niemiec mają więcej niż 3 oferty?"></textarea>
+  <div style="display:flex;flex-direction:column;gap:6px"><button class="btn" id="c_send">Wyślij</button><button class="btn sec" id="c_clear">Wyczyść</button></div></div>
+  <div class="msg" id="c_err"></div></div>`;
+}
+function bindChat() {
+  $('#c_send').onclick = sendChat; $('#c_clear').onclick = () => { if (CHAT.ctrl) CHAT.ctrl.abort(); CHAT.msgs = []; CHAT.busy = false; $('#view').innerHTML = chatHtml(); bindChat(); };
+  $('#c_in').onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendChat(); } };
+  document.querySelectorAll('#c_sugg button').forEach(b => b.onclick = () => { $('#c_in').value = b.textContent; sendChat(); });
+}
+async function sendChat() {
+  const text = $('#c_in').value.trim(); if (!text || CHAT.busy) return;
+  const sample = await useCap('sample');
+  if (!sample) { $('#c_err').textContent = 'Czat działa tylko w opublikowanym artefakcie w Claude.'; return; }
+  CHAT.busy = true; $('#c_in').value = ''; $('#c_sugg').innerHTML = ''; $('#c_err').textContent = '';
+  CHAT.msgs.push({ role: 'user', text });
+  const ans = { role: 'assistant', text: '' }; CHAT.msgs.push(ans);
+  const box = $('#c_msgs'); box.insertAdjacentHTML('beforeend', renderMsg({ role: 'user', text }) + renderMsg(ans));
+  const live = box.lastElementChild;
+  const history = CHAT.msgs.filter(m => m.role === 'user' || (m.role === 'assistant' && m !== ans && m.text));
+  const input = history.map((m, i) => ({ role: m.role, content: i === 0 ? intro() + '\n\nPytanie: ' + m.text : m.text }));
+  CHAT.ctrl = new AbortController();
+  try {
+    const out = await sample(input, { tools: CHAT_TOOLS, modelTier: 'default', cache: false, signal: CHAT.ctrl.signal,
+      onText: ({ text }) => { ans.text = text; live.innerHTML = renderMsg(ans).replace(/^<div[^>]*>|<\/div>$/g, ''); } });
+    ans.text = out.text || ans.text;
+  } catch (e) {
+    ans.text = ans.text || (e && e.code === 'rate_limited' ? 'Za dużo zapytań — spróbuj za chwilę.' : e && e.code === 'not_granted' ? 'Brak zgody na zapytania do Claude.' : 'Nie udało się: ' + (e && e.message || e));
+  }
+  live.innerHTML = renderMsg(ans).replace(/^<div[^>]*>|<\/div>$/g, '');
+  CHAT.busy = false;
+}
+
 /* ---------- main render ---------- */
 function render() {
   $('#tabs').innerHTML = TABS.map(([id, label, key]) => `<button class="tab ${id === cur ? 'on' : ''}" data-id="${id}">${label}${key ? `<span class="n">${filtered(P.tabs[key]).length}</span>` : ''}</button>`).join('');
@@ -276,6 +364,7 @@ function render() {
   if (key) $('#view').innerHTML = table(cur, filtered(P.tabs[key]));
   else if (cur === 'jak-startowac') $('#view').innerHTML = P.guideHtml;
   else if (cur === 'profil') $('#view').innerHTML = renderProfileInfo();
+  else if (cur === 'czat') { if (!$('#c_msgs')) { $('#view').innerHTML = chatHtml(); bindChat(); } }
   else if (cur === 'edytor' && !$('#e_name')) {
     $('#view').innerHTML = editorHtml();
     $('#e_ai').onclick = suggest; $('#e_save').onclick = save; $('#e_load').onclick = () => fillForm(P.raw);
