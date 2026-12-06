@@ -114,12 +114,17 @@ def q(source: str, default: list[str]) -> list[str]:
     return ACTIVE.query(source) if ACTIVE is not None else list(default)
 
 
+LEGACY_TITLE = re.compile(r"^[A-Z][^:]{1,40}-[^:]{1,60}: ")
 ISO3 = {"DEU": "DE", "POL": "PL", "CHE": "CH", "AUT": "AT", "FRA": "FR", "GBR": "GB", "UK": "GB", "CZE": "CZ"}
 
 
 def score_generic(t, p: Profile):
     """Score a Tender against a profile (0–10) and set kind/matched. Mutates and returns t."""
     title = t.title or ""
+    # Pre-2024 TED titles are just "Country-City: <CPV label>": the words come from the CPV list, not the buyer.
+    legacy = bool(LEGACY_TITLE.match(title))
+    if legacy:
+        title = ""
     text = f"{title}\n{t.description or ''}"
     raw, matched, title_hit = 0.0, [], False
     for w, label, rx in p.terms:
@@ -130,18 +135,24 @@ def score_generic(t, p: Profile):
         elif rx.search(text):
             raw += w
             matched.append(label)
-    cpv_hit = False
+    # CPV: exact 8-digit match (or shorter prefix if the profile gives one); count the best code once.
+    # A CPV-only hit counts only for focused notices — building-maintenance tenders list 20+ codes.
+    best, best_code = 0.0, ""
     for code in t.cpv or []:
         for prefix, bonus in p.cpv.items():
-            if code.startswith(prefix.rstrip("0") or prefix):
-                raw += bonus
-                matched.append(f"CPV {prefix}")
-                cpv_hit = True
-                break
-    if not matched or not (title_hit or cpv_hit):
+            if (code == prefix if len(prefix) >= 8 else code.startswith(prefix)) and bonus > best:
+                best, best_code = bonus, prefix
+    cpv_hit = bool(best) and (title_hit or len(t.cpv or []) <= 5)
+    if cpv_hit:
+        raw += best
+        matched.append(f"CPV {best_code}")
+    term_hit = any(not m.startswith("CPV") for m in matched)
+    if not matched or not (title_hit or cpv_hit) or (legacy and not (cpv_hit and term_hit)):
         raw = 0.0   # keyword only deep in a long description is not enough
+    # Pre-2024 TED titles are just "Country-City: <CPV label>", so judge exclusions on the description too.
+    neg_text = f"{t.title}\n{(t.description or '')[:1500]}" if legacy else title
     for w, label, rx in p.negative:
-        if rx.search(title):
+        if rx.search(neg_text):
             raw -= w
             matched.append(f"-{label}")
     if any(c.startswith(tuple(p.cpv_negative)) for c in t.cpv or []) and p.cpv_negative:
