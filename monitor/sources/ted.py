@@ -198,14 +198,18 @@ def fetch(s, since: date, terms: list[str] | None = None) -> list[Tender]:
                 "scope": "ALL",
                 "paginationMode": "PAGE_NUMBER",
             }
-            data = post_json(s, URL, payload)
+            try:
+                data = post_json(s, URL, payload)
+            except Exception as e:  # noqa: BLE001 — one bad query (e.g. CPV syntax) must not kill the source
+                log.warning("ted query failed %r: %s", q[:80], e)
+                break
             notices = data.get("notices") or []
             for n in notices:
                 t = to_tender(n)
                 if t.source_id:
                     out[t.key] = t
             total = data.get("totalNoticeCount") or 0
-            log.info("ted %r page %d: %d notices (total %s)", term, page, len(notices), total)
+            log.info("ted %r page %d: %d notices (total %s)", q[:60], page, len(notices), total)
             if len(notices) < PAGE_LIMIT or page * PAGE_LIMIT >= total:
                 break
     return list(out.values())

@@ -250,3 +250,25 @@ def test_boamp_to_tender():
     t = boamp.to_tender(r)
     assert t.key == "boamp:26-1" and t.deadline == "2026-12-09 12:00"
     assert "GAMP 5" in t.description and t.cpv == ["72000000"]
+
+
+def test_ted_fetch_runs_all_queries(monkeypatch):
+    from datetime import date
+    from monitor import profile as prof
+    from monitor.sources import ted
+    seen = []
+
+    def fake_post(s, url, payload):
+        seen.append(payload["query"])
+        if "classification-cpv" in payload["query"]:
+            raise RuntimeError("400")
+        return {"notices": [], "totalNoticeCount": 0}
+    monkeypatch.setattr(ted, "post_json", fake_post)
+    assert ted.fetch(None, date(2026, 12, 1), terms=["a"]) == []
+    p = prof.Profile.from_dict({"slug": "x", "keywords": {"de": ["Gitterbox"]}, "ted_cpv": ["44619500"]})
+    prof.activate(p)
+    try:
+        ted.fetch(None, date(2026, 12, 1))
+    finally:
+        prof.activate(None)
+    assert any("Gitterbox" in q for q in seen) and any("classification-cpv" in q for q in seen)
