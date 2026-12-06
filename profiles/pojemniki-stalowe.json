@@ -146,7 +146,11 @@
     "conteneurs enterrés",
     "contenedores soterrados",
     "cargo",
-    "kontejner"
+    "kontejner",
+    "Elektroschrott",
+    "Verwertung",
+    "Schrott",
+    "scrap"
   ],
   "cpv": {
     "44619300": 4,
