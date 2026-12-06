@@ -181,6 +181,7 @@ function renderProfileInfo() {
 }
 
 /* ---------- editor ---------- */
+const useCap = async name => { try { return window.claude && window.claude.use ? await window.claude.use(name) : null; } catch (e) { return null; } };
 const LANGS = ['pl', 'en', 'de', 'fr'];
 const lines = s => s.split(/[\n,;]+/).map(x => x.trim()).filter(Boolean);
 const slugify = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ł/g, 'l').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
@@ -230,7 +231,7 @@ function fillForm(p) {
 async function suggest() {
   const msg = $('#e_aimsg'), desc = $('#e_desc').value.trim();
   if (!desc) { msg.textContent = 'Najpierw opisz ofertę.'; return; }
-  const sample = await claude.use('sample');
+  const sample = await useCap('sample');
   if (!sample) { msg.textContent = 'Podpowiedzi Claude nie są dostępne w tym widoku.'; return; }
   $('#e_ai').disabled = true; msg.textContent = 'Claude układa parametry…';
   const prompt = `Jesteś ekspertem od zamówień publicznych w UE. Na podstawie opisu oferty firmy przygotuj parametry wyszukiwania przetargów.
@@ -251,14 +252,14 @@ let dbRef = null;
 async function save() {
   const p = readForm(), msg = $('#e_msg');
   if (!p.slug || !Object.keys(p.keywords).length) { msg.textContent = 'Podaj nazwę i choć jedno słowo kluczowe.'; return; }
-  dbRef = dbRef || await claude.use('db');
+  dbRef = dbRef || await useCap('db');
   if (!dbRef) { msg.textContent = 'Zapisywanie niedostępne — skopiuj JSON i wklej go w czacie.'; return; }
   try { await dbRef.doc('profiles/' + p.slug).set({ ...p, updated: new Date().toISOString() });
     msg.innerHTML = `Zapisano jako <b>${esc(p.slug)}</b>. Napisz w czacie: „dodaj profil ${esc(p.slug)}”.`; listDrafts(); }
   catch (e) { msg.textContent = 'Zapis nie powiódł się: ' + (e && e.message || e); }
 }
 async function listDrafts() {
-  dbRef = dbRef || await claude.use('db'); const el = $('#e_list'); if (!el) return;
+  dbRef = dbRef || await useCap('db'); const el = $('#e_list'); if (!el) return;
   if (!dbRef) { el.textContent = 'Zapisane szkice są niedostępne w tym widoku.'; return; }
   try { const snap = await dbRef.collection('profiles').get();
     const docs = (snap.docs || snap || []).map(d => (typeof d.data === 'function' ? d.data() : d)).filter(Boolean);
