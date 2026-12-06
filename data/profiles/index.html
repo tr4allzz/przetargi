@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monitor przetargów — profile branżowe</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--fg:#1d1d1b;--muted:#6b6b66;--line:#e4e4df;--accent:#1f5fbf;--accent-bg:#e8f0fc;
+--red:#b42318;--red-bg:#fdecea;--amber:#9a6700;--amber-bg:#fff4d6;--green:#1a7f37;--green-bg:#e6f4ea;}
+@media (prefers-color-scheme:dark){:root{--bg:#161615;--card:#1f1f1e;--fg:#ececea;--muted:#9b9b95;--line:#33332f;
+--accent:#7aa7ff;--accent-bg:#1e2a40;--red:#ff8a80;--red-bg:#3a1f1d;--amber:#f0c060;--amber-bg:#3a3020;--green:#7ee2a0;--green-bg:#1c3324;}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:16px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer}
+.kpi:hover{border-color:var(--accent)}
+.kpi b{display:block;font-size:26px;line-height:1.1}
+.kpi span{color:var(--muted);font-size:12.5px}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-top:8px}
+.tab{background:none;border:0;border-bottom:2px solid transparent;padding:9px 12px;color:var(--muted);font:inherit;cursor:pointer}
+.tab.on{color:var(--fg);border-bottom-color:var(--accent);font-weight:600}
+.tab .n{display:inline-block;min-width:20px;padding:0 6px;margin-left:4px;border-radius:9px;background:var(--line);font-size:12px;text-align:center}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0}
+.bar input[type=search]{flex:1;min-width:200px}
+input,select{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+label.ck{display:flex;gap:6px;align-items:center;color:var(--muted)}
+.note{color:var(--muted);font-size:13px;margin:0 0 10px}
+.ins{background:var(--accent-bg);border-radius:10px;padding:10px 14px;margin-bottom:12px}
+.ins div{margin:2px 0}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--muted);font-weight:600;background:var(--bg);cursor:pointer;user-select:none;white-space:nowrap}
+tr.r{cursor:pointer}tr.r:hover td{background:var(--accent-bg)}
+td.num,th.num{text-align:right;white-space:nowrap}
+.clamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+td.t{min-width:240px}
+td.t a{color:var(--fg);font-weight:500;text-decoration:none}td.t a:hover{color:var(--accent);text-decoration:underline}
+.muted{color:var(--muted)}
+.pill{display:inline-block;padding:1px 7px;border-radius:9px;font-size:11.5px;background:var(--line);white-space:nowrap}
+.new{background:var(--green-bg);color:var(--green);font-weight:600}
+.dl-red{background:var(--red-bg);color:var(--red);font-weight:600}
+.dl-amber{background:var(--amber-bg);color:var(--amber);font-weight:600}
+.sc{font-variant-numeric:tabular-nums;font-weight:600}
+tr.det td{background:var(--bg);font-size:13px}
+.det dl{display:grid;grid-template-columns:170px 1fr;gap:4px 12px;margin:4px 0}
+.det dt{color:var(--muted)}.det dd{margin:0}
+.cards{display:grid;gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card h3{margin:0 0 6px;font-size:16px}.card h3 a{color:var(--fg);text-decoration:none}.card h3 a:hover{color:var(--accent)}
+.empty{padding:30px;text-align:center;color:var(--muted);background:var(--card);border:1px dashed var(--line);border-radius:10px}
+.foot{margin-top:28px;color:var(--muted);font-size:12.5px}
+.foot li{margin:2px 0}
+#view h3{font-size:15px;margin:18px 0 8px}#view table+h3{margin-top:22px}
+@media (max-width:700px){.hide-m{display:none}.det dl{grid-template-columns:1fr}}
+
+.top{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.top select{font-weight:600}
+.pdesc{color:var(--muted);font-size:13px;margin:6px 0 0;max-width:900px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:800px){.grid2{grid-template-columns:1fr}}
+.field{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}
+.field label{font-size:12.5px;color:var(--muted);font-weight:600}
+.field textarea{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-height:70px;resize:vertical}
+.btn{font:inherit;border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:8px;padding:8px 14px;cursor:pointer}
+.btn.sec{background:transparent;color:var(--accent)}
+.btn:disabled{opacity:.5;cursor:default}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips label{display:flex;gap:5px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:4px 9px;font-size:13px}
+.msg{font-size:13px;margin-top:8px}
+.kw{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 10px}
+.kw span{background:var(--line);border-radius:9px;padding:1px 8px;font-size:12px}
+.kw span.neg{background:var(--red-bg);color:var(--red)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><h1 style="margin:0">Monitor przetargów</h1><select id="prof"></select></div>
+<p class="pdesc" id="pdesc"></p>
+<div class="kpis" id="kpis"></div>
+<div class="tabs" id="tabs"></div>
+<div class="bar" id="bar">
+  <input type="search" id="q" placeholder="Szukaj: tytuł, zamawiający, zwycięzca…">
+  <select id="country"><option value="">Wszystkie kraje</option></select>
+  <select id="kind"><option value="">Każdy typ</option></select>
+  <select id="minscore"><option value="0">Każdy score</option><option value="5">score ≥ 5</option><option value="7">score ≥ 7</option></select>
+  <label class="ck"><input type="checkbox" id="onlynew"> tylko nowe (2 dni)</label>
+</div>
+<div id="view"></div>
+</div>
+<script id="data" type="application/json">{"today": "2026-12-06", "recent": "2026-12-04", "profiles": [{"slug": "pojemniki-stalowe", "name": "Stalowe pojemniki transportowe i ich regeneracja", "description": "Stalowe pojemniki transportowe wielokrotnego użytku (metal RTP): skrzynie/kontenery z blachy i siatki stalowej, często składane (ET BOX), do transportu i magazynowania części, preform PET, komponentów. Regeneracja i naprawa pojemników stalowych: przegląd, prostowanie, spawanie, wymiana elementów, malowanie/ocynk. Klienci: automotive, producenci opakowań PET, logistyka, przemysł ciężki, magazyny centralne.", "raw": {"slug": "pojemniki-stalowe", "name": "Stalowe pojemniki transportowe i ich regeneracja", "description": "Stalowe pojemniki transportowe wielokrotnego użytku (metal RTP): skrzynie/kontenery z blachy i siatki stalowej, często składane (ET BOX), do transportu i magazynowania części, preform PET, komponentów. Regeneracja i naprawa pojemników stalowych: przegląd, prostowanie, spawanie, wymiana elementów, malowanie/ocynk. Klienci: automotive, producenci opakowań PET, logistyka, przemysł ciężki, magazyny centralne.", "keywords": {"pl": ["pojemnik stalowy", "pojemniki stalowe", "pojemnik metalowy", "pojemniki metalowe", "skrzynia metalowa", "skrzynie metalowe", "skrzynia stalowa", "kontener siatkowy", "kontenery siatkowe", "pojemnik siatkowy", "pojemniki siatkowe", "pojemnik składany", "opakowanie zwrotne", "opakowania zwrotne", "opakowania wielokrotnego użytku", "paletopojemnik", "paletopojemniki", "regeneracja pojemników", "naprawa pojemników", "skrzyń metalowych", "skrzyń stalowych"], "en": ["steel container", "steel containers", "metal container", "wire mesh box", "mesh pallet", "collapsible metal container", "returnable transport packaging", "reusable transport packaging", "returnable packaging", "stillage", "stillages", "metal pallet box", "steel pallet box", "container repair", "container refurbishment"], "de": ["Gitterbox", "Gitterboxen", "Gitterboxpalette", "Gitterboxpaletten", "Stahlbehälter", "Metallbehälter", "Mehrwegbehälter", "Mehrwegverpackung", "Boxpalette", "Boxpaletten", "Stahlgitterbox", "Behälterreparatur", "Ladungsträger aus Stahl", "Sonderladungsträger"], "fr": ["caisse grillagée", "conteneur grillagé", "caisse palette métallique", "conteneur métallique", "emballage réutilisable", "bac métallique"]}, "terms": [{"label": "RTP / ET BOX", "rx": "\\bRTP\\b|\\bET[ -]?BOX", "weight": 3}, {"label": "preformy PET", "rx": "preform", "weight": 1}], "negative": ["jednorazowe", "karton", "kartony", "tektur", "Karton", "cardboard", "kontener morski", "kontenery morskie", "Seecontainer", "shipping container", "freight container", "ISO container", "odpady", "odpadów", "śmieci", "Abfall", "Müll", "waste", "refuse", "recycling", "déchets", "ordures", "plastikowe", "tworzywa", "Kunststoff", "plastic", "plastique", "kontener biurowy", "kontener socjalny", "kontener sanitarny", "kontener mieszkalny", "Wohncontainer", "Bürocontainer", "office container", {"label": "beczki / IBC (słabo)", "rx": "beczk|\\bIBC\\b|Fass|Fässer|barrel|drum", "weight": 2}], "cpv": {"44619300": 4, "44619500": 4, "44619000": 1, "44619100": 2, "44613400": 1, "50514000": 4, "44618100": 1}, "cpv_negative": ["446137", "446138", "34928480", "446133", "44619400"], "kinds": [{"name": "naprawa / regeneracja", "words": ["napraw", "regeneracj", "remont", "repair", "refurbish", "Reparatur", "Instandsetzung", "réparation", "remise en état", "Wartung", "serwis", "konserwacj", "maintenance"]}, {"name": "śledzenie / tracking", "words": ["śledzeni", "tracking", "RFID", "telemetr", "Ortung"]}, {"name": "dostawa pojemników", "words": ["dostaw", "zakup", "supply", "purchase", "Lieferung", "Beschaffung", "fourniture", "acquisition"]}], "ted_cpv": ["44619300", "44619500", "50514000"], "queries": {"ezamowienia": ["pojemnik", "pojemnik", "skrzyń", "skrzyni", "skrzynie", "paletopojemnik", "kontener", "siatkow", "opakowań zwrotnych", "opakowania zwrotne"], "bk": ["pojemniki stalowe", "pojemniki metalowe", "pojemnik stalowy", "skrzynie metalowe", "kontener siatkowy", "pojemniki siatkowe", "paletopojemniki", "opakowania zwrotne", "pojemniki transportowe", "regeneracja pojemników"]}, "sources": ["ted", "oev", "simap", "boamp", "contracts_finder", "ezamowienia", "bk"], "countries": [], "min_score": 3.0}, "meta": {"slug": "pojemniki-stalowe", "name": "Stalowe pojemniki transportowe i ich regeneracja", "description": "Stalowe pojemniki transportowe wielokrotnego użytku (metal RTP): skrzynie/kontenery z blachy i siatki stalowej, często składane (ET BOX), do transportu i magazynowania części, preform PET, komponentów. Regeneracja i naprawa pojemników stalowych: przegląd, prostowanie, spawanie, wymiana elementów, malowanie/ocynk. Klienci: automotive, producenci opakowań PET, logistyka, przemysł ciężki, magazyny centralne.", "run": "2026-12-06", "stats": {"ted": "BŁĄD: NameError: name 'term' is not defined", "oev": "ok — przeskanowano 289883, istotnych 17, nowych 17 (okno 365 dni)", "simap": "ok — przeskanowano 0, istotnych 0, nowych 0 (okno 365 dni)", "boamp": "ok — przeskanowano 455, istotnych 0, nowych 0 (okno 365 dni)", "contracts_finder": "ok — przeskanowano 1799, istotnych 0, nowych 0 (okno 60 dni)", "ezamowienia": "ok — przeskanowano 7544, istotnych 1, nowych 1 (okno 365 dni)", "bk": "ok — przeskanowano 499, istotnych 0, nowych 0 (okno 365 dni)"}, "new": 18, "count": 18}, "kinds": ["naprawa / regeneracja", "śledzenie / tracking", "dostawa pojemników", "inne"], "tabs": {"open": [{"title": "Bieżące utrzymanie fontann na terenie miasta Starachowice w latach 2027-2028 r.  (...)", "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df51e0-30d1-c0c7-70de-230001fc328e", "buyer": "Gmina Starachowice", "kind": "naprawa / regeneracja", "score": 4.0, "published": "2026-12-04", "deadline": "2026-12-14T10:00", "estimated_value": "412 291 PLN", "award_value": "", "lowest_offer": "", "highest_offer": "", "offers": "", "winners": [], "winner_info": [], "criteria": ["Cena 60,00", "Wysokość kary umownej odnośnie usunięcia awarii na obiektach 40,00"], "procedure": "Zamówienie udzielane jest w trybie podstawowym na podstawie: art. 275 pkt 1 ustawy", "duration": "do 2028-12-31", "framework": "", "deposit": "Nie", "conditions": "zostały opisane w części SWZ odnoszącej się do wymaganych warunków udziału. Jeżeli oferta Wykonawców wspólnie ubiegających się o udzielenie zamówienia, została wybrana, Zamawiający żąda przed zawarciem umowy w sprawie zamówienia publicznego kopii umowy regulującej współpracę tych Wykonawców. Wykonawcy składający ofertę wspólną mają obowiązek w formularzu „OFERTA” dokładnie wskazać dane (nazwa firmy, adres) wszystkich Wykonawców. Zasady składania ofert wspólnych regulują zapisy pkt 12 SWZ.", "contract_date": "", "result_published": "", "matched": ["CPV 50514000"], "source": "ezamowienia", "links": [["ContractNotice", "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df51e0-30d1-c0c7-70de-230001fc328e"]], "country": "PL", "first_seen": "2026-12-06", "date": "2026-12-04"}], "results": [{"title": "Rahmenvereinbarung über Instandhaltung POL-Lager FlPl Laage und MSpt Hohe Düne", "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=0f980886-dad4-47e1-8eec-0e4818b2d477&noticeVersion=01", "buyer": "Bundeswehr-Dienstleistungszentrum Rostock", "kind": "dostawa pojemników", "score": 4.0, "published": "2026-04-28", "deadline": "", "estimated_value": "", "award_value": "", "lowest_offer": "", "highest_offer": "", "offers": "1", "winners": ["Va-Engineering"], "winner_info": [], "criteria": [], "procedure": "Restricted", "duration": "", "framework": "", "deposit": "", "conditions": "", "contract_date": "", "result_published": "2026-11-10", "matched": ["CPV 50514000"], "source": "oev", "links": [["award", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=0f980886-dad4-47e1-8eec-0e4818b2d477&noticeVersion=01"], ["tender", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=86755d26-6494-4c66-851f-a269affc3874&noticeVersion=01"], ["tender", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=82d477d3-1197-4302-905d-56b8a6395ea1&noticeVersion=01"], ["tender", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c8d0389d-e901-49a7-9965-bab80bed7525&noticeVersion=01"]], "country": "DE", "first_seen": "2026-12-06", "date": "2026-11-10"}, {"title": "Lagerung, Reinigung/Instandhaltung und Disposition des Münztransportbehälterbestandes sowie Veranlassung der Transporte vom 01.04.2026 bis 31.03.2030", "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=d9c5c9c0-fa3f-4c8a-a131-74540ef6614d&noticeVersion=01", "buyer": "Bundesverwaltungsamt (BVA)\nObere Bundesbehörde", "kind": "naprawa / regeneracja", "score": 6.0, "published": "2025-12-01", "deadline": "", "estimated_value": "1 EUR", "award_value": "", "lowest_offer": "", "highest_offer": "", "offers": "1", "winners": ["Schuon GmbH"], "winner_info": [], "criteria": [], "procedure": "Open", "duration": "", "framework": "", "deposit": "", "conditions": "", "contract_date": "", "result_published": "2026-03-26", "matched": ["Metallbehälter", "CPV 44619500"], "source": "oev", "links": [["award", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=d9c5c9c0-fa3f-4c8a-a131-74540ef6614d&noticeVersion=01"], ["tender", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4da9df29-a6b6-40fc-a9ee-3db5c6101b0f&noticeVersion=02"]], "country": "DE", "first_seen": "2026-12-06", "date": "2026-03-26"}], "rest": [{"title": "Rahmenvertrag Lieferung Euro-Gitterboxpaletten auf Abruf in Teilmengen", "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26068414&noticeVersion=1", "buyer": "Berliner Wasserbetriebe", "kind": "dostawa pojemników", "score": 7.0, "published": "2026-11-21", "deadline": "", "estimated_value": "", "award_value": "", "lowest_offer": "", "highest_offer": "", "offers": "", "winners": [], "winner_info": [], "criteria": [], "procedure": "Direct award", "duration": "", "framework": "", "deposit": "", "conditions": "", "contract_date": "", "result_published": "", "matched": ["Gitterbox", "CPV 44619500"], "source": "oev", "links": [["tender", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26068414&noticeVersion=1"]], "country": "DE", "first_seen": "2026-12-06", "date": "2026-11-21"}, {"title": "B9 Kanalsanierung bei Bacharach", "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=24805210&noticeVersion=1", "buyer": "LBM Worms", "kind": "inne", "score": 4.0, "published": "2025-12-17", "deadline": "", "estimated_value": "", "award_value": "", "lowest_offer": "", "highest_offer": "", "offers": "", "winners": [], "winner_info": [], "criteria": [], "procedure": "Public announcement", "duration": "", "framework": "", "deposit": "", "conditions": "", "contract_date": "", "result_published": "", "matched": ["CPV 50514000"], "source": "oev", "links": [["tender", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=24805210&noticeVersion=1"]], "country": "DE", "first_seen": "2026-12-06", "date": "2025-12-17"}, {"title": "Diboranservice", "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25363580&noticeVersion=1", "buyer": "Max-Planck-Institut für Plasmaphysik, Teilinstitut Greifswald", "kind": "inne", "score": 4.0, "published": "2026-05-18", "deadline": "", "estimated_value": "", "award_value": "", "lowest_offer": "", "highest_offer": "", "offers": "", "winners": [], "winner_info": [], "criteria": [], "procedure": "", "duration": "", "framework": "", "deposit": "", "conditions": "", "contract_date": "", "result_published": "", "matched": ["CPV 50514000"], "source": "oev", "links": [["award", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25363580&noticeVersion=1"]], "country": "DE", "first_seen": "2026-12-06", "date": "2026-05-18"}, {"title": "159181/66379 RV über die Ausführung von Instandhaltungsarbeiten an den Tankanlagen in diversen  Betriebsstellen der Berliner Wasserbetriebe in Berlin und Brandenburg.", "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25431932&noticeVersion=1", "buyer": "Berliner Wasserbetriebe", "kind": "naprawa / regeneracja", "score": 4.0, "published": "2026-06-04", "deadline": "", "estimated_value": "", "award_value": "", "lowest_offer": "", "highest_offer": "", "offers": "", "winners": [], "winner_info": [], "criteria": [], "procedure": "Direct award", "duration": "", "framework": "", "deposit": "", "conditions": "", "contract_date": "", "result_published": "", "matched": ["CPV 50514000"], "source": "oev", "links": [["tender", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25431932&noticeVersion=1"]], "country": "DE", "first_seen": "2026-12-06", "date": "2026-06-04"}, {"title": "Grundinstandsetzung der Klapptorlager mit außen liegenden Antriebsteilen und Elektronikbauteilen  an den Ostkammern der Schiffsschleusenanlagen Üfingen und Wedtlenstedt", "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25773132&noticeVersion=1", "buyer": "Wasserstraßen- und Schifffahrtsamt Mittellandkanal / Elbe-Seitenkanal", "kind": "inne", "score": 4.0, "published": "2026-09-02", "deadline": "", "estimated_value": "", "award_value": "", "lowest_offer": "", "highest_offer": "", "offers": "", "winners": [], "winner_info": [], "criteria": [], "procedure": "Public announcement", "duration": "", "framework": "", "deposit": "", "conditions": "", "contract_date": "", "result_published": "", "matched": ["CPV 50514000"], "source": "oev", "links": [["tender", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25773132&noticeVersion=1"]], "country": "DE", "first_seen": "2026-12-06", "date": "2026-09-02"}, {"title": "Neuerrichtung einer gewerblichen Tankfläche Deponie BURGHOF", "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25934924&noticeVersion=1", "buyer": "Abfallverwertungsgesellschaft des Landkreises Ludwigsburg mbH", "kind": "inne", "score": 4.0, "published": "2026-10-16", "deadline": "", "estimated_value": "", "award_value": "", "lowest_offer": "", "highest_offer": "", "offers": "", "winners": [], "winner_info": [], "criteria": [], "procedure": "Public announcement", "duration": "", "framework": "", "deposit": "", "conditions": "", "contract_date": "", "result_published": "", "matched": ["CPV 50514000"], "source": "oev", "links": [["tender", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25934924&noticeVersion=1"]], "country": "DE", "first_seen": "2026-12-06", "date": "2026-10-16"}, {"title": "Elektroschrott SG 4 und Metallschrott: Containergestellung, Transport und Verwertung von den Wertstoffhöfen", "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=ea4c59ef-025c-4888-94d2-92113fe14ccb&noticeVersion=01", "buyer": "Landratsamt Schwäbisch Hall", "kind": "inne", "score": 3.0, "published": "2026-03-09", "deadline": "", "estimated_value": "", "award_value": "", "lowest_offer": "", "highest_offer": "", "offers": "", "winners": [], "winner_info": [], "criteria": [], "procedure": "Open", "duration": "", "framework": "", "deposit": "", "conditions": "", "contract_date": "", "result_published": "", "matched": ["metal container"], "source": "oev", "links": [["award", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=ea4c59ef-025c-4888-94d2-92113fe14ccb&noticeVersion=01"]], "country": "DE", "first_seen": "2026-12-06", "date": "2026-03-09"}, {"title": "Lieferung von Gitterboxen", "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25118516&noticeVersion=1", "buyer": "JEN Jülicher Entsorgungsgesellschaft für Nuklearanlagen mbH", "kind": "dostawa pojemników", "score": 3.0, "published": "2026-03-16", "deadline": "", "estimated_value": "", "award_value": "", "lowest_offer": "", "highest_offer": "", "offers": "", "winners": [], "winner_info": [], "criteria": [], "procedure": "Public announcement", "duration": "", "framework": "", "deposit": "", "conditions": "", "contract_date": "", "result_published": "", "matched": ["Gitterbox"], "source": "oev", "links": [["tender", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25118516&noticeVersion=1"]], "country": "DE", "first_seen": "2026-12-06", "date": "2026-03-16"}, {"title": "KJF Regensburg, ex-ante, VE12 Vorgezogene Metallbauarbeiten Container", "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25606644&noticeVersion=1", "buyer": "Katholische Jugendfürsorge der Diözese Regensburg e.V.", "kind": "inne", "score": 3.0, "published": "2026-07-19", "deadline": "", "estimated_value": "", "award_value": "", "lowest_offer": "", "highest_offer": "", "offers": "", "winners": [], "winner_info": [], "criteria": [], "procedure": "", "duration": "", "framework": "", "deposit": "", "conditions": "", "contract_date": "", "result_published": "", "matched": ["metal container"], "source": "oev", "links": [["tender", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25606644&noticeVersion=1"]], "country": "DE", "first_seen": "2026-12-06", "date": "2026-07-19"}, {"title": "Markterkundung für die Entwicklung quantenunterstützter kryptanalytischer Verfahren für gitterbasierte Kryptographie", "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c8bbf1ae-fc1d-45dc-8e34-87c6c10e4caa&noticeVersion=01", "buyer": "Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR)", "kind": "inne", "score": 3.0, "published": "2026-11-08", "deadline": "", "estimated_value": "", "award_value": "", "lowest_offer": "", "highest_offer": "", "offers": "", "winners": [], "winner_info": [], "criteria": [], "procedure": "", "duration": "", "framework": "", "deposit": "", "conditions": "", "contract_date": "", "result_published": "", "matched": ["Gitterbox"], "source": "oev", "links": [["planning", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c8bbf1ae-fc1d-45dc-8e34-87c6c10e4caa&noticeVersion=01"]], "country": "DE", "first_seen": "2026-12-06", "date": "2026-11-08"}, {"title": "Lieferung von Mehrwegbehältern und Plomben", "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26068996&noticeVersion=1", "buyer": "Logistik Zentrum Niedersachsen Landesbetrieb - Außenstelle Hannover", "kind": "dostawa pojemników", "score": 3.0, "published": "2026-11-21", "deadline": "", "estimated_value": "", "award_value": "", "lowest_offer": "", "highest_offer": "", "offers": "", "winners": [], "winner_info": [], "criteria": [], "procedure": "", "duration": "", "framework": "", "deposit": "", "conditions": "", "contract_date": "", "result_published": "", "matched": ["Mehrwegbehälter"], "source": "oev", "links": [["award", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26068996&noticeVersion=1"]], "country": "DE", "first_seen": "2026-12-06", "date": "2026-11-21"}]}, "guideHtml": "\u003cp class=\"note\">Z 2 rozstrzygniętych postępowań (wszystkie typy poza freelance). Mała próba — orientacja, nie cennik.\u003c/p>\u003cdiv class=\"ins\">\u003cb>Wnioski\u003c/b>\u003cdiv>• Mediana liczby ofert: 1 (n=2) — konkurencja jest nieliczna.\u003c/div>\u003cdiv>• Tylko cena: 0/1 postępowań ze znanymi kryteriami.\u003c/div>\u003cdiv>• Najczęściej wygrywają: Schuon (1), Va-Engineering (1).\u003c/div>\u003c/div>\u003ch3>Liczba ofert\u003c/h3>\u003ctable>\u003cthead>\u003ctr>\u003cth class=\"\">Typ\u003c/th>\u003cth class=\"num\">n\u003c/th>\u003cth class=\"num\">mediana\u003c/th>\u003cth class=\"num\">1 oferta\u003c/th>\u003cth class=\"num\">max\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd class=\"\">naprawa / regeneracja\u003c/td>\u003ctd class=\"num\">1\u003c/td>\u003ctd class=\"num\">1\u003c/td>\u003ctd class=\"num\">100%\u003c/td>\u003ctd class=\"num\">1\u003c/td>\u003c/tr>\u003ctr>\u003ctd class=\"\">dostawa pojemników\u003c/td>\u003ctd class=\"num\">1\u003c/td>\u003ctd class=\"num\">1\u003c/td>\u003ctd class=\"num\">100%\u003c/td>\u003ctd class=\"num\">1\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>\u003ch3>Kryteria oceny\u003c/h3>\u003cp>Znane w 1 postępowaniach · tylko cena: \u003cb>0/1\u003c/b> · wagi ceny: 60% ×1\u003cbr>Inne kryteria: wysokość kary umownej odnośnie usunięcia awarii na ×1\u003c/p>\u003ch3>Warunki udziału\u003c/h3>\u003cp>Znane w 1 postępowaniach: \u003c/p>\u003ch3>Kto wygrywa\u003c/h3>\u003ctable>\u003cthead>\u003ctr>\u003cth class=\"\">Firma\u003c/th>\u003cth class=\"num\">Wygrane\u003c/th>\u003cth class=\"\">Typy\u003c/th>\u003cth class=\"\">Kraje\u003c/th>\u003cth class=\"\">Kwoty\u003c/th>\u003c/tr>\u003c/thead>\u003ctbody>\u003ctr>\u003ctd class=\"\">Schuon\u003c/td>\u003ctd class=\"num\">1\u003c/td>\u003ctd class=\"\">naprawa / regeneracja\u003c/td>\u003ctd class=\"\">DEU\u003c/td>\u003ctd class=\"\">—\u003c/td>\u003c/tr>\u003ctr>\u003ctd class=\"\">Va-Engineering\u003c/td>\u003ctd class=\"num\">1\u003c/td>\u003ctd class=\"\">dostawa pojemników\u003c/td>\u003ctd class=\"\">DEU\u003c/td>\u003ctd class=\"\">—\u003c/td>\u003c/tr>\u003c/tbody>\u003c/table>"}], "sourcesAll": ["ted", "oev", "simap", "boamp", "contracts_finder", "ezamowienia", "bk"]}</script>
+<script>
+const D = JSON.parse(document.getElementById('data').textContent);
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => /^https:\/\//.test(u || '') ? u : '#';
+const fmt = iso => { const m = /^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}:\d{2}))?/.exec(iso || ''); if (!m) return iso || '';
+  return `${m[3]}.${m[2]}.${m[1]}` + (m[4] && m[4] !== '00:00' ? ' ' + m[4] : ''); };
+const daysLeft = iso => Math.round((new Date(iso.slice(0,10)) - new Date(D.today)) / 864e5);
+const isNew = r => r.first_seen && r.first_seen >= D.recent;
+const store = { get(k){ try { return localStorage.getItem('pp.' + k); } catch(e) { return null; } },
+  set(k, v){ try { localStorage.setItem('pp.' + k, v); } catch(e) {} } };
+const TABS = [['otwarte','Otwarte','open'],['wyniki','Wyniki (do wyceny)','results'],['pozostale','Pozostałe','rest'],
+  ['jak-startowac','Jak startować',null],['profil','Parametry profilu',null],['edytor','Nowy / edytuj profil',null]];
+let P = null, cur = 'otwarte', sort = null, openRow = null;
+
+function filtered(rows) {
+  const q = $('#q').value.trim().toLowerCase(), cc = $('#country').value, k = $('#kind').value,
+    ms = +$('#minscore').value, nw = $('#onlynew').checked;
+  let out = rows.filter(r => (!cc || r.country === cc) && (!k || r.kind === k) && r.score >= ms && (!nw || isNew(r)) &&
+    (!q || [r.title, r.buyer, (r.winners||[]).join(' '), r.kind].join(' ').toLowerCase().includes(q)));
+  if (sort) { const [key, dir] = sort; out = [...out].sort((a, b) => { const x = a[key] ?? '', y = b[key] ?? '';
+    return (typeof x === 'number' ? x - y : String(x).localeCompare(String(y), 'pl', {numeric:true})) * dir; }); }
+  return out;
+}
+function details(r) {
+  const f = [['Typ', r.kind], ['Źródło', r.source], ['Publikacja', fmt(r.published)], ['Termin', fmt(r.deadline)],
+    ['Wartość szacunkowa', r.estimated_value], ['Kwota umowy', r.award_value], ['Liczba ofert', r.offers],
+    ['Najniższa – najwyższa', r.lowest_offer || r.highest_offer ? `${r.lowest_offer || '?'} – ${r.highest_offer || '?'}` : ''],
+    ['Zwycięzca', (r.winners || []).join(', ')], ['Kryteria', (r.criteria || []).join(', ')], ['Tryb', r.procedure],
+    ['Umowa ramowa', r.framework], ['Realizacja', r.duration], ['Wadium', r.deposit], ['Warunki udziału', r.conditions],
+    ['Dopasowania', (r.matched || []).join(', ')], ['Score', r.score.toFixed(1)]];
+  const links = (r.links || []).map(([n, u]) => `<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(n)}</a>`).join(' · ');
+  return `<dl>${f.filter(x => x[1]).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}` +
+    (links ? `<dt>Ogłoszenia</dt><dd>${links}</dd>` : '') + '</dl>';
+}
+const COLS = {
+  otwarte: [['deadline','Termin'],['title','Przedmiot'],['buyer','Zamawiający'],['kind','Typ','hide-m'],['estimated_value','Szacunek','num hide-m'],['score','Score','num']],
+  wyniki: [['date','Data'],['title','Przedmiot'],['buyer','Zamawiający'],['offers','Ofert','num'],['award_value','Umowa','num'],['winners','Zwycięzca']],
+  pozostale: [['date','Data'],['title','Przedmiot'],['buyer','Zamawiający'],['kind','Typ','hide-m'],['score','Score','num']],
+};
+function cell(r, k) {
+  if (k === 'title') return `<div class="clamp" title="${esc(r.title)}"><a href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">${esc(r.title)}</a>${isNew(r) ? ' <span class="pill new">nowe</span>' : ''}</div>`;
+  if (k === 'score') return `<span class="sc">${r.score.toFixed(1)}</span>`;
+  if (k === 'date' || k === 'published') return esc(fmt(r[k]));
+  if (k === 'deadline') { const n = daysLeft(r.deadline); const cls = n <= 7 ? 'dl-red' : n <= 21 ? 'dl-amber' : '';
+    return `<span class="pill ${cls}">${esc(fmt(r.deadline))}</span><div class="muted" style="font-size:12px">za ${n} dni</div>`; }
+  if (k === 'buyer') return `<div class="clamp">${esc(r.buyer)} <span class="muted">· ${esc(r.country)}</span></div>`;
+  if (k === 'winners') return `<div class="clamp">${esc((r.winners || []).join(', ')) || '<span class="muted">—</span>'}</div>`;
+  return esc(r[k]) || '<span class="muted">—</span>';
+}
+function table(id, rows) {
+  if (!rows.length) return '<div class="empty">Brak pozycji dla tych filtrów.</div>';
+  const cols = COLS[id];
+  const head = cols.map(([k, l, c]) => `<th class="${c || ''}" data-k="${k}">${l}${sort && sort[0] === k ? (sort[1] > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('');
+  return `<table><thead><tr>${head}</tr></thead><tbody>` + rows.map((r, i) => { const key = id + i + r.url;
+    return `<tr class="r" data-key="${esc(key)}">` + cols.map(([k, , c]) => `<td class="${(c || '') + (k === 'title' ? ' t' : '')}">${cell(r, k)}</td>`).join('') + '</tr>' +
+      (openRow === key ? `<tr class="det"><td colspan="${cols.length}">${details(r)}</td></tr>` : ''); }).join('') + '</tbody></table>';
+}
+function chips(list, cls) { return '<div class="kw">' + (list || []).map(x => `<span class="${cls || ''}">${esc(typeof x === 'string' ? x : x.label)}</span>`).join('') + '</div>'; }
+function renderProfileInfo() {
+  const r = P.raw, m = P.meta || {}, kw = r.keywords || {};
+  let h = `<p class="note">Tak wyszukuje ten profil. Zmiany wprowadzisz w zakładce „Nowy / edytuj profil”.</p>`;
+  for (const [lang, ws] of Object.entries(kw)) h += `<b>Słowa kluczowe (${esc(lang.toUpperCase())})</b>` + chips(ws);
+  if ((r.negative || []).length) h += '<b>Odrzucane, gdy w tytule</b>' + chips(r.negative, 'neg');
+  h += '<b>CPV (premia)</b>' + chips(Object.entries(r.cpv || {}).map(([k, v]) => `${k} (+${v})`));
+  if ((r.cpv_negative || []).length) h += '<b>CPV wykluczone</b>' + chips(r.cpv_negative, 'neg');
+  h += '<b>Typy</b>' + chips((r.kinds || []).map(k => k.name).concat(['inne']));
+  h += `<b>Źródła</b>` + chips(r.sources || D.sourcesAll) + `<b>Kraje</b>` + chips((r.countries || []).length ? r.countries : ['wszystkie']);
+  h += `<p class="muted">Próg score: ${esc(r.min_score ?? 3)} · ostatni skan: ${esc(fmt(m.run || '')) || 'jeszcze nie było'}</p>`;
+  const st = Object.entries(m.stats || {});
+  if (st.length) h += '<b>Status źródeł (ostatni skan)</b><ul>' + st.map(([k, v]) => `<li><b>${esc(k)}</b>: ${esc(v)}</li>`).join('') + '</ul>';
+  return h;
+}
+
+/* ---------- editor ---------- */
+const LANGS = ['pl', 'en', 'de', 'fr'];
+const lines = s => s.split(/[\n,;]+/).map(x => x.trim()).filter(Boolean);
+const slugify = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ł/g, 'l').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
+function editorHtml() {
+  const f = (id, label, ph, ta) => `<div class="field"><label for="${id}">${label}</label>${ta ? `<textarea id="${id}" placeholder="${esc(ph)}"></textarea>` : `<input id="${id}" placeholder="${esc(ph)}">`}</div>`;
+  return `<p class="note">Opisz ofertę i kliknij „Zaproponuj parametry”: Claude zaproponuje słowa kluczowe, wykluczenia i kody CPV. Popraw je, zapisz, a potem napisz w czacie <b>„dodaj profil &lt;nazwa&gt;”</b>. Profil trafi do codziennego skanu, a pierwsze wyniki zobaczysz po najbliższym przebiegu.</p>
+  <div class="grid2"><div>
+   ${f('e_name', 'Nazwa profilu', 'np. Stalowe pojemniki transportowe')}
+   ${f('e_desc', 'Opis oferty (produkty, usługi, klienci)', 'Co sprzedajesz, komu, czego NIE robisz…', true)}
+   <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="e_ai">Zaproponuj parametry</button>
+   <button class="btn sec" id="e_load">Wczytaj bieżący profil</button></div><div class="msg" id="e_aimsg"></div>
+   ${f('e_kinds', 'Typy zamówień (jeden w linii: nazwa: słowo, słowo)', 'naprawa: naprawa, regeneracja, repair', true)}
+   <div class="field"><label>Źródła</label><div class="chips" id="e_src">${D.sourcesAll.map(s => `<label><input type="checkbox" value="${s}" checked> ${s}</label>`).join('')}</div></div>
+   ${f('e_countries', 'Kraje (kody ISO2, puste = wszystkie)', 'np. PL, DE, AT')}
+   ${f('e_min', 'Próg score (0–10)', '3')}
+  </div><div>
+   ${LANGS.map(l => f('e_kw_' + l, `Słowa kluczowe ${l.toUpperCase()} (po przecinku lub w liniach)`, '', true)).join('')}
+   ${f('e_neg', 'Odrzucaj, gdy w tytule', 'np. odpady, plastik, kontener morski', true)}
+   ${f('e_cpv', 'Kody CPV (premia), np. 44619500', '', false)}
+   ${f('e_cpvneg', 'Kody CPV wykluczone', '', false)}
+  </div></div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px"><button class="btn" id="e_save">Zapisz profil</button><button class="btn sec" id="e_copy">Kopiuj JSON</button></div>
+  <div class="msg" id="e_msg"></div>
+  <h3>Zapisane szkice</h3><div id="e_list" class="muted">—</div>`;
+}
+function readForm() {
+  const name = $('#e_name').value.trim();
+  const kinds = lines($('#e_kinds').value.replace(/,/g, '\u0001')).map(l => { const [n, ...rest] = l.split(':');
+    return { name: n.trim(), words: rest.join(':').split('\u0001').map(x => x.trim()).filter(Boolean) }; }).filter(k => k.name && k.words.length);
+  const kw = {}; LANGS.forEach(l => { const v = lines($('#e_kw_' + l).value); if (v.length) kw[l] = v; });
+  const cpv = {}; lines($('#e_cpv').value).forEach(c => { const m = c.match(/\d{8}/); if (m) cpv[m[0]] = 3; });
+  return { slug: slugify(name), name, description: $('#e_desc').value.trim(), keywords: kw, negative: lines($('#e_neg').value),
+    cpv, cpv_negative: lines($('#e_cpvneg').value).map(x => (x.match(/\d{4,8}/) || [''])[0]).filter(Boolean), kinds,
+    sources: [...document.querySelectorAll('#e_src input:checked')].map(x => x.value),
+    countries: lines($('#e_countries').value).map(x => x.toUpperCase().slice(0, 2)), min_score: +($('#e_min').value || 3) };
+}
+function fillForm(p) {
+  $('#e_name').value = p.name || ''; $('#e_desc').value = p.description || '';
+  LANGS.forEach(l => $('#e_kw_' + l).value = ((p.keywords || {})[l] || []).join(', '));
+  $('#e_neg').value = (p.negative || []).map(x => typeof x === 'string' ? x : x.label).join(', ');
+  $('#e_cpv').value = Object.keys(p.cpv || {}).join(', '); $('#e_cpvneg').value = (p.cpv_negative || []).join(', ');
+  $('#e_kinds').value = (p.kinds || []).map(k => `${k.name}: ${(k.words || []).join(', ')}`).join('\n');
+  $('#e_countries').value = (p.countries || []).join(', '); $('#e_min').value = p.min_score ?? 3;
+  const src = p.sources && p.sources.length ? p.sources : D.sourcesAll;
+  document.querySelectorAll('#e_src input').forEach(x => x.checked = src.includes(x.value));
+}
+async function suggest() {
+  const msg = $('#e_aimsg'), desc = $('#e_desc').value.trim();
+  if (!desc) { msg.textContent = 'Najpierw opisz ofertę.'; return; }
+  const sample = await claude.use('sample');
+  if (!sample) { msg.textContent = 'Podpowiedzi Claude nie są dostępne w tym widoku.'; return; }
+  $('#e_ai').disabled = true; msg.textContent = 'Claude układa parametry…';
+  const prompt = `Jesteś ekspertem od zamówień publicznych w UE. Na podstawie opisu oferty firmy przygotuj parametry wyszukiwania przetargów.
+Opis oferty:\n${desc}\n
+Zwróć WYŁĄCZNIE JSON: {"name": krótka nazwa PL, "keywords": {"pl": [...], "en": [...], "de": [...], "fr": [...]}, "negative": [...], "cpv": ["8-cyfrowe kody CPV 2008 pasujące do oferty"], "cpv_negative": ["kody CPV podobne, ale niepasujące"], "kinds": [{"name": "...", "words": [...]}]}.
+Zasady: frazy kluczowe 1–3 słowa, tak jak piszą zamawiający w tytułach ogłoszeń (8–20 na język, warianty liczby pojedynczej/mnogiej, nazwy branżowe i potoczne, np. Gitterbox); "negative" to słowa w tytule oznaczające rzeczy, których firma NIE oferuje (mylone z jej ofertą); "kinds" 2–4 typy zamówień (np. dostawa, naprawa, usługa) ze słowami-kluczami w PL/EN/DE/FR; podawaj tylko kody CPV, których jesteś pewien.`;
+  try {
+    const out = await sample.json(prompt, { modelTier: 'complex' });
+    const cur = readForm();
+    fillForm({ ...cur, name: cur.name || out.name, keywords: out.keywords || {}, negative: out.negative || [],
+      cpv: Object.fromEntries((out.cpv || []).map(c => [String(c).slice(0, 8), 3])), cpv_negative: out.cpv_negative || [],
+      kinds: out.kinds || [] });
+    msg.textContent = 'Gotowe — sprawdź i popraw przed zapisem (kody CPV zweryfikuj).';
+  } catch (e) { msg.textContent = e && e.code === 'not_granted' ? 'Brak zgody na zapytanie do Claude.' : 'Nie udało się: ' + (e && e.message || e); }
+  $('#e_ai').disabled = false;
+}
+let dbRef = null;
+async function save() {
+  const p = readForm(), msg = $('#e_msg');
+  if (!p.slug || !Object.keys(p.keywords).length) { msg.textContent = 'Podaj nazwę i choć jedno słowo kluczowe.'; return; }
+  dbRef = dbRef || await claude.use('db');
+  if (!dbRef) { msg.textContent = 'Zapisywanie niedostępne — skopiuj JSON i wklej go w czacie.'; return; }
+  try { await dbRef.doc('profiles/' + p.slug).set({ ...p, updated: new Date().toISOString() });
+    msg.innerHTML = `Zapisano jako <b>${esc(p.slug)}</b>. Napisz w czacie: „dodaj profil ${esc(p.slug)}”.`; listDrafts(); }
+  catch (e) { msg.textContent = 'Zapis nie powiódł się: ' + (e && e.message || e); }
+}
+async function listDrafts() {
+  dbRef = dbRef || await claude.use('db'); const el = $('#e_list'); if (!el) return;
+  if (!dbRef) { el.textContent = 'Zapisane szkice są niedostępne w tym widoku.'; return; }
+  try { const snap = await dbRef.collection('profiles').get();
+    const docs = (snap.docs || snap || []).map(d => (typeof d.data === 'function' ? d.data() : d)).filter(Boolean);
+    el.innerHTML = docs.length ? docs.map(d => `<div><b>${esc(d.slug)}</b> — ${esc(d.name)} <span class="muted">(${esc(fmt(d.updated || ''))})</span> <button class="btn sec" data-load="${esc(d.slug)}" style="padding:2px 8px">wczytaj</button></div>`).join('') : 'Brak.';
+    el.querySelectorAll('[data-load]').forEach(b => b.onclick = () => fillForm(docs.find(d => d.slug === b.dataset.load)));
+  } catch (e) { el.textContent = 'Nie udało się wczytać szkiców.'; }
+}
+
+/* ---------- main render ---------- */
+function render() {
+  $('#tabs').innerHTML = TABS.map(([id, label, key]) => `<button class="tab ${id === cur ? 'on' : ''}" data-id="${id}">${label}${key ? `<span class="n">${filtered(P.tabs[key]).length}</span>` : ''}</button>`).join('');
+  $('#bar').style.display = ['otwarte', 'wyniki', 'pozostale'].includes(cur) ? '' : 'none';
+  const key = (TABS.find(t => t[0] === cur) || [])[2];
+  if (key) $('#view').innerHTML = table(cur, filtered(P.tabs[key]));
+  else if (cur === 'jak-startowac') $('#view').innerHTML = P.guideHtml;
+  else if (cur === 'profil') $('#view').innerHTML = renderProfileInfo();
+  else if (cur === 'edytor' && !$('#e_name')) {
+    $('#view').innerHTML = editorHtml();
+    $('#e_ai').onclick = suggest; $('#e_save').onclick = save; $('#e_load').onclick = () => fillForm(P.raw);
+    $('#e_copy').onclick = async () => { try { await navigator.clipboard.writeText(JSON.stringify(readForm(), null, 2)); $('#e_msg').textContent = 'Skopiowano JSON.'; } catch (e) { $('#e_msg').textContent = 'Kopiowanie zablokowane — zaznacz i skopiuj ręcznie.'; } };
+    listDrafts();
+  }
+}
+function kpis() {
+  const t = P.tabs, op = t.open, nx = op[0];
+  const items = [['otwarte', op.length, 'otwarte postępowania', nx ? `najbliższy termin: ${fmt(nx.deadline)}` : 'brak'],
+    ['wyniki', t.results.length, 'rozstrzygnięte z wynikiem', 'kwoty, oferty, zwycięzcy'],
+    ['pozostale', t.rest.length, 'pozostałe zamknięte', 'bez ogłoszonego wyniku'],
+    ['profil', Object.values(P.raw.keywords || {}).flat().length, 'słów kluczowych', `ostatni skan: ${fmt((P.meta || {}).run || '') || '—'}`]];
+  $('#kpis').innerHTML = items.map(([id, n, l, s]) => `<div class="kpi" data-id="${id}"><b>${n}</b><span>${l}</span><div class="sub">${esc(s)}</div></div>`).join('');
+}
+function selectProfile(slug) {
+  P = D.profiles.find(p => p.slug === slug) || D.profiles[0]; store.set('prof', P.slug);
+  $('#pdesc').textContent = P.description;
+  const all = [...P.tabs.open, ...P.tabs.results, ...P.tabs.rest];
+  $('#country').innerHTML = '<option value="">Wszystkie kraje</option>' + [...new Set(all.map(r => r.country))].sort().map(c => `<option>${esc(c)}</option>`).join('');
+  $('#kind').innerHTML = '<option value="">Każdy typ</option>' + P.kinds.map(k => `<option>${esc(k)}</option>`).join('');
+  sort = null; openRow = null; kpis();
+  if (cur === 'edytor') $('#view').innerHTML = '';
+  render();
+}
+function init() {
+  if (!D.profiles.length) { $('#view').innerHTML = '<div class="empty">Brak profili.</div>'; return; }
+  $('#prof').innerHTML = D.profiles.map(p => `<option value="${esc(p.slug)}">${esc(p.name)}</option>`).join('');
+  $('#prof').value = store.get('prof') || D.profiles[0].slug;
+  $('#prof').onchange = e => selectProfile(e.target.value);
+  ['q', 'country', 'kind', 'minscore', 'onlynew'].forEach(id => $('#' + id).addEventListener('input', () => { openRow = null; render(); }));
+  document.addEventListener('click', e => {
+    const tab = e.target.closest('.tab, .kpi'); if (tab) { location.hash = tab.dataset.id; return; }
+    const th = e.target.closest('th[data-k]'); if (th) { const k = th.dataset.k; sort = sort && sort[0] === k ? (sort[1] > 0 ? [k, -1] : null) : [k, 1]; render(); return; }
+    if (e.target.closest('a, button, input, textarea, select')) return;
+    const tr = e.target.closest('tr.r'); if (tr) { openRow = openRow === tr.dataset.key ? null : tr.dataset.key; render(); }
+  });
+  const route = () => { const h = location.hash.slice(1); cur = TABS.some(t => t[0] === h) ? h : 'otwarte'; sort = null; openRow = null; render(); };
+  window.addEventListener('hashchange', route);
+  selectProfile($('#prof').value); route();
+}
+init();
+</script>
+</body>
+</html>
