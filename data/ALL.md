@@ -2,10 +2,10 @@
 
 > **W skrócie**
 > - Otwarte przetargi: **2** — najbliższy termin: **08.12.2026 23:59** (Polmotors Sp. z o.o.)
-> - Trafne zlecenia freelance: **18** (z ostatnich 7 dni: **0**)
+> - Trafne zlecenia freelance: **17** (z ostatnich 7 dni: **0**)
 > - Wyniki CSV do wyceny: **5** · czeka na wynik: **8**
 
-<sub>Otwarte: **2** · zlecenia freelance: **42** · zamknięte CSV: **13**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
+<sub>Otwarte: **2** · zlecenia freelance: **41** · zamknięte CSV: **13**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
 
 ## 1. Otwarte przetargi
 
@@ -13,7 +13,7 @@
 
 #### [IT- und QM-Dienstleistungen](https://ted.europa.eu/en/notice/-/detail/831873-2026)
 
-**Tirol Kliniken GmbH** · AT · termin ofert: **18.12.2026** (**za 12 dni**) · score 10.0
+**Tirol Kliniken GmbH** · AT · termin ofert: **18.12.2026** (**za 11 dni**) · score 10.0
 
 - Wartość szacunkowa: 8 000 000 EUR
 - Tryb: ograniczony
@@ -26,7 +26,7 @@
 
 #### [Subskrypcja specjalistycznego oprogramowania MES do symulacji procesu spawania i deformacji spawalniczych](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/299514)
 
-**Polmotors Sp. z o.o.** · PL · termin ofert: **08.12.2026 23:59** (**za 2 dni**) · score 4.0
+**Polmotors Sp. z o.o.** · PL · termin ofert: **08.12.2026 23:59** (**jutro**) · score 4.0
 
 - <sub>dopasowania: validation, LIMS/MES/CDS · źródło: bk · publikacja 30.11.2026</sub>
 
@@ -34,7 +34,7 @@
 
 <sub>Ogłoszenia z portali freelance, nie przetargi: zwykle pośrednik, bez terminu — liczy się szybka odpowiedź. Najnowsze na górze.</sub>
 
-### Trafne (18)
+### Trafne (17)
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
@@ -55,7 +55,6 @@
 | [LabWare LIMS (m/f/d)](https://www.freelancermap.de/projekt/labware-lims-m-f-d) | A-SAP | kontrakt · frankfurt, 100% remote | start: asap · 12 mies. | 02.11.2026 |
 | [Key User LIMS-System LabWare](https://www.freelancermap.de/projekt/key-user-lims-system-labware) | A-SAP | kontrakt · frankfurt, remote 20% | start: asap · 6 mies. | 02.11.2026 |
 | [Freelancer Qualification / CSV Specialist (gn) – GMP / Pharma](https://www.freelancermap.de/projekt/freelancer-qualification-csv-specialist-gn-gmp-pharma) | ageneo Life Science Experts I… | kontrakt · Bremen | start: ab sofort · 12 mies. | 29.10.2026 |
-| [Scrum Master (m/f/x) with LIMS](https://www.freelancermap.de/projekt/scrum-master-m-f-x-with-lims) | Rezolve AI Limited | kontrakt · Frankfurt, 100% remote | 6 mies. | 22.10.2026 |
 
 <details><summary>Słabiej dopasowane (24)</summary>
 
@@ -238,7 +237,7 @@
 
 | Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
 |---|---:|---:|---:|---:|---:|---:|
-| DE | · | 42 | 4 | 9 | 7 | **62** |
+| DE | · | 41 | 4 | 9 | 7 | **61** |
 | PL | 1 | · | 6 | 3 | 4 | **14** |
 | CH | · | · | 1 | 2 | 1 | **4** |
 | BE | · | · | · | 1 | 2 | **3** |
