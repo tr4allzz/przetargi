@@ -3826,6 +3826,52 @@
   "key": "ezamowienia:2026/BZP 00543300",
   "first_seen": "2026-12-08"
  },
+ "ezamowienia:2026/BZP 00583570": {
+  "source": "ezamowienia",
+  "source_id": "2026/BZP 00583570",
+  "title": "Zadanie nr 1 – Zakup 200 sztuk łóżek polowych.\n\nZadanie nr 2 – Zakup 200 sztuk kocy.\n\nZadanie nr 3 – Zakup 200 sztuk poduszek. \n\nZadanie nr 4 – Zakup 4 sztuk regałów magazynowych.",
+  "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5512-cb16-ad53-70de-230001625d94",
+  "description": "body { font-family: \"Calibri\", sans-serif; } span.normal { font-weight: 400 } .text-center { text-align: center } .bg-light { background-color: #F2F2F2 } * { box-sizing: border-box } .h1, h1 { font-size: 1.75rem } .h3, h3 { font-size: 11pt; font-weight: 700; margin-bottom: 1.25rem } .h1, h1 { font-size: 11pt; font-family: \"Arial\",sans-serif; } .h2, h2 { font-size: 12pt; font-family: \"Arial\",sans-serif; font-weight: bold; margin-bottom: 1.25rem } .p-3 { border: solid windowtext 1.0pt; background: #BFBFBF; padding: 0cm 5.4pt 0cm 5.4pt; } .mb-0 { margin-bottom: 0 !important } .mb-1 { margin-bottom: .5rem !important } .mb-2 { margin-bottom: 1rem !important } .mb-3 { margin-bottom: 1.5rem !important } .mb-4 { margin-bottom: 2rem !important } .mb-5 { margin-bottom: 2.5rem !important } .mb-6 { margin-bottom: 3rem !important } .mb-7 { margin-bottom: 3.5rem !important } .mb-8 { margin-bottom: 4rem !important } .mb-9 { margin-bottom: 4.5rem !important } .mb-10 { margin-bottom: 5rem !important } .mb-auto { margin-bottom: auto !important } Ogłoszenie nr 2026/BZP 00583570 z dnia 2026-12-08 .normal { color: black; } h1.title { } Ogłoszenie o wyniku postępowania Dostawy Zadanie nr 1 – Zakup 200 sztuk łóżek polowych. Zadanie nr 2 – Zakup 200 sztuk kocy. Zadanie nr 3 – Zakup 200 sztuk poduszek. Zadanie nr 4 – Zakup 4 sztuk regałów magazynowych. SEKCJA I - ZAMAWIAJĄCY 1.1.) Rola zamawiającego Postępowanie prowadzone jest samodzielnie przez zamawiającego 1.2.) Nazwa zamawiającego: GMINA ZAWIERCIE 1.3.) Oddział zamawiającego: GMINA ZAWIERCIE 1.4) Krajowy Numer Identyfikacyjny: REGON 276258871 1.5) Adres zamawiającego 1.5.1.) Ulica: LEŚNA 2 1.5.2.) Miejscowość: Zawiercie 1.5.3.) Kod pocztowy: 42-400 1.5.4.) Województwo: śląskie 1.5.5.) Kraj: Polska 1.5.6.) Lokalizacja NUTS 3: PL22B - Sosnowiecki 1.5.7.) Numer telefonu: +48324941274, +48324941267 1.5.8.) Numer faksu: Nie dotyczy 1.5.9.) Adres poczty elektronicznej: zamowieniapubliczne@zawiercie.eu 1.5.10.) Adres strony internetowej zamawiającego: www.zawiercie.eu 1.6.) Adres strony internetowej prowadzonego postępowania: https://zawiercie.logintrade.net/zapytania_email,240623,6e32f241254396b48dde26cb92a8deab.html 1.7.) Rodzaj zamawiającego: Zamawiający publiczny - jednostka sektora finansów publicznych - jednostka samorządu terytorialnego 1.8.) Przedmiot działalności zamawiającego: Ogólne usługi publiczne SEKCJA II – INFORMACJE PODSTAWOWE 2.1.) Ogłoszenie dotyczy: Zamówienia publicznego 2.2.) Ogłoszenie dotyczy usług społecznych i innych szczególnych usług: Nie 2.3.) Nazwa zamówienia albo umowy ramowej: Zadanie nr 1 – Zakup 200 sztuk łóżek polowych. Zadanie nr 2 – Zakup 200 sztuk kocy. Zadanie nr 3 – Zakup 200 sztuk poduszek. Zadanie nr 4 – Zakup 4 sztuk regałów magazynowych. 2.4.) Identyfikator postępowania: ocds-148610-f24ee539-a5ee-46a1-8392-2fdde19e7b29 2.5.) Numer ogłoszenia: 2026/BZP 00583570 2.6.) Wersja ogłoszenia: 01 2.7.) Data ogłoszenia: 2026-12-08 2.8.) Zamówienie albo umowa ramowa zostały ujęte w planie p",
+  "buyer": "GMINA ZAWIERCIE",
+  "country": "PL",
+  "published": "2026-12-08",
+  "deadline": "",
+  "notice_type": "TenderResultNotice",
+  "cpv": [
+   "39141100",
+   "39511100",
+   "39516120",
+   "39522520"
+  ],
+  "value": "",
+  "winners": [
+   "4Dream Sp. z o.o.",
+   "Defence Solutions Sp. z o. o.",
+   "VENA Kapka Anna"
+  ],
+  "tender_id": "ocds-148610-f24ee539-a5ee-46a1-8392-2fdde19e7b29",
+  "procedure": "Zamówienie udzielane jest w trybie podstawowym na podstawie: art. 275 pkt 1 ustawy",
+  "estimated_value": "",
+  "award_value": "89 052 PLN / 5 904 PLN / 11 562 PLN",
+  "lowest_offer": "89 052 PLN / 5 904 PLN / 5 548 PLN / 8 800 PLN",
+  "highest_offer": "108 000 PLN / 74 538 PLN / 192 942 PLN",
+  "offers": "18 / 16 / 16 / 11",
+  "criteria": [],
+  "duration": "40 dni",
+  "contract_date": "2026-11-24",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "regały / ramy / klatki magazynowe",
+  "score": 4.0,
+  "matched": [
+   "regał magazynowy",
+   "CPV 39141100"
+  ],
+  "key": "ezamowienia:2026/BZP 00583570",
+  "first_seen": "2026-12-08"
+ },
  "oev:26017308-1": {
   "source": "oev",
   "source_id": "26017308-1",
