@@ -1,0 +1,218 @@
+{
+  "slug": "bufor-butelek",
+  "name": "Offline bottle buffer / process buffer system (PET, FMCG)",
+  "description": "Offline bufor procesowy butelek (Elkom Bottle System) między wydmuchiwaniem butelek PET a linią rozlewniczą: buforowanie i akumulacja pustych butelek poza linią, magazyn buforowy, systemy buforowe dla rozlewni napojów, wody, nabiału, chemii gospodarczej i FMCG. Kupujący: rozlewnie i producenci FMCG, w tym firmy realizujące projekty z dofinansowaniem UE (Baza Konkurencyjności).",
+  "keywords": {
+    "pl": [
+      "bufor butelek",
+      "buforowanie butelek",
+      "bufor procesowy",
+      "bufor produkcyjny butelek",
+      "system buforowy butelek",
+      "magazyn buforowy butelek",
+      "akumulacja butelek",
+      "akumulator butelek",
+      "bufor pustych butelek",
+      "linia rozlewnicza",
+      "linii rozlewniczej",
+      "linia do rozlewu",
+      "rozlewnia napojów",
+      "rozlewni wody",
+      "wydmuchiwanie butelek",
+      "rozdmuchiwarka"
+    ],
+    "en": [
+      "bottle buffer",
+      "offline buffer",
+      "process buffer system",
+      "bottle buffer system",
+      "bottle accumulation",
+      "accumulation table",
+      "bottling line",
+      "filling line PET",
+      "blow moulding machine",
+      "blow molding machine",
+      "empty bottle storage"
+    ],
+    "de": [
+      "Flaschenpuffer",
+      "Pufferanlage Flaschen",
+      "Flaschenspeicher",
+      "Leerflaschenpuffer",
+      "Pufferstrecke",
+      "Abfüllanlage",
+      "Abfülllinie",
+      "Streckblasmaschine"
+    ],
+    "fr": [
+      "tampon bouteilles",
+      "accumulateur de bouteilles",
+      "stockage tampon",
+      "ligne d'embouteillage",
+      "souffleuse"
+    ],
+    "cs": [
+      "zásobník lahví",
+      "akumulace lahví",
+      "stáčecí linka",
+      "plnicí linka",
+      "vyfukovací stroj"
+    ]
+  },
+  "terms": [
+    {
+      "label": "PET / butelki",
+      "rx": "\\bPET\\b|butel|Flasche|bottle|bouteille|lahv",
+      "weight": 1
+    },
+    {
+      "label": "bufor / akumulacja",
+      "rx": "bufor|Puffer|buffer|tampon|akumul|accumul|zásobník",
+      "weight": 1
+    },
+    {
+      "label": "dofinansowanie UE",
+      "rx": "dofinansow|FENG|KPO|RPO|FEPZ|Fundusze Europejskie",
+      "weight": 1
+    }
+  ],
+  "negative": [
+    "woda butelkowana",
+    "wody butelkowanej",
+    "wody mineralnej",
+    "dostawa wody",
+    "dostawa napojów",
+    "dystrybutor wody",
+    "Mineralwasser",
+    "Tafelwasser",
+    "bottled water",
+    "eau en bouteille",
+    "balená voda",
+    "zbiornik buforowy",
+    "zasobnik buforowy",
+    "pompa ciepła",
+    "pomp ciepła",
+    "ciepłej wody",
+    "kocioł",
+    "kotłowni",
+    "fotowolta",
+    "Pufferspeicher",
+    "Heizung",
+    "Wärmepumpe",
+    "Solar",
+    "heat pump",
+    "boiler",
+    "chauffage",
+    "bufor danych",
+    "serwer",
+    "Datenpuffer",
+    "zderzak",
+    "kolejow",
+    "Prellbock",
+    "railway buffer",
+    "odczynnik",
+    "laborator",
+    "buffer solution",
+    "Pufferlösung",
+    "roztwór buforowy",
+    "butle gazowe",
+    "butli gazowych",
+    "gas cylinder",
+    "Gasflasche",
+    "tlen medyczny",
+    "zbiórka butelek",
+    "kaucja",
+    "system kaucyjny",
+    "Pfand",
+    "deposit return",
+    "recykling butelek",
+    "zasilacz awaryjny",
+    "zasilania awaryjnego",
+    "centralnego ogrzewania",
+    "ogrzewania"
+  ],
+  "cpv": {
+    "42921000": 1,
+    "42417200": 1
+  },
+  "cpv_negative": [
+    "15981",
+    "331",
+    "0911"
+  ],
+  "kinds": [
+    {
+      "name": "system buforowy",
+      "words": [
+        "bufor",
+        "Puffer",
+        "buffer",
+        "akumul",
+        "accumul",
+        "tampon",
+        "zásobník"
+      ]
+    },
+    {
+      "name": "linia rozlewnicza (kontekst)",
+      "words": [
+        "linia rozlewnicza",
+        "linii rozlewniczej",
+        "rozlew",
+        "Abfüll",
+        "bottling",
+        "embouteillage",
+        "stáčecí"
+      ]
+    },
+    {
+      "name": "wydmuchiwanie / PET",
+      "words": [
+        "wydmuch",
+        "rozdmuch",
+        "Streckblas",
+        "blow mould",
+        "blow mold",
+        "souffl",
+        "vyfuk"
+      ]
+    }
+  ],
+  "ted_cpv": [
+    "42921000",
+    "42417200"
+  ],
+  "queries": {
+    "ezamowienia": [
+      "bufor butelek",
+      "buforowanie",
+      "linia rozlewnicza",
+      "rozlewni",
+      "butelek PET"
+    ],
+    "bk": [
+      "bufor butelek",
+      "buforowanie butelek",
+      "system buforowy",
+      "magazyn buforowy",
+      "linia rozlewnicza",
+      "linii rozlewniczej",
+      "rozlewnia",
+      "wydmuchiwanie butelek",
+      "rozdmuchiwarka",
+      "butelki PET",
+      "preformy"
+    ]
+  },
+  "sources": [
+    "ted",
+    "oev",
+    "simap",
+    "boamp",
+    "contracts_finder",
+    "ezamowienia",
+    "bk"
+  ],
+  "countries": [],
+  "min_score": 3.0
+}

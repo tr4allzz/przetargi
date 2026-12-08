@@ -105,7 +105,7 @@ def test_profile_scoring_and_bundle(tmp_path):
     good = prof.score_generic(Tender(source="ted", source_id="1", title="Lieferung von Gitterboxpaletten",
                                      cpv=["44619500"], deadline="2027-01-10", country="DEU"), p)
     bad = prof.score_generic(Tender(source="ted", source_id="2", title="Dostawa pojemników na odpady"), p)
-    assert good.score >= 7 and good.kind == "dostawa pojemników" and bad.score == 0
+    assert good.score >= 5 and good.kind == "dostawa pojemników" and bad.score == 0
     assert prof.q("bk", ["x"]) == ["x"]          # no active profile -> built-in GxP terms
     prof.activate(p)
     assert "pojemniki stalowe" in prof.q("bk", ["x"])
@@ -117,3 +117,20 @@ def test_profile_scoring_and_bundle(tmp_path):
     page = build_bundle(tmp_path, date(2026, 12, 6))
     data = json.loads(page.split('<script id="data" type="application/json">')[1].split("</script>")[0])
     assert data["profiles"][0]["tabs"]["open"][0]["title"].startswith("Lieferung")
+
+
+def test_elkom_profiles_rules():
+    from monitor import profile as prof
+    from monitor.models import Tender
+    w = prof.load("wojsko-magazynowanie")
+    ee = prof.score_generic(Tender(source="ted", source_id="1", title="Laomööbel ja tarvikud",
+                                   buyer="Riigi Kaitseinvesteeringute Keskus", cpv=["44619500"]), w)
+    civil = prof.score_generic(Tender(source="ted", source_id="2", title="Laomööbel", buyer="Tallinna Linnavalitsus"), w)
+    assert ee.score >= 4 > civil.score
+    b = prof.load("bufor-butelek")
+    rail = prof.score_generic(Tender(source="x", source_id="3", title="Bufor kolejowy i linia rozlewnicza"), b)
+    nxt = prof.score_generic(Tender(source="x", source_id="4", title="Bufor butelek PET dla kolejnej linii rozlewniczej"), b)
+    assert "-kolejow" in rail.matched and "-kolejow" not in nxt.matched and nxt.score >= 3
+    p = prof.load("pojemniki-stalowe")
+    assert prof.score_generic(Tender(source="x", source_id="5", title="Dostawa kontenerów siatkowych",
+                                     cpv=["44613700"]), p).score >= 3

@@ -72,8 +72,8 @@ class Profile:
             terms.append((float(x.get("weight", 3)), x["label"], re.compile(x["rx"], re.I)))
         neg = []
         for x in d.get("negative") or []:
-            if isinstance(x, str):
-                x = {"label": x, "rx": _phrase_rx(x)}
+            if isinstance(x, str):   # plain text: case-insensitive match at a word start ("kolejow" -> kolejowy)
+                x = {"label": x, "rx": r"\b" + re.escape(x.strip())}
             neg.append((float(x.get("weight", 4)), x["label"], re.compile(x["rx"], re.I)))
         kinds = []
         for k in d.get("kinds") or []:
@@ -125,7 +125,8 @@ def score_generic(t, p: Profile):
     legacy = bool(LEGACY_TITLE.match(title))
     if legacy:
         title = ""
-    text = f"{title}\n{t.description or ''}"
+    # buyer name counts as context (e.g. a military buyer), never as a title hit
+    text = f"{title}\n{t.description or ''}\n{t.buyer or ''}"
     raw, matched, title_hit = 0.0, [], False
     for w, label, rx in p.terms:
         if rx.search(title):
