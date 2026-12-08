@@ -1,17 +1,17 @@
 {
  "slug": "pojemniki-stalowe",
- "name": "Stalowe pojemniki transportowe i ich regeneracja",
- "description": "Stalowe pojemniki transportowe wielokrotnego użytku (metal RTP): skrzynie/kontenery z blachy i siatki stalowej, często składane (ET BOX), do transportu i magazynowania części, preform PET, komponentów. Regeneracja i naprawa pojemników stalowych: przegląd, prostowanie, spawanie, wymiana elementów, malowanie/ocynk. Klienci: automotive, producenci opakowań PET, logistyka, przemysł ciężki, magazyny centralne.",
- "run": "2026-12-07",
+ "name": "Stalowe pojemniki transportowe, na odpady, regeneracja i pooling",
+ "description": "Stalowe pojemniki transportowe wielokrotnego użytku (metal RTP): skrzynie/kontenery z blachy i siatki stalowej, często składane (ET BOX), skrzyniopalety, palety metalowe, roll kontenery i wózki magazynowe, do transportu i magazynowania części, preform PET, komponentów. Metalowe/siatkowe pojemniki na odpady produkcyjne (tektura, makulatura, folia). Duże zamykane kontenery i klatki siatkowe do przechowywania sprzętu (m.in. dla wojska), regały i ramy sztaplowane. Regeneracja i naprawa pojemników stalowych: przegląd, prostowanie, spawanie, wymiana elementów, malowanie/ocynk. Usługi: pooling i zarządzanie flotą pojemników zwrotnych (magazynowanie, czyszczenie, kontrola, dysponowanie, tracking), wynajem pojemników. Klienci: automotive, producenci opakowań PET, logistyka, poczta/kurierzy, wojsko, przemysł ciężki, magazyny centralne.",
+ "run": "2026-12-08",
  "stats": {
-  "ted": "ok — przeskanowano 4, istotnych 0, nowych 0 (okno 2 dni)",
-  "oev": "ok — przeskanowano 1022, istotnych 0, nowych 0 (okno 2 dni)",
-  "simap": "ok — przeskanowano 0, istotnych 0, nowych 0 (okno 2 dni)",
-  "boamp": "ok — przeskanowano 1, istotnych 0, nowych 0 (okno 2 dni)",
-  "contracts_finder": "ok — przeskanowano 1, istotnych 0, nowych 0 (okno 2 dni)",
-  "ezamowienia": "ok — przeskanowano 1044, istotnych 0, nowych 0 (okno 2 dni)",
-  "bk": "ok — przeskanowano 8, istotnych 0, nowych 0 (okno 2 dni)"
+  "ted": "ok — przeskanowano 7232, istotnych 275, nowych 212 (okno 1825 dni)",
+  "oev": "ok — przeskanowano 315073, istotnych 90, nowych 85 (okno 400 dni)",
+  "simap": "ok — przeskanowano 8, istotnych 0, nowych 0 (okno 730 dni)",
+  "boamp": "ok — przeskanowano 2550, istotnych 14, nowych 14 (okno 730 dni)",
+  "contracts_finder": "ok — przeskanowano 1999, istotnych 1, nowych 1 (okno 60 dni)",
+  "ezamowienia": "ok — przeskanowano 16004, istotnych 187, nowych 187 (okno 1825 dni)",
+  "bk": "ok — przeskanowano 1893, istotnych 14, nowych 14 (okno 365 dni)"
  },
- "new": 0,
- "count": 102
+ "new": 513,
+ "count": 581
 }
