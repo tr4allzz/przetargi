@@ -1,11 +1,11 @@
 # Wszystkie trafienia — baza
 
 > **W skrócie**
-> - Otwarte przetargi: **2** — najbliższy termin: **08.12.2026 23:59** (Polmotors Sp. z o.o.)
+> - Otwarte przetargi: **1** — najbliższy termin: **18.12.2026** (Tirol Kliniken GmbH)
 > - Trafne zlecenia freelance: **17** (z ostatnich 7 dni: **0**)
-> - Wyniki CSV do wyceny: **5** · czeka na wynik: **8**
+> - Wyniki CSV do wyceny: **5** · czeka na wynik: **9**
 
-<sub>Otwarte: **2** · zlecenia freelance: **42** · zamknięte CSV: **13**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
+<sub>Otwarte: **1** · zlecenia freelance: **45** · zamknięte CSV: **14**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
 
 ## 1. Otwarte przetargi
 
@@ -13,7 +13,7 @@
 
 #### [IT- und QM-Dienstleistungen](https://ted.europa.eu/en/notice/-/detail/831873-2026)
 
-**Tirol Kliniken GmbH** · AT · termin ofert: **18.12.2026** (**za 10 dni**) · score 10.0
+**Tirol Kliniken GmbH** · AT · termin ofert: **18.12.2026** (**za 8 dni**) · score 10.0
 
 - Wartość szacunkowa: 8 000 000 EUR
 - Tryb: ograniczony
@@ -21,14 +21,6 @@
 - Realizacja: 480 month
 - Kryteria: quality, price
 - <sub>dopasowania: GAMP, validation, IQ/OQ/PQ, CPV 72* · źródło: ted · publikacja 26.10.2026</sub>
-
-### Systemy z walidacją (1)
-
-#### [Subskrypcja specjalistycznego oprogramowania MES do symulacji procesu spawania i deformacji spawalniczych](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/299514)
-
-**Polmotors Sp. z o.o.** · PL · termin ofert: **08.12.2026 23:59** (**dziś**) · score 4.0
-
-- <sub>dopasowania: validation, LIMS/MES/CDS · źródło: bk · publikacja 30.11.2026</sub>
 
 ## 2. Zlecenia freelance (ostatnie 45 dni)
 
@@ -56,10 +48,13 @@
 | [Key User LIMS-System LabWare](https://www.freelancermap.de/projekt/key-user-lims-system-labware) | A-SAP | kontrakt · frankfurt, remote 20% | start: asap · 6 mies. | 02.11.2026 |
 | [Freelancer Qualification / CSV Specialist (gn) – GMP / Pharma](https://www.freelancermap.de/projekt/freelancer-qualification-csv-specialist-gn-gmp-pharma) | ageneo Life Science Experts I… | kontrakt · Bremen | start: ab sofort · 12 mies. | 29.10.2026 |
 
-<details><summary>Słabiej dopasowane (25)</summary>
+<details><summary>Słabiej dopasowane (28)</summary>
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
+| [Toolchain Experte (m/w/d)](https://www.freelancermap.de/projekt/toolchain-experte-m-w-d) | Westhouse Consulting GmbH | kontrakt · Remote, 100% remote | 2 mies. | 10.12.2026 |
+| [SAP S/4HANA Deployment Consultant (m/w/d) – Module EWM / PP / PP-DS /…](https://www.freelancermap.de/projekt/sap-s-4hana-deployment-consultant-m-w-d-module-ewm-pp-pp-ds-pm) | Randstad Professional GmbH (v… | ANÜ · Oranienburg | 16 mies. | 10.12.2026 |
+| [Leitung und Optimierung eines regulierten Produktionsbereichs](https://www.freelancermap.de/projekt/leitung-und-optimierung-eines-regulierten-produktionsbereichs) | FERCHAU GmbH | kontrakt · Friedberg | start: 09.12.2026 | 09.12.2026 |
 | [Project opportunity for Senior Automation Lead in Pharma Manufacturin…](https://www.freelancermap.de/projekt/project-opportunity-for-senior-automation-lead-in-pharma-manufacturing-with-scada-copdata-germany) | AMM ENTERPRISE GmbH | kontrakt · hamburg, 100% remote | start: asap | 08.12.2026 |
 | [MBR Designer Siemens Opcenter im Pharmaumfeld](https://www.freelancermap.de/projekt/mbr-designer-siemens-opcenter-im-pharmaumfeld) | Aristo Group | kontrakt · Nordrhein-Westfalen, remote 60% | 6 mies. | 03.12.2026 |
 | [Freelance Black Utilities Engineer (m/w/d) – Heat Pumps, Steam Boiler…](https://www.freelancermap.de/projekt/freelance-black-utilities-engineer-m-w-d-heat-pumps-steam-boiler-und-kneat) | NXT Hero GmbH | kontrakt · Rheinland-Pfalz, remote 40% | start: ab sofort · 18 mies. | 03.12.2026 |
@@ -104,9 +99,10 @@
 | 02.09.2025 | AMGROS I/S | [Quality Management System](https://ted.europa.eu/en/notice/-/detail/814489-2025) | 4 800 000 DKK | 5 (2 142 286 DKK – 9 315 420 DKK) | 4 800 000 DKK | Dot Compliance UK Limited (GBR, medium) | Pris, Solution, Implementation plan, Ve… |
 | 29.12.2023 | Rządowa Agencja Rezerw Strategiczn… | [Usługa wykonania walidacji systemów skomputeryzowanych wspi…](https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08dc18ce-6962-1bd1-6929-350011fa3145) | — | 5 (307 500 PLN – 358 600 PLN) | 307 500 PLN | eConsulting Sp. z o.o. | Cena 100 |
 
-<details><summary>Bez wyniku jeszcze (8)</summary>
+<details><summary>Bez wyniku jeszcze (9)</summary>
 
 - 01.12.2026 · usługa CSV · **Universitätsklinikum Halle (Saale) AöR** — [Wiederkehrende GMP-Requalifizierung des Monitoringsystems in der Universitätsapotheke (LO…](https://oeffentlichevergabe.de/ui/de/search/details?noticeId=f286cc81-6f44-45fe-9b3a-162396cbf721&noticeVersion=01)
+- 30.11.2026 · system + walidacja · **Polmotors Sp. z o.o.** — [Subskrypcja specjalistycznego oprogramowania MES do symulacji procesu spawania i deformac…](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/299514)
 - 27.11.2026 · usługa CSV · **Onpack sp. z o.o.** — [OnPack – Zadanie 1: Projektowanie konstrukcyjne, prototypowanie, badania i walidacja oraz…](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/298586)
 - 25.10.2026 · system + walidacja · **Berliner Wasserbetriebe** — [Beschaffung, Implementierung und Einführung eines integrierten Cloud-LIMS (native SaaS) f…](https://oeffentlichevergabe.de/ui/de/search/details?noticeId=68096071-5c7e-4742-a7b9-ef6fe506dbaf&noticeVersion=01)
 - 14.08.2026 · system + walidacja · **Universitätsklinikum Essen AÖR** — [NUM RC - Pharma-Monitoring](https://oeffentlichevergabe.de/ui/de/search/details?noticeId=cce0a95a-93c3-4038-8dee-ccbddbc1bff9&noticeVersion=01)
@@ -238,8 +234,8 @@
 
 | Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
 |---|---:|---:|---:|---:|---:|---:|
-| DE | · | 42 | 4 | 9 | 7 | **62** |
-| PL | 1 | · | 6 | 3 | 4 | **14** |
+| DE | · | 45 | 4 | 9 | 7 | **65** |
+| PL | · | · | 7 | 3 | 4 | **14** |
 | CH | · | · | 1 | 2 | 1 | **4** |
 | BE | · | · | · | 1 | 2 | **3** |
 | BG | · | · | · | 2 | · | **2** |

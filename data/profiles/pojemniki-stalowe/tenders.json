@@ -4115,6 +4115,47 @@
   "key": "oev:a0a4a430-f535-4eae-85a3-5433a25ef569-01",
   "first_seen": "2026-12-08"
  },
+ "oev:c8b54a88-fa00-4c81-b3a6-011ae8fddc36-01": {
+  "source": "oev",
+  "source_id": "c8b54a88-fa00-4c81-b3a6-011ae8fddc36-01",
+  "title": "Beschaffung von zwölf Rollcontainern \"Strom und Licht\"",
+  "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c8b54a88-fa00-4c81-b3a6-011ae8fddc36&noticeVersion=01",
+  "description": "Beschaffung von zwölf Rollcontainern \"Strom und Licht\" Beschaffung von zwölf Rollcontainern \"Strom und Licht\" Beschaffung von zwölf Rollcontainern \"Strom und Licht\"",
+  "buyer": "Stadt Mönchengladbach",
+  "country": "DEU",
+  "published": "2026-12-09",
+  "deadline": "",
+  "notice_type": "tender",
+  "cpv": [
+   "31127000",
+   "31682530",
+   "44613600"
+  ],
+  "value": "",
+  "winners": [],
+  "tender_id": "oev:f1f1d8ae-aa40-4904-8137-29f5924f8fa4",
+  "procedure": "Open",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa pojemników",
+  "score": 4.0,
+  "matched": [
+   "Rollcontainer",
+   "CPV 44613600"
+  ],
+  "key": "oev:c8b54a88-fa00-4c81-b3a6-011ae8fddc36-01",
+  "first_seen": "2026-12-10"
+ },
  "oev:d9c5c9c0-fa3f-4c8a-a131-74540ef6614d-01": {
   "source": "oev",
   "source_id": "d9c5c9c0-fa3f-4c8a-a131-74540ef6614d-01",
@@ -5998,6 +6039,92 @@
   "key": "ted:846662-2026",
   "first_seen": "2026-12-08"
  },
+ "ted:854593-2026": {
+  "source": "ted",
+  "source_id": "854593-2026",
+  "title": "Beschaffung von zwölf Rollcontainern \"Strom und Licht\"",
+  "url": "https://ted.europa.eu/en/notice/-/detail/854593-2026",
+  "description": "Beschaffung von zwölf Rollcontainern \"Strom und Licht\"",
+  "buyer": "Stadt Mönchengladbach",
+  "country": "DEU",
+  "published": "2026-12-09",
+  "deadline": "2027-01-27",
+  "notice_type": "cn-standard",
+  "cpv": [
+   "31127000",
+   "31682530",
+   "44613600"
+  ],
+  "value": "",
+  "winners": [],
+  "tender_id": "",
+  "procedure": "otwarty",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [
+   "Preis"
+  ],
+  "duration": "",
+  "contract_date": "",
+  "framework": "nie",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa pojemników",
+  "score": 4.0,
+  "matched": [
+   "Rollcontainer",
+   "CPV 44613600"
+  ],
+  "key": "ted:854593-2026",
+  "first_seen": "2026-12-10"
+ },
+ "ted:858000-2026": {
+  "source": "ted",
+  "source_id": "858000-2026",
+  "title": "ODBIERANIE, TRANSPORT I ZAGOSPODAROWANIE ODPADÓW KOMUNALNYCH: - Z TERENU MIASTA PIOTRKOWA TRYBUNALSKIEGO Z NIERUCHOMOŚCI W CAŁOŚCI LUB CZĘŚCIOWO ZAMIESZKANYCH PRZEZ MIESZKAŃCÓW MIASTA, - Z MIEJSKIEGO PUNKTU SELEKTYWNEGO ZBIERANIA ODPADÓW KOMUNALNYCH (PSZOK) ORAZ DZIERŻAWA POJEMNIKÓW.",
+  "url": "https://ted.europa.eu/en/notice/-/detail/858000-2026",
+  "description": "Część 1 zamówienia: Przedmiotem zamówienia jest wykonywanie usługi odbioru, transportu i zagospodarowania całej masy odpadów komunalnych odebranych od właścicieli nieruchomości, na których zamieszkują lub częściowo zamieszkują mieszkańcy na terenie Miasta Piotrków Trybunalski z sektora I: a) z terenu nieruchomości zamieszkałych lub częściowo zamieszkałych:  zmieszanych odpadów komunalnych;  odpadów komunalnych zbieranych w sposób selektywny z podziałem na:  odpady z tworzyw sztucznych (m. in. styropian opakowaniowy), metali oraz opakowań wielomateriałowych - pojemnik (oznaczony) lub worek w kolorze żółtym,  papier i tektura - pojemnik(oznaczony) lub worek w kolorze niebieskim,  opakowania ze szkła - pojemnik(oznaczony) lub worek w kolorze zielonym,  bioodpady – pojemnik (oznaczony) lub worek w kolorze brązowym,  popiół – pojemnik (oznaczony) lub worek w kolorze szarym,  odpady wielkogabarytowe (inne niż niebezpieczne nie mieszczące się  w pojemnikach m. in. meble, wózki, wykładziny, dywany, kołdry, drzewka świąteczne, okna, ceramika sanitarna), zużyty sprzęt elektryczny i elektroniczny oraz tekstylia. b) przeterminowanych leków z aptek. Wykonawca jest związany ofertą od dnia upływu terminu składania ofert do dnia 14.04.2027 r.; Część 2 zamówienia: Przedmiotem zamówienia jest wykonywanie usługi odbioru, transportu i zagospodarowania całej masy odpadów komunalnych odebranych od właścicieli nieruchomości, na których zamieszkują lub częściowo zamieszkują mieszkańcy na terenie Miasta Piotrków Trybunalski z sektora II: a) z terenu nieruchomości zamieszkałych lub częściowo zamieszkałych:  zmieszanych odpadów komunalnych;  odpadów komunalnych zbieranych w sposób selektywny z podziałem na:  odpady z tworzyw sztucznych (m. in. styropian opakowaniowy), metali oraz opakowań wielomateriałowych - pojemnik (oznaczony) lub worek w kolorze żółtym,  papier i tektura - pojemnik(oznaczony) lub worek w kolorze niebieskim,  opakowania ze szkła - pojemnik(oznaczony) lub wore",
+  "buyer": "Miasto Piotrków Trybunalski",
+  "country": "POL",
+  "published": "2026-12-10",
+  "deadline": "2027-01-15",
+  "notice_type": "cn-standard",
+  "cpv": [
+   "90500000"
+  ],
+  "value": "",
+  "winners": [],
+  "tender_id": "",
+  "procedure": "otwarty",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [
+   "Dodatkowy odbiór odpadów zmieszanych z nieruchomości wielorodzinnych w każdym tygodniu",
+   "Dodatkowy odbiór odpadów wielkogabarytowych, tekstyliów oraz zużytego sprzętu elektronicznego i elektrycznego z nieruchomości wielorodzinnych w każdym miesiącu",
+   "Przystąpienie do odbioru odpadów od momentu zgłoszenia pojedynczej usługi"
+  ],
+  "duration": "",
+  "contract_date": "",
+  "framework": "nie",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "pooling / zarządzanie flotą / wynajem",
+  "score": 4.0,
+  "matched": [
+   "dzierżawa pojemników",
+   "tektura / makulatura"
+  ],
+  "key": "ted:858000-2026",
+  "first_seen": "2026-12-10"
+ },
  "oev:30119f52-e2db-461c-8b9b-afa98baab287-01": {
   "source": "oev",
   "source_id": "30119f52-e2db-461c-8b9b-afa98baab287-01",
@@ -7427,6 +7554,47 @@
   ],
   "key": "boamp:26-86052",
   "first_seen": "2026-12-08"
+ },
+ "contracts_finder:49ad7ed6-eb00-4cd8-93b5-8e3b7a687346-923964": {
+  "source": "contracts_finder",
+  "source_id": "49ad7ed6-eb00-4cd8-93b5-8e3b7a687346-923964",
+  "title": "Manufacture and Supply Temporary Lids and Pallets for 6m3 Box",
+  "url": "https://www.contractsfinder.service.gov.uk/Notice/11564514-5f90-41a3-b580-6acfa79d73e0",
+  "description": "Manufacture and Supply Temporary Lids and Pallets for 6m3 Box",
+  "buyer": "Nuclear Restoration Services",
+  "country": "UK",
+  "published": "2026-12-09",
+  "deadline": "2026-06-19",
+  "notice_type": "award",
+  "cpv": [
+   "44212300"
+  ],
+  "value": "343987.18 GBP",
+  "winners": [
+   "Oldham Engineering Ltd",
+   "Penny Engineering Ltd"
+  ],
+  "tender_id": "",
+  "procedure": "",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa pojemników",
+  "score": 3.0,
+  "matched": [
+   "pallet box"
+  ],
+  "key": "contracts_finder:49ad7ed6-eb00-4cd8-93b5-8e3b7a687346-923964",
+  "first_seen": "2026-12-10"
  },
  "ezamowienia:2021/BZP 00321667": {
   "source": "ezamowienia",
@@ -24601,6 +24769,52 @@
   ],
   "key": "ted:849821-2026",
   "first_seen": "2026-12-08"
+ },
+ "ted:859370-2026": {
+  "source": "ted",
+  "source_id": "859370-2026",
+  "title": "PPK-Abfuhrlogistik mit Behältergestellung, Behältermanagement und Umschlag",
+  "url": "https://ted.europa.eu/en/notice/-/detail/859370-2026",
+  "description": "Abfuhrlogistik von PPK mit Behältergestellung und -management der PPK-Gefäße des AG und Umschlag des PPK",
+  "buyer": "Kreisverwaltung Rhein-Pfalz-Kreis",
+  "country": "DEU",
+  "published": "2026-12-10",
+  "deadline": "",
+  "notice_type": "can-standard",
+  "cpv": [
+   "90500000",
+   "90511000",
+   "90514000"
+  ],
+  "value": "",
+  "winners": [
+   "Jakob Becker Entsorgungs-GmbH"
+  ],
+  "tender_id": "",
+  "procedure": "negocjacyjny bez ogłoszenia (z wolnej ręki)",
+  "estimated_value": "",
+  "award_value": "22 356 748 EUR",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "2",
+  "criteria": [
+   "Preis"
+  ],
+  "duration": "",
+  "contract_date": "2026-12-07",
+  "framework": "nie",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [
+   "DEU, medium"
+  ],
+  "kind": "pooling / zarządzanie flotą / wynajem",
+  "score": 3.0,
+  "matched": [
+   "Behältermanagement"
+  ],
+  "key": "ted:859370-2026",
+  "first_seen": "2026-12-10"
  },
  "ted:88449-2024": {
   "source": "ted",
