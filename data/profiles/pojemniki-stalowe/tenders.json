@@ -13588,6 +13588,51 @@
   "key": "ezamowienia:2026/BZP 00582126",
   "first_seen": "2026-12-08"
  },
+ "ezamowienia:2026/BZP 00592370": {
+  "source": "ezamowienia",
+  "source_id": "2026/BZP 00592370",
+  "title": "ZP/53/2026 - Dostawy artykułów gospodarczych, środków higieny szpitalnej, pojemników na odpady, worków foliowych, chemii profesjonalnej z podziałem na 31 części dla potrzeb WSS im. M. Pirogowa w Łodzi",
+  "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5771-015d-2bd8-2a2b-3b00011e82f5",
+  "description": "body { font-family: \"Calibri\", sans-serif; } span.normal { font-weight: 400 } .text-center { text-align: center } .bg-light { background-color: #F2F2F2 } * { box-sizing: border-box } .h1, h1 { font-size: 1.75rem } .h3, h3 { font-size: 11pt; font-weight: 700; margin-bottom: 1.25rem } .h1, h1 { font-size: 11pt; font-family: \"Arial\",sans-serif; } .h2, h2 { font-size: 12pt; font-family: \"Arial\",sans-serif; font-weight: bold; margin-bottom: 1.25rem } .p-3 { border: solid windowtext 1.0pt; background: #BFBFBF; padding: 0cm 5.4pt 0cm 5.4pt; } .mb-0 { margin-bottom: 0 !important } .mb-1 { margin-bottom: .5rem !important } .mb-2 { margin-bottom: 1rem !important } .mb-3 { margin-bottom: 1.5rem !important } .mb-4 { margin-bottom: 2rem !important } .mb-5 { margin-bottom: 2.5rem !important } .mb-6 { margin-bottom: 3rem !important } .mb-7 { margin-bottom: 3.5rem !important } .mb-8 { margin-bottom: 4rem !important } .mb-9 { margin-bottom: 4.5rem !important } .mb-10 { margin-bottom: 5rem !important } .mb-auto { margin-bottom: auto !important } Ogłoszenie nr 2026/BZP 00592370 z dnia 2026-12-11 .normal { color: black; } h1.title { } Ogłoszenie o zamówieniu Dostawy ZP/53/2026 - Dostawy artykułów gospodarczych, środków higieny szpitalnej, pojemników na odpady, worków foliowych, chemii profesjonalnej z podziałem na 31 części dla potrzeb WSS im. M. Pirogowa w Łodzi SEKCJA I - ZAMAWIAJĄCY 1.1.) Rola zamawiającego Postępowanie prowadzone jest samodzielnie przez zamawiającego 1.2.) Nazwa zamawiającego: WOJEWÓDZKI SPECJALISTYCZNY SZPITAL IM. M. PIROGOWA W ŁODZI 1.4) Krajowy Numer Identyfikacyjny: REGON 471658536 1.5) Adres zamawiającego 1.5.1.) Ulica: ul. Wólczańska 191/195 1.5.2.) Miejscowość: Łódź 1.5.3.) Kod pocztowy: 90-531 1.5.4.) Województwo: łódzkie 1.5.5.) Kraj: Polska 1.5.6.) Lokalizacja NUTS 3: PL711 - Miasto Łódź 1.5.7.) Numer telefonu: (42) 637-13-22 1.5.9.) Adres poczty elektronicznej: zampub@pirogow.pl 1.5.10.) Adres strony internetowej zamawiającego: https://szpitale.lodzkie.pl/pirogow/pl/c/strona-glowna.html 1.6.) Rodzaj zamawiającego: Zamawiający publiczny - jednostka sektora finansów publicznych - samodzielny publiczny zakład opieki zdrowotnej 1.7.) Przedmiot działalności zamawiającego: Zdrowie SEKCJA II – INFORMACJE PODSTAWOWE 2.1.) Ogłoszenie dotyczy: Zamówienia publicznego 2.2.) Ogłoszenie dotyczy usług społecznych i innych szczególnych usług: Nie 2.3.) Nazwa zamówienia albo umowy ramowej: ZP/53/2026 - Dostawy artykułów gospodarczych, środków higieny szpitalnej, pojemników na odpady, worków foliowych, chemii profesjonalnej z podziałem na 31 części dla potrzeb WSS im. M. Pirogowa w Łodzi 2.4.) Identyfikator postępowania: ocds-148610-4a607e87-0110-4e6e-a66f-abef2aa5ac85 2.5.) Numer ogłoszenia: 2026/BZP 00592370 2.6.) Wersja ogłoszenia: 01 2.7.) Data ogłoszenia: 2026-12-11 2.8.) Zamówienie albo umowa ramowa zostały ujęte w planie postępowań: Tak 2.9.) Numer planu postępowań w BZP: 2026/BZP 00157132/08/P 2.10.) Identyfikator pozycji planu postępowań: 1.2.",
+  "buyer": "WOJEWÓDZKI SPECJALISTYCZNY SZPITAL IM. M. PIROGOWA W ŁODZI",
+  "country": "PL",
+  "published": "2026-12-11",
+  "deadline": "2026-12-21T08:00",
+  "notice_type": "ContractNotice",
+  "cpv": [
+   "33190000",
+   "39220000",
+   "39820000",
+   "39830000",
+   "39831240"
+  ],
+  "value": "",
+  "winners": [],
+  "tender_id": "ocds-148610-4a607e87-0110-4e6e-a66f-abef2aa5ac85",
+  "procedure": "Zamówienie udzielane jest w trybie podstawowym na podstawie: art. 275 pkt 1 ustawy",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [
+   "Cena 60",
+   "Termin płatności 40"
+  ],
+  "duration": "12 miesiące",
+  "contract_date": "",
+  "framework": "",
+  "deposit": "Nie",
+  "conditions": "Nie 5.5.) Zamawiający wymaga złożenia oświadczenia, o którym mowa w art.125 ust. 1 ustawy: Tak",
+  "winner_info": [],
+  "kind": "pojemniki na odpady (tektura/folia)",
+  "score": 3.0,
+  "matched": [
+   "pojemnik na folię"
+  ],
+  "key": "ezamowienia:2026/BZP 00592370",
+  "first_seen": "2026-12-11"
+ },
  "oev:09b5569c-e82f-4c7c-8226-1184a45ff96f-01": {
   "source": "oev",
   "source_id": "09b5569c-e82f-4c7c-8226-1184a45ff96f-01",
@@ -16238,6 +16283,48 @@
   ],
   "key": "oev:e5040fd7-35bc-47cd-a70d-b11e0da276e6-01",
   "first_seen": "2026-12-08"
+ },
+ "oev:ee28a08b-7cf5-44a3-98fe-c4a106167a21-01": {
+  "source": "oev",
+  "source_id": "ee28a08b-7cf5-44a3-98fe-c4a106167a21-01",
+  "title": "PPK-Abfuhrlogistik mit Behältergestellung, Behältermanagement und Umschlag",
+  "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=ee28a08b-7cf5-44a3-98fe-c4a106167a21&noticeVersion=01",
+  "description": "Abfuhrlogistik von PPK mit Behältergestellung und -management der PPK-Gefäße des AG und Umschlag des PPK PPK-Abfuhrlogistik mit Behältergestellung, Behältermanagement und Umschlag Abfuhrlogistik von PPK mit Behältergestellung und -management der PPK-Gefäße des AG und Umschlag des PPK",
+  "buyer": "Kreisverwaltung Rhein-Pfalz-Kreis",
+  "country": "DEU",
+  "published": "2026-12-10",
+  "deadline": "",
+  "notice_type": "award",
+  "cpv": [
+   "90500000",
+   "90511000",
+   "90514000"
+  ],
+  "value": "",
+  "winners": [
+   "Jakob Becker Entsorgungs-GmbH"
+  ],
+  "tender_id": "oev:b074a5e6-cc95-4413-a3c0-44a73a4b873e",
+  "procedure": "Negotiated without prior call for competition",
+  "estimated_value": "",
+  "award_value": "22 356 748 EUR",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "1",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "2026-12-06",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "pooling / zarządzanie flotą / wynajem",
+  "score": 3.0,
+  "matched": [
+   "Behältermanagement"
+  ],
+  "key": "oev:ee28a08b-7cf5-44a3-98fe-c4a106167a21-01",
+  "first_seen": "2026-12-11"
  },
  "oev:f60a6435-8d20-4b63-b7c5-b983c210b6e5-1": {
   "source": "oev",

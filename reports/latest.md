@@ -1,13 +1,13 @@
-# Przetargi GxP/CSV — 2026-12-10
+# Przetargi GxP/CSV — 2026-12-11
 
-Nowe dziś (wszystkie przebiegi): **3**, w tym z ostatniego przebiegu: **3** (okno 2 dni).
+Nowe dziś (wszystkie przebiegi): **6**, w tym z ostatniego przebiegu: **6** (okno 2 dni).
 
 > **W skrócie**
 > - Otwarte przetargi: **0**
-> - Trafne zlecenia freelance: **0** (z ostatnich 7 dni: **0**)
+> - Trafne zlecenia freelance: **4** (z ostatnich 7 dni: **4**)
 > - Wyniki CSV do wyceny: **0** · czeka na wynik: **0**
 
-<sub>Otwarte: **0** · zlecenia freelance: **3** · zamknięte CSV: **0**, z czego z wynikiem: **0** · sprzęt i serwis: **0** · inne: **0**</sub>
+<sub>Otwarte: **0** · zlecenia freelance: **6** · zamknięte CSV: **0**, z czego z wynikiem: **0** · sprzęt i serwis: **0** · inne: **0**</sub>
 
 ## 1. Otwarte przetargi
 
@@ -17,13 +17,21 @@ _Brak otwartych._
 
 <sub>Ogłoszenia z portali freelance, nie przetargi: zwykle pośrednik, bez terminu — liczy się szybka odpowiedź. Najnowsze na górze.</sub>
 
-<details><summary>Słabiej dopasowane (3)</summary>
+### Trafne (4)
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
-| [Toolchain Experte (m/w/d)](https://www.freelancermap.de/projekt/toolchain-experte-m-w-d) | Westhouse Consulting GmbH | kontrakt · Remote, 100% remote | 2 mies. | 10.12.2026 |
-| [SAP S/4HANA Deployment Consultant (m/w/d) – Module EWM / PP / PP-DS /…](https://www.freelancermap.de/projekt/sap-s-4hana-deployment-consultant-m-w-d-module-ewm-pp-pp-ds-pm) | Randstad Professional GmbH (v… | ANÜ · Oranienburg | 16 mies. | 10.12.2026 |
-| [Leitung und Optimierung eines regulierten Produktionsbereichs](https://www.freelancermap.de/projekt/leitung-und-optimierung-eines-regulierten-produktionsbereichs) | FERCHAU GmbH | kontrakt · Friedberg | start: 09.12.2026 | 09.12.2026 |
+| [Senior Quality Engineer – Medizintechnik (m/w/d) / D3 Göttingen / Hyb…](https://www.freelancermap.de/projekt/senior-quality-engineer-medizintechnik-m-w-d-d3-goettingen-hybrid-mma15527) | Constaff GmbH | kontrakt · Göttingen, remote 20% | 6 mies. | 11.12.2026 |
+| [Qualitäts- und Prozessmanagement Medizintechnik/Pharma](https://www.freelancermap.de/projekt/qualitaets-und-prozessmanagement-medizintechnik-pharma) | FERCHAU Contract GmbH | kontrakt · Göttingen | start: 18.01.2027 | 11.12.2026 |
+| [Quality Process Engineering Consultant (w/m/d)](https://www.freelancermap.de/projekt/quality-process-engineering-consultant-w-m-d) | Etengo GmbH | kontrakt · Göttingen, remote 20% | start: 01/2027 · 6 mies. | 11.12.2026 |
+| [1086388 Quality Engineer Medical](https://www.freelancermap.de/projekt/1086388-quality-engineer-medical) | SOLCOM GmbH | kontrakt · Göttingen, remote 50% | start: 18.01.2027 | 11.12.2026 |
+
+<details><summary>Słabiej dopasowane (2)</summary>
+
+| Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
+|---|---|---|---|---|
+| [Laboratory IT Application Specialist – Metrohm OMNIS / tiamo (m/w/d) …](https://www.freelancermap.de/projekt/laboratory-it-application-specialist-metrohm-omnis-tiamo-m-w-d-hoher-remote-anteil) | Effection Network | kontrakt · darmstadt, remote 20% | 12 mies. | 11.12.2026 |
+| [SAP Toolchain Expert – S/4HANA / Cloud ALM (m/f/d)](https://www.freelancermap.de/projekt/sap-toolchain-expert-s-4hana-cloud-alm-m-f-d) | VirtoTech | kontrakt · Bremen, remote 80% | start: ab sofort · 2 mies. | 10.12.2026 |
 
 </details>
 
@@ -54,17 +62,17 @@ _Brak._
 
 | Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
 |---|---:|---:|---:|---:|---:|---:|
-| DE | · | 3 | · | · | · | **3** |
+| DE | · | 6 | · | · | · | **6** |
 
 **Status źródeł (ostatni przebieg):**
 
-- **ted**: ok — przeskanowano 2, istotnych 0, nowych 0 (okno 2 dni)
-- **oev**: ok — przeskanowano 1369, istotnych 0, nowych 0 (okno 2 dni)
-- **simap**: ok — przeskanowano 5, istotnych 0, nowych 0 (okno 2 dni)
-- **boamp**: ok — przeskanowano 62, istotnych 0, nowych 0 (okno 2 dni)
+- **ted**: ok — przeskanowano 1, istotnych 0, nowych 0 (okno 2 dni)
+- **oev**: ok — przeskanowano 1522, istotnych 0, nowych 0 (okno 2 dni)
+- **simap**: ok — przeskanowano 4, istotnych 0, nowych 0 (okno 2 dni)
+- **boamp**: ok — przeskanowano 70, istotnych 0, nowych 0 (okno 2 dni)
 - **contracts_finder**: ok — przeskanowano 295, istotnych 0, nowych 0 (okno 2 dni)
-- **ezamowienia**: ok — przeskanowano 3584, istotnych 0, nowych 0 (okno 2 dni)
-- **bk**: ok — przeskanowano 117, istotnych 0, nowych 0 (okno 2 dni)
-- **freelancermap**: ok — przeskanowano 47, istotnych 4, nowych 3 (okno 2 dni)
+- **ezamowienia**: ok — przeskanowano 3433, istotnych 0, nowych 0 (okno 2 dni)
+- **bk**: ok — przeskanowano 147, istotnych 0, nowych 0 (okno 2 dni)
+- **freelancermap**: ok — przeskanowano 47, istotnych 9, nowych 6 (okno 2 dni)
 
 </details>

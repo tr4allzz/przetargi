@@ -18982,6 +18982,45 @@
   "key": "oev:c3295759-ac75-4418-9875-94d24920bdd7-01",
   "first_seen": "2026-12-08"
  },
+ "oev:c57cadce-def4-49af-b4ed-4feaeab25abc-01": {
+  "source": "oev",
+  "source_id": "c57cadce-def4-49af-b4ed-4feaeab25abc-01",
+  "title": "6003168972-BAAINBw E2.1 Rahmenvereinbarung über die Lieferung von Trinkwasserkanistern 20l nach TL 7240-0022",
+  "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c57cadce-def4-49af-b4ed-4feaeab25abc&noticeVersion=01",
+  "description": "6003168972-BAAINBw E2.1 6003168972-BAAINBw E2.1 Rahmenvereinbarung über die Lieferung von Trinkwasserkanistern 20l nach TL 7240-0022 Gegenstand der Vergabeentscheidung ist der Abschluss einer Bündelungsrahmenvereinbarung Depotbelieferung mit einer Laufzeit von vier Jahren über die Lieferung von insgesamt 27.000 EA Trinkwasserkanistern 20 l mit VN 7240-12-179-5056 (Ausführung C) nach TL 7240-0022, Ausgabe 7 vom 08.09.2026.",
+  "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
+  "country": "DEU",
+  "published": "2026-12-10",
+  "deadline": "",
+  "notice_type": "tender",
+  "cpv": [
+   "39221140"
+  ],
+  "value": "",
+  "winners": [],
+  "tender_id": "oev:a34aefd8-a78c-4441-971d-495efce6a7de",
+  "procedure": "Open",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa",
+  "score": 4.0,
+  "matched": [
+   "zamawiający wojskowy / obronny",
+   "zamykane / do przechowywania sprzętu"
+  ],
+  "key": "oev:c57cadce-def4-49af-b4ed-4feaeab25abc-01",
+  "first_seen": "2026-12-11"
+ },
  "oev:c622f472-c07d-4ca4-9e26-094b8a18455d-01": {
   "source": "oev",
   "source_id": "c622f472-c07d-4ca4-9e26-094b8a18455d-01",
