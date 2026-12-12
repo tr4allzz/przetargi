@@ -13,7 +13,7 @@
 
 #### [IT- und QM-Dienstleistungen](https://ted.europa.eu/en/notice/-/detail/831873-2026)
 
-**Tirol Kliniken GmbH** · AT · termin ofert: **18.12.2026** (**za 7 dni**) · score 10.0
+**Tirol Kliniken GmbH** · AT · termin ofert: **18.12.2026** (**za 6 dni**) · score 10.0
 
 - Wartość szacunkowa: 8 000 000 EUR
 - Tryb: ograniczony
@@ -30,10 +30,10 @@
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
-| [Senior Quality Engineer – Medizintechnik (m/w/d) / D3 Göttingen / Hyb…](https://www.freelancermap.de/projekt/senior-quality-engineer-medizintechnik-m-w-d-d3-goettingen-hybrid-mma15527) | Constaff GmbH | kontrakt · Göttingen, remote 20% | 6 mies. | 11.12.2026 |
-| [Qualitäts- und Prozessmanagement Medizintechnik/Pharma](https://www.freelancermap.de/projekt/qualitaets-und-prozessmanagement-medizintechnik-pharma) | FERCHAU Contract GmbH | kontrakt · Göttingen | start: 18.01.2027 | 11.12.2026 |
-| [Quality Process Engineering Consultant (w/m/d)](https://www.freelancermap.de/projekt/quality-process-engineering-consultant-w-m-d) | Etengo GmbH | kontrakt · Göttingen, remote 20% | start: 01/2027 · 6 mies. | 11.12.2026 |
 | [1086388 Quality Engineer Medical](https://www.freelancermap.de/projekt/1086388-quality-engineer-medical) | SOLCOM GmbH | kontrakt · Göttingen, remote 50% | start: 18.01.2027 | 11.12.2026 |
+| [Quality Process Engineering Consultant (w/m/d)](https://www.freelancermap.de/projekt/quality-process-engineering-consultant-w-m-d) | Etengo GmbH | kontrakt · Göttingen, remote 20% | start: 01/2027 · 6 mies. | 11.12.2026 |
+| [Qualitäts- und Prozessmanagement Medizintechnik/Pharma](https://www.freelancermap.de/projekt/qualitaets-und-prozessmanagement-medizintechnik-pharma) | FERCHAU Contract GmbH | kontrakt · Göttingen | start: 18.01.2027 | 11.12.2026 |
+| [Senior Quality Engineer – Medizintechnik (m/w/d) / D3 Göttingen / Hyb…](https://www.freelancermap.de/projekt/senior-quality-engineer-medizintechnik-m-w-d-d3-goettingen-hybrid-mma15527) | Constaff GmbH | kontrakt · Göttingen, remote 20% | 6 mies. | 11.12.2026 |
 | [Senior GMP Pharma Systems Advisor](https://www.freelancermap.de/projekt/senior-gmp-pharma-systems-advisor) | — | kontrakt · berlin, 100% remote | start: asap | 25.11.2026 |
 | [SAP Toolchain Expert _ GxP Validation & Traceability / Hamburg Area /…](https://www.freelancermap.de/projekt/sap-toolchain-expert-gxp-validation-und-traceability-hamburg-area-remote) | SATZ Software & Consulting Gm… | kontrakt · Hamburg Area / Remote | start: ASAP | 24.11.2026 |
 | [GxP specialist for software development](https://www.freelancermap.de/projekt/gxp-specialist-for-software-development) | Open Link Systems Ltd | kontrakt · Munich, 100% remote | start: asap | 23.11.2026 |
