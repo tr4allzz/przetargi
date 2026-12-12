@@ -46,8 +46,50 @@ def _profile_data(root: Path, slug: str, today: date) -> dict | None:
     }
 
 
+BUILTIN_SLUG = "valready-gxp-csv"
+
+
+def _builtin_data(root: Path, today: date) -> dict | None:
+    """The original GxP/CSV monitor (data/tenders.json) shown as one more profile."""
+    from . import config
+    f = root / "data" / "tenders.json"
+    if not f.exists():
+        return None
+    items = list(json.loads(f.read_text(encoding="utf-8")).values())
+    first_seen = {d.get("key") or f"{d['source']}:{d['source_id']}": d.get("first_seen", "") for d in items}
+    cases = report.merge_cases([Tender.from_dict(d) for d in items])
+    gig_cut = date.fromordinal(today.toordinal() - report.FREELANCE_DAYS).isoformat()
+    cases = [c for c in cases if c["kind"] != config.KIND_FREELANCE or c["published"] >= gig_cut]
+    t_iso = today.isoformat()
+    is_gig = lambda c: c["kind"] == config.KIND_FREELANCE  # noqa: E731
+    tenders_open = sorted([c for c in cases if not is_gig(c) and report._is_open(c, t_iso)],
+                          key=lambda c: (c["deadline"], -c["score"]))
+    gigs = sorted([c for c in cases if is_gig(c)], key=lambda c: (c["published"], c["score"]), reverse=True)
+    open_ = tenders_open + gigs
+    closed = [c for c in cases if c not in open_]
+    results = sorted([c for c in closed if c["winners"] or c["award_value"]], key=report._date_of, reverse=True)
+    rest = sorted([c for c in closed if c not in results], key=lambda c: (-c["score"], report._date_of(c)))
+    kinds = [config.KIND_SERVICE, config.KIND_SYSTEM, config.KIND_EQUIPMENT, config.KIND_DEVICE_SERVICE,
+             config.KIND_FREELANCE, config.KIND_OTHER]
+    raw = {"slug": BUILTIN_SLUG, "name": "Valready — GxP / CSV (przetargi + freelance)",
+           "keywords": {"en/de/fr/pl": list(config.QUERY_TERMS)},
+           "negative": [], "cpv": {}, "kinds": [{"name": k} for k in kinds[:-1]],
+           "sources": ["ted", "oev", "simap", "boamp", "contracts_finder", "ezamowienia", "bk", "freelancermap"],
+           "min_score": config.DEFAULT_MIN_SCORE}
+    meta_f = root / "reports" / "latest.md"
+    return {"slug": BUILTIN_SLUG, "name": raw["name"],
+            "description": "Wbudowany monitor Valready: walidacja systemów skomputeryzowanych (CSV/GxP), systemy z "
+                           "walidacją, kwalifikacja sprzętu i serwis; w „Otwarte” także zlecenia freelance z 45 dni.",
+            "raw": raw, "meta": {"run": t_iso if meta_f.exists() else ""}, "kinds": kinds,
+            "tabs": {"open": [_row(c, first_seen) for c in open_], "results": [_row(c, first_seen) for c in results],
+                     "rest": [_row(c, first_seen) for c in rest]},
+            "guideHtml": bidguide.to_html(bidguide.guide(cases))}
+
+
 def build_bundle(root: Path, today: date) -> str:
     profiles = [x for s in prof.all_slugs(root) if (x := _profile_data(root, s, today))]
+    if (b := _builtin_data(root, today)):
+        profiles.insert(0, b)
     data = {"today": today.isoformat(),
             "recent": date.fromordinal(today.toordinal() - 2).isoformat(),
             "profiles": profiles, "sourcesAll": SOURCES_ALL}
