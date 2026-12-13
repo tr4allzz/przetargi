@@ -2,15 +2,15 @@
  "slug": "pojemniki-stalowe",
  "name": "Stalowe pojemniki transportowe, na odpady, regeneracja i pooling",
  "description": "Stalowe pojemniki transportowe wielokrotnego użytku (metal RTP): skrzynie/kontenery z blachy i siatki stalowej, często składane (ET BOX), skrzyniopalety, palety metalowe, roll kontenery i wózki magazynowe, do transportu i magazynowania części, preform PET, komponentów. Metalowe/siatkowe pojemniki na odpady produkcyjne (tektura, makulatura, folia). Duże zamykane kontenery i klatki siatkowe do przechowywania sprzętu (m.in. dla wojska), regały i ramy sztaplowane. Regeneracja i naprawa pojemników stalowych: przegląd, prostowanie, spawanie, wymiana elementów, malowanie/ocynk. Usługi: pooling i zarządzanie flotą pojemników zwrotnych (magazynowanie, czyszczenie, kontrola, dysponowanie, tracking), wynajem pojemników. Klienci: automotive, producenci opakowań PET, logistyka, poczta/kurierzy, wojsko, przemysł ciężki, magazyny centralne.",
- "run": "2026-12-12",
+ "run": "2026-12-13",
  "stats": {
-  "ted": "ok — przeskanowano 26, istotnych 2, nowych 0 (okno 2 dni)",
-  "oev": "ok — przeskanowano 1438, istotnych 1, nowych 0 (okno 2 dni)",
+  "ted": "ok — przeskanowano 11, istotnych 0, nowych 0 (okno 2 dni)",
+  "oev": "ok — przeskanowano 878, istotnych 0, nowych 0 (okno 2 dni)",
   "simap": "ok — przeskanowano 0, istotnych 0, nowych 0 (okno 2 dni)",
-  "boamp": "ok — przeskanowano 18, istotnych 0, nowych 0 (okno 2 dni)",
-  "contracts_finder": "ok — przeskanowano 275, istotnych 0, nowych 0 (okno 2 dni)",
-  "ezamowienia": "ok — przeskanowano 2288, istotnych 1, nowych 0 (okno 2 dni)",
-  "bk": "ok — przeskanowano 202, istotnych 0, nowych 0 (okno 2 dni)"
+  "boamp": "ok — przeskanowano 12, istotnych 0, nowych 0 (okno 2 dni)",
+  "contracts_finder": "ok — przeskanowano 143, istotnych 0, nowych 0 (okno 2 dni)",
+  "ezamowienia": "ok — przeskanowano 1118, istotnych 1, nowych 0 (okno 2 dni)",
+  "bk": "ok — przeskanowano 122, istotnych 0, nowych 0 (okno 2 dni)"
  },
  "new": 0,
  "count": 589
