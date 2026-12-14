@@ -7337,6 +7337,51 @@
   "key": "ezamowienia:2026/BZP 00591197",
   "first_seen": "2026-12-10"
  },
+ "ezamowienia:2026/BZP 00595260": {
+  "source": "ezamowienia",
+  "source_id": "2026/BZP 00595260",
+  "title": "Dostawa sprzętu komputerowego, kamery internetowej, pamięci RAM oraz dysków dla Wojskowego Instytutu Łączności – Państwowego Instytutu Badawczego",
+  "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df59d0-811e-f4a4-2a2b-3b00011e94ac",
+  "description": "body { font-family: \"Calibri\", sans-serif; } span.normal { font-weight: 400 } .text-center { text-align: center } .bg-light { background-color: #F2F2F2 } * { box-sizing: border-box } .h1, h1 { font-size: 1.75rem } .h3, h3 { font-size: 11pt; font-weight: 700; margin-bottom: 1.25rem } .h1, h1 { font-size: 11pt; font-family: \"Arial\",sans-serif; } .h2, h2 { font-size: 12pt; font-family: \"Arial\",sans-serif; font-weight: bold; margin-bottom: 1.25rem } .p-3 { border: solid windowtext 1.0pt; background: #BFBFBF; padding: 0cm 5.4pt 0cm 5.4pt; } .mb-0 { margin-bottom: 0 !important } .mb-1 { margin-bottom: .5rem !important } .mb-2 { margin-bottom: 1rem !important } .mb-3 { margin-bottom: 1.5rem !important } .mb-4 { margin-bottom: 2rem !important } .mb-5 { margin-bottom: 2.5rem !important } .mb-6 { margin-bottom: 3rem !important } .mb-7 { margin-bottom: 3.5rem !important } .mb-8 { margin-bottom: 4rem !important } .mb-9 { margin-bottom: 4.5rem !important } .mb-10 { margin-bottom: 5rem !important } .mb-auto { margin-bottom: auto !important } Ogłoszenie nr 2026/BZP 00595260 z dnia 2026-12-14 .normal { color: black; } h1.title { } Ogłoszenie o zamówieniu Dostawy Dostawa sprzętu komputerowego, kamery internetowej, pamięci RAM oraz dysków dla Wojskowego Instytutu Łączności – Państwowego Instytutu Badawczego SEKCJA I - ZAMAWIAJĄCY 1.1.) Rola zamawiającego Postępowanie prowadzone jest samodzielnie przez zamawiającego 1.2.) Nazwa zamawiającego: Wojskowy Instytut Łączności im. prof. dr. hab. Janusza Groszkowskiego - Państwowy Instytut Badawczy 1.4) Krajowy Numer Identyfikacyjny: REGON 010099060 1.5) Adres zamawiającego 1.5.1.) Ulica: Warszawska, 22A 1.5.2.) Miejscowość: Zegrze Południowe 1.5.3.) Kod pocztowy: 05-130 1.5.4.) Województwo: mazowieckie 1.5.5.) Kraj: Polska 1.5.6.) Lokalizacja NUTS 3: PL912 - Warszawski wschodni 1.5.7.) Numer telefonu: 261 885 555 1.5.9.) Adres poczty elektronicznej: kancelaria@wil.waw.pl 1.5.10.) Adres strony internetowej zamawiającego: https://www.wil.waw.pl/ 1.6.) Rodzaj zamawiającego: Zamawiający publiczny - osoba prawna, o której mowa w art. 4 pkt 3 ustawy (podmiot prawa publicznego) 1.7.) Przedmiot działalności zamawiającego: Obrona SEKCJA II – INFORMACJE PODSTAWOWE 2.1.) Ogłoszenie dotyczy: Zamówienia publicznego 2.2.) Ogłoszenie dotyczy usług społecznych i innych szczególnych usług: Nie 2.3.) Nazwa zamówienia albo umowy ramowej: Dostawa sprzętu komputerowego, kamery internetowej, pamięci RAM oraz dysków dla Wojskowego Instytutu Łączności – Państwowego Instytutu Badawczego 2.4.) Identyfikator postępowania: ocds-148610-1f863376-59e6-4eee-a2b1-f3209f10c608 2.5.) Numer ogłoszenia: 2026/BZP 00595260 2.6.) Wersja ogłoszenia: 01 2.7.) Data ogłoszenia: 2026-12-14 2.8.) Zamówienie albo umowa ramowa zostały ujęte w planie postępowań: Nie 2.11.) O udzielenie zamówienia mogą ubiegać się wyłącznie wykonawcy, o których mowa w art. 94 ustawy: Nie 2.14.) Czy zamówienie albo umowa ramowa dotyczy projektu lub programu współfinansowanego ze środków U",
+  "buyer": "Wojskowy Instytut Łączności im. prof. dr. hab. Janusza Groszkowskiego - Państwowy Instytut Badawczy",
+  "country": "PL",
+  "published": "2026-12-14",
+  "deadline": "2026-12-22T09:00",
+  "notice_type": "ContractNotice",
+  "cpv": [
+   "30232000",
+   "30232110",
+   "30233000",
+   "30236000",
+   "30237000"
+  ],
+  "value": "",
+  "winners": [],
+  "tender_id": "ocds-148610-1f863376-59e6-4eee-a2b1-f3209f10c608",
+  "procedure": "Zamówienie udzielane jest w trybie podstawowym na podstawie: art. 275 pkt 1 ustawy",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [
+   "Cena 100"
+  ],
+  "duration": "7 dni",
+  "contract_date": "",
+  "framework": "",
+  "deposit": "Nie",
+  "conditions": "Nie 5.5.) Zamawiający wymaga złożenia oświadczenia, o którym mowa w art.125 ust. 1 ustawy: Tak",
+  "winner_info": [],
+  "kind": "dostawa",
+  "score": 4.5,
+  "matched": [
+   "zamawiający wojskowy / obronny",
+   "zamykane / do przechowywania sprzętu"
+  ],
+  "key": "ezamowienia:2026/BZP 00595260",
+  "first_seen": "2026-12-14"
+ },
  "oev:01cb5448-8de2-4c02-8a96-4c6fc2a7e743-01": {
   "source": "oev",
   "source_id": "01cb5448-8de2-4c02-8a96-4c6fc2a7e743-01",

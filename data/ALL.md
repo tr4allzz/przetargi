@@ -2,10 +2,10 @@
 
 > **W skrócie**
 > - Otwarte przetargi: **1** — najbliższy termin: **18.12.2026** (Tirol Kliniken GmbH)
-> - Trafne zlecenia freelance: **21** (z ostatnich 7 dni: **4**)
+> - Trafne zlecenia freelance: **21** (z ostatnich 7 dni: **5**)
 > - Wyniki CSV do wyceny: **5** · czeka na wynik: **9**
 
-<sub>Otwarte: **1** · zlecenia freelance: **51** · zamknięte CSV: **14**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
+<sub>Otwarte: **1** · zlecenia freelance: **53** · zamknięte CSV: **14**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
 
 ## 1. Otwarte przetargi
 
@@ -13,7 +13,7 @@
 
 #### [IT- und QM-Dienstleistungen](https://ted.europa.eu/en/notice/-/detail/831873-2026)
 
-**Tirol Kliniken GmbH** · AT · termin ofert: **18.12.2026** (**za 5 dni**) · score 10.0
+**Tirol Kliniken GmbH** · AT · termin ofert: **18.12.2026** (**za 4 dni**) · score 10.0
 
 - Wartość szacunkowa: 8 000 000 EUR
 - Tryb: ograniczony
@@ -30,6 +30,7 @@
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
+| [Support Prozessvalidierung und Lieferantenqualität Medizintechnik (ID…](https://www.freelancermap.de/projekt/support-prozessvalidierung-und-lieferantenqualitaet-medizintechnik-id-1641) | Invenda GmbH | kontrakt · Wehrheim, remote 20% | 7 mies. | 14.12.2026 |
 | [1086388 Quality Engineer Medical](https://www.freelancermap.de/projekt/1086388-quality-engineer-medical) | SOLCOM GmbH | kontrakt · Göttingen, remote 50% | start: 18.01.2027 | 11.12.2026 |
 | [Quality Process Engineering Consultant (w/m/d)](https://www.freelancermap.de/projekt/quality-process-engineering-consultant-w-m-d) | Etengo GmbH | kontrakt · Göttingen, remote 20% | start: 01/2027 · 6 mies. | 11.12.2026 |
 | [Qualitäts- und Prozessmanagement Medizintechnik/Pharma](https://www.freelancermap.de/projekt/qualitaets-und-prozessmanagement-medizintechnik-pharma) | FERCHAU Contract GmbH | kontrakt · Göttingen | start: 18.01.2027 | 11.12.2026 |
@@ -50,12 +51,14 @@
 | [Senior SAP X-Steps Expert / SAP PP-PI Consultant & Developer (m/w/d) …](https://www.freelancermap.de/projekt/sap-s-4hana-pp-pi-x-steps-senior-consultant-und-developer-m-w-d-3068582) | JF-CONSULTING | etat · Raum Aalen + Umgebung | start: ab sofort | 04.11.2026 |
 | [LabWare LIMS (m/f/d)](https://www.freelancermap.de/projekt/labware-lims-m-f-d) | A-SAP | kontrakt · frankfurt, 100% remote | start: asap · 12 mies. | 02.11.2026 |
 | [Key User LIMS-System LabWare](https://www.freelancermap.de/projekt/key-user-lims-system-labware) | A-SAP | kontrakt · frankfurt, remote 20% | start: asap · 6 mies. | 02.11.2026 |
-| [Freelancer Qualification / CSV Specialist (gn) – GMP / Pharma](https://www.freelancermap.de/projekt/freelancer-qualification-csv-specialist-gn-gmp-pharma) | ageneo Life Science Experts I… | kontrakt · Bremen | start: ab sofort · 12 mies. | 29.10.2026 |
 
-<details><summary>Słabiej dopasowane (30)</summary>
+<details><summary>Słabiej dopasowane (32)</summary>
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
+| [Freelancer QC Systems SAP (m/w/d)](https://www.freelancermap.de/projekt/freelancer-qc-systems-sap-m-w-d) | Invenda GmbH | kontrakt · München, 100% remote | 12 mies. | 14.12.2026 |
+| [Freelancer:in QC Systems SAP Consultant (m/w/d)](https://www.freelancermap.de/projekt/freelancer-in-qc-systems-sap-consultant-m-w-d) | Aristo Group | kontrakt · Remote, Großraum München, remote 60% | 12 mies. | 14.12.2026 |
+| [1086415 Experte im Bereich Validierung Pharma (m/w/d)](https://www.freelancermap.de/projekt/1086415-experte-im-bereich-validierung-pharma-m-w-d) | SOLCOM GmbH | kontrakt · Remote, 100% remote | start: 11.01.2027 | 14.12.2026 |
 | [Laboratory IT Application Specialist – Metrohm OMNIS / tiamo (m/w/d) …](https://www.freelancermap.de/projekt/laboratory-it-application-specialist-metrohm-omnis-tiamo-m-w-d-hoher-remote-anteil) | Effection Network | kontrakt · darmstadt, remote 20% | 12 mies. | 11.12.2026 |
 | [Toolchain Experte (m/w/d)](https://www.freelancermap.de/projekt/toolchain-experte-m-w-d) | Westhouse Consulting GmbH | kontrakt · Remote, 100% remote | 2 mies. | 10.12.2026 |
 | [SAP Toolchain Expert – S/4HANA / Cloud ALM (m/f/d)](https://www.freelancermap.de/projekt/sap-toolchain-expert-s-4hana-cloud-alm-m-f-d) | VirtoTech | kontrakt · Bremen, remote 80% | start: ab sofort · 2 mies. | 10.12.2026 |
@@ -85,7 +88,6 @@
 | [QC Scientist (ANÜ)](https://www.freelancermap.de/projekt/qc-scientist-anue) | JCW Search GmbH | ANÜ · Nordrhein Westfalen | start: ab sofort · 14 mies. | 12.11.2026 |
 | [Oberbauleiter und Inbetriebnahmeleiter (m/w/d)](https://www.freelancermap.de/projekt/oberbauleiter-und-inbetriebnahmeleiter-m-w-d) | SThree_Germany | kontrakt · Bayern | — | 07.11.2026 |
 | [Requirements Engineer (m/f/d) – Laboratory & Logistics Integration](https://www.freelancermap.de/projekt/requirements-engineer-m-f-d-laboratory-und-logistics-integration) | percision services GmbH | kontrakt · GR München, remote 40% | start: ab sofort · 12 mies. | 05.11.2026 |
-| [SPS-Entwickler (m/w/d) Simatic Structured Text](https://www.freelancermap.de/projekt/sps-entwickler-m-w-d-simatic-structured-text) | ALIESETI GmbH | kontrakt · PLZ 8, remote 40% | 3 mies. | 29.10.2026 |
 
 </details>
 
@@ -240,7 +242,7 @@
 
 | Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
 |---|---:|---:|---:|---:|---:|---:|
-| DE | · | 51 | 4 | 9 | 7 | **71** |
+| DE | · | 53 | 4 | 9 | 7 | **73** |
 | PL | · | · | 7 | 3 | 4 | **14** |
 | CH | · | · | 1 | 2 | 1 | **4** |
 | BE | · | · | · | 1 | 2 | **3** |
