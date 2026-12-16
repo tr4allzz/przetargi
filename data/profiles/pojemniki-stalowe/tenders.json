@@ -3872,6 +3872,49 @@
   "key": "ezamowienia:2026/BZP 00583570",
   "first_seen": "2026-12-08"
  },
+ "ezamowienia:2026/BZP 00598989": {
+  "source": "ezamowienia",
+  "source_id": "2026/BZP 00598989",
+  "title": "Świadczenie usług odbioru, transportu i zagospodarowania selektywnie zgromadzonych odpadów, w tym odpadów gabarytowych oraz dzierżawy pojemników i kontenerów na terenie 118 Szpitala W z PSPZOZ w Ełku",
+  "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5aac-6304-55b4-2a2b-3b0001da6cb5",
+  "description": "body { font-family: \"Calibri\", sans-serif; } span.normal { font-weight: 400 } .text-center { text-align: center } .bg-light { background-color: #F2F2F2 } * { box-sizing: border-box } .h1, h1 { font-size: 1.75rem } .h3, h3 { font-size: 11pt; font-weight: 700; margin-bottom: 1.25rem } .h1, h1 { font-size: 11pt; font-family: \"Arial\",sans-serif; } .h2, h2 { font-size: 12pt; font-family: \"Arial\",sans-serif; font-weight: bold; margin-bottom: 1.25rem } .p-3 { border: solid windowtext 1.0pt; background: #BFBFBF; padding: 0cm 5.4pt 0cm 5.4pt; } .mb-0 { margin-bottom: 0 !important } .mb-1 { margin-bottom: .5rem !important } .mb-2 { margin-bottom: 1rem !important } .mb-3 { margin-bottom: 1.5rem !important } .mb-4 { margin-bottom: 2rem !important } .mb-5 { margin-bottom: 2.5rem !important } .mb-6 { margin-bottom: 3rem !important } .mb-7 { margin-bottom: 3.5rem !important } .mb-8 { margin-bottom: 4rem !important } .mb-9 { margin-bottom: 4.5rem !important } .mb-10 { margin-bottom: 5rem !important } .mb-auto { margin-bottom: auto !important } Ogłoszenie nr 2026/BZP 00598989 z dnia 2026-12-15 .normal { color: black; } h1.title { } Ogłoszenie o wyniku postępowania Usługi Świadczenie usług odbioru, transportu i zagospodarowania selektywnie zgromadzonych odpadów, w tym odpadów gabarytowych oraz dzierżawy pojemników i kontenerów na terenie 118 Szpitala W z PSPZOZ w Ełku SEKCJA I - ZAMAWIAJĄCY 1.1.) Rola zamawiającego Postępowanie prowadzone jest samodzielnie przez zamawiającego 1.2.) Nazwa zamawiającego: 118 SZPITAL WOJSKOWY Z PRZYCHODNIĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W EŁKU 1.4) Krajowy Numer Identyfikacyjny: REGON 543416600 1.5) Adres zamawiającego 1.5.1.) Ulica: Tadeusza Kościuszki 30 1.5.2.) Miejscowość: Ełk 1.5.3.) Kod pocztowy: 19-300 1.5.4.) Województwo: warmińsko-mazurskie 1.5.5.) Kraj: Polska 1.5.6.) Lokalizacja NUTS 3: PL623 - Ełcki 1.5.9.) Adres poczty elektronicznej: dzp@118sw.pl 1.5.10.) Adres strony internetowej zamawiającego: 118sw.pl 1.6.) Adres strony internetowej prowadzonego postępowania: https://118sw.ezamawiajacy.pl/pn/118SW/demand/331701/notice/public/details 1.7.) Rodzaj zamawiającego: Zamawiający publiczny - jednostka sektora finansów publicznych - samodzielny publiczny zakład opieki zdrowotnej 1.8.) Przedmiot działalności zamawiającego: Zdrowie SEKCJA II – INFORMACJE PODSTAWOWE 2.1.) Ogłoszenie dotyczy: Zamówienia publicznego 2.2.) Ogłoszenie dotyczy usług społecznych i innych szczególnych usług: Nie 2.3.) Nazwa zamówienia albo umowy ramowej: Świadczenie usług odbioru, transportu i zagospodarowania selektywnie zgromadzonych odpadów, w tym odpadów gabarytowych oraz dzierżawy pojemników i kontenerów na terenie 118 Szpitala W z PSPZOZ w Ełku 2.4.) Identyfikator postępowania: ocds-148610-1e994081-21b7-45ae-9f91-5515ec0d1adc 2.5.) Numer ogłoszenia: 2026/BZP 00598989 2.6.) Wersja ogłoszenia: 01 2.7.) Data ogłoszenia: 2026-12-15 2.8.) Zamówienie albo umowa ramowa zostały ujęte w planie postępowań: Tak 2.9.) Numer planu postępowań w",
+  "buyer": "118 SZPITAL WOJSKOWY Z PRZYCHODNIĄ SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W EŁKU",
+  "country": "PL",
+  "published": "2026-12-15",
+  "deadline": "",
+  "notice_type": "TenderResultNotice",
+  "cpv": [
+   "90511000",
+   "90512000",
+   "90533000"
+  ],
+  "value": "",
+  "winners": [
+   "PRZEDSIĘBIORSTWO USŁUG KOMUNALNYCH SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+  ],
+  "tender_id": "ocds-148610-1e994081-21b7-45ae-9f91-5515ec0d1adc",
+  "procedure": "Zamówienie udzielane jest w trybie podstawowym na podstawie: art. 275 pkt 1 ustawy",
+  "estimated_value": "312 374 PLN",
+  "award_value": "290 891 PLN",
+  "lowest_offer": "290 891 PLN",
+  "highest_offer": "388 588 PLN",
+  "offers": "2",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "2026-12-15",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "pooling / zarządzanie flotą / wynajem",
+  "score": 4.0,
+  "matched": [
+   "dzierżawa pojemników",
+   "wojsko / obronność"
+  ],
+  "key": "ezamowienia:2026/BZP 00598989",
+  "first_seen": "2026-12-16"
+ },
  "oev:26017308-1": {
   "source": "oev",
   "source_id": "26017308-1",
@@ -6124,6 +6167,48 @@
   ],
   "key": "ted:858000-2026",
   "first_seen": "2026-12-10"
+ },
+ "ted:871312-2026": {
+  "source": "ted",
+  "source_id": "871312-2026",
+  "title": "Rollcontainer mit technischer Beladung",
+  "url": "https://ted.europa.eu/en/notice/-/detail/871312-2026",
+  "description": "Gegenstand der Beschaffung ist die Lieferung und der Aufbau von Rollcontainern zur Aufnahme und zum Transport technischer Beladung für den Einsatz im Katastrophenschutz sowie im Feuerwehrdienst.",
+  "buyer": "Land Schleswig-Holstein vertreten durch das Ministerium für Inneres, Kommunales, Wohnen und Sport des Landes Schleswig-Holstein endvertreten durch die Gebäudemanagement Schleswig-Holstein AöR",
+  "country": "DEU",
+  "published": "2026-12-16",
+  "deadline": "2027-01-15",
+  "notice_type": "cn-standard",
+  "cpv": [
+   "44613600"
+  ],
+  "value": "",
+  "winners": [],
+  "tender_id": "",
+  "procedure": "otwarty",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [
+   "Zuschlagskriterium Preis",
+   "Lieferzeit"
+  ],
+  "duration": "",
+  "contract_date": "",
+  "framework": "nie",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa pojemników",
+  "score": 4.0,
+  "matched": [
+   "Rollcontainer",
+   "CPV 44613600"
+  ],
+  "key": "ted:871312-2026",
+  "first_seen": "2026-12-16"
  },
  "oev:30119f52-e2db-461c-8b9b-afa98baab287-01": {
   "source": "oev",
@@ -16205,6 +16290,52 @@
   ],
   "key": "oev:d47f4fe7-7e7a-46df-bfce-dc033f088df8-01",
   "first_seen": "2026-12-08"
+ },
+ "oev:dd18cbd2-23ca-4f53-92b2-f22b0274db6b-01": {
+  "source": "oev",
+  "source_id": "dd18cbd2-23ca-4f53-92b2-f22b0274db6b-01",
+  "title": "EU-Weite Ausschreibung  der Lieferung eines  Gerätewagen Logistik (GW-L2)",
+  "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=dd18cbd2-23ca-4f53-92b2-f22b0274db6b&noticeVersion=01",
+  "description": "Gegenstand der Ausschreibung war die Lieferung eines Gerätewagens Logistik (GW-L2) nach DIN 14555-22 sowie DIN EN 1846 (Kategorie 2, Geländefähig, Klasse M bis max. 16.000 kg zGM). Lieferung eines fabrikneuen, geländefähigen Allrad-Fahrgestells (4x4, max. 16 t zGM, Singlebereifung) mit serienmäßiger Staffelkabine (1/5). - Herstellung und Lieferung des feuerwehrtechnischen Aufbaus für einen Gerätewagen Logistik (GW-L2) einschließlich Montage, Integration der Beladung und Fertigstellung des betriebsbereiten Komplettfahrzeugs bis spätestens 30.06.2029. - Lieferung der fabrikneuen, feuerwehrtechnischen Standardbeladung nach DIN 14555-22 Tabelle 1 sowie der Zusatzbeladung (Geräteraum und sechs Rollcontainer TH Bahn) und Anlieferung an den Auftragnehmer des Loses 2 zur Halterungsmontage und Einpassung auf Abruf im Zeitraum vom 01.07.2028 bis spätestens 31.10.2028. -",
+  "buyer": "Kreisverwaltung des Rhein-Lahn-Kreises",
+  "country": "DEU",
+  "published": "2026-12-14",
+  "deadline": "",
+  "notice_type": "award",
+  "cpv": [
+   "34139100",
+   "34144210",
+   "35111000",
+   "44613600"
+  ],
+  "value": "",
+  "winners": [
+   "Josef Lentner GmbH",
+   "Jungbluth Nutzfahrzeuge Vertriebs GmbH",
+   "W. Schmitt GmbH Feuerwehrtechnik"
+  ],
+  "tender_id": "oev:92bc37c2-51e2-486f-8d5a-4676d23cbd6a",
+  "procedure": "Open",
+  "estimated_value": "",
+  "award_value": "0 EUR",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "3",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "2026-12-11",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa pojemników",
+  "score": 3.0,
+  "matched": [
+   "Rollcontainer",
+   "CPV 44613600"
+  ],
+  "key": "oev:dd18cbd2-23ca-4f53-92b2-f22b0274db6b-01",
+  "first_seen": "2026-12-16"
  },
  "oev:e486aa63-758c-4368-96f7-a20fef868a89-01": {
   "source": "oev",

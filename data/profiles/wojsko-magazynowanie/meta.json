@@ -2,15 +2,15 @@
  "slug": "wojsko-magazynowanie",
  "name": "Wojsko i obronność: kontenery siatkowe, klatki, skrzyniopalety, wyposażenie magazynów",
  "description": "Zakupy wojska i agencji obronnych, w których Elkom ma referencje: duże zamykane kontenery i klatki siatkowe do przechowywania sprzętu, Gitterboxy, skrzyniopalety i palety metalowe, roll kontenery, regały i ramy sztaplowane, wyposażenie magazynów wojskowych; także regeneracja pojemników. Kupujący: MON/Agencja Uzbrojenia/WOG/RBLog (PL), Bundeswehr (BAAINBw, BAIUDBw, Bw-Gesellschaften), agencje obronne krajów bałtyckich i nordyckich (EE RKIK, FI Puolustusvoimien logistiikkalaitos, NO FMA, SE FMV, DK FMI), MINARM/SCA (FR), Armáda ČR, NATO.",
- "run": "2026-12-14",
+ "run": "2026-12-16",
  "stats": {
-  "ted": "ok — przeskanowano 16, istotnych 0, nowych 0 (okno 2 dni)",
-  "oev": "ok — przeskanowano 813, istotnych 0, nowych 0 (okno 2 dni)",
+  "ted": "ok — przeskanowano 32, istotnych 0, nowych 0 (okno 2 dni)",
+  "oev": "ok — przeskanowano 458, istotnych 0, nowych 0 (okno 2 dni)",
   "simap": "ok — przeskanowano 0, istotnych 0, nowych 0 (okno 2 dni)",
-  "boamp": "ok — przeskanowano 7, istotnych 0, nowych 0 (okno 2 dni)",
-  "contracts_finder": "ok — przeskanowano 1, istotnych 0, nowych 0 (okno 2 dni)",
-  "ezamowienia": "ok — przeskanowano 1058, istotnych 1, nowych 1 (okno 2 dni)"
+  "boamp": "ok — przeskanowano 1, istotnych 0, nowych 0 (okno 2 dni)",
+  "contracts_finder": "ok — przeskanowano 211, istotnych 0, nowych 0 (okno 2 dni)",
+  "ezamowienia": "ok — przeskanowano 2033, istotnych 1, nowych 0 (okno 2 dni)"
  },
- "new": 1,
+ "new": 0,
  "count": 530
 }

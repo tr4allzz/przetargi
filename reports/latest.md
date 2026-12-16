@@ -1,4 +1,4 @@
-# Przetargi GxP/CSV — 2026-12-14
+# Przetargi GxP/CSV — 2026-12-16
 
 Nowe dziś (wszystkie przebiegi): **4**, w tym z ostatniego przebiegu: **4** (okno 2 dni).
 
@@ -21,15 +21,15 @@ _Brak otwartych._
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
-| [Support Prozessvalidierung und Lieferantenqualität Medizintechnik (ID…](https://www.freelancermap.de/projekt/support-prozessvalidierung-und-lieferantenqualitaet-medizintechnik-id-1641) | Invenda GmbH | kontrakt · Wehrheim, remote 20% | 7 mies. | 14.12.2026 |
+| [SAP QM Consultant – QC Systems / S/4HANA / Pharma/GMP / Remote / Münc…](https://www.freelancermap.de/projekt/sap-qm-consultant-qc-systems-s-4hana-pharma-gmp-remote-muenchen) | SThree GmbH | kontrakt · Großraum München, remote 80% | 12 mies. | 15.12.2026 |
 
 <details><summary>Słabiej dopasowane (3)</summary>
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
-| [Freelancer QC Systems SAP (m/w/d)](https://www.freelancermap.de/projekt/freelancer-qc-systems-sap-m-w-d) | Invenda GmbH | kontrakt · München, 100% remote | 12 mies. | 14.12.2026 |
-| [Freelancer:in QC Systems SAP Consultant (m/w/d)](https://www.freelancermap.de/projekt/freelancer-in-qc-systems-sap-consultant-m-w-d) | Aristo Group | kontrakt · Remote, Großraum München, remote 60% | 12 mies. | 14.12.2026 |
-| [1086415 Experte im Bereich Validierung Pharma (m/w/d)](https://www.freelancermap.de/projekt/1086415-experte-im-bereich-validierung-pharma-m-w-d) | SOLCOM GmbH | kontrakt · Remote, 100% remote | start: 11.01.2027 | 14.12.2026 |
+| [Analytical Expert (HPLC UV) (m/w/d)](https://www.freelancermap.de/projekt/analytical-expert-hplc-uv-m-w-d) | Hays AG | kontrakt · Österreich | start: asap · 6 mies. | 15.12.2026 |
+| [SAP S/4HANA QM Consultant (m/w/d) – Pharma](https://www.freelancermap.de/projekt/sap-s-4hana-qm-consultant-m-w-d-pharma) | Randstad Professional GmbH (v… | kontrakt · Pfaffenhofen, 100% remote | 12 mies. | 15.12.2026 |
+| [Gesucht: Junior Data Steward (m/w/d) – SAP S/4HANA & Stammdatenmanage…](https://www.freelancermap.de/projekt/gesucht-junior-data-steward-m-w-d-sap-s-4hana-und-stammdatenmanagement) | Robert Half Deutschland GmbH … | ANÜ · München, 100% remote | start: ab sofort | 15.12.2026 |
 
 </details>
 
@@ -64,13 +64,13 @@ _Brak._
 
 **Status źródeł (ostatni przebieg):**
 
-- **ted**: ok — przeskanowano 0, istotnych 0, nowych 0 (okno 2 dni)
-- **oev**: ok — przeskanowano 813, istotnych 0, nowych 0 (okno 2 dni)
+- **ted**: ok — przeskanowano 2, istotnych 0, nowych 0 (okno 2 dni)
+- **oev**: ok — przeskanowano 458, istotnych 0, nowych 0 (okno 2 dni)
 - **simap**: ok — przeskanowano 0, istotnych 0, nowych 0 (okno 2 dni)
-- **boamp**: ok — przeskanowano 43, istotnych 0, nowych 0 (okno 2 dni)
-- **contracts_finder**: ok — przeskanowano 1, istotnych 0, nowych 0 (okno 2 dni)
-- **ezamowienia**: ok — przeskanowano 1057, istotnych 0, nowych 0 (okno 2 dni)
-- **bk**: ok — przeskanowano 52, istotnych 0, nowych 0 (okno 2 dni)
-- **freelancermap**: ok — przeskanowano 18, istotnych 4, nowych 4 (okno 2 dni)
+- **boamp**: ok — przeskanowano 18, istotnych 0, nowych 0 (okno 2 dni)
+- **contracts_finder**: ok — przeskanowano 211, istotnych 0, nowych 0 (okno 2 dni)
+- **ezamowienia**: ok — przeskanowano 2033, istotnych 0, nowych 0 (okno 2 dni)
+- **bk**: ok — przeskanowano 92, istotnych 0, nowych 0 (okno 2 dni)
+- **freelancermap**: ok — przeskanowano 37, istotnych 7, nowych 4 (okno 2 dni)
 
 </details>
