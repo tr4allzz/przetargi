@@ -2,10 +2,10 @@
 
 > **W skrócie**
 > - Otwarte przetargi: **1** — najbliższy termin: **18.12.2026** (Tirol Kliniken GmbH)
-> - Trafne zlecenia freelance: **22** (z ostatnich 7 dni: **6**)
+> - Trafne zlecenia freelance: **23** (z ostatnich 7 dni: **7**)
 > - Wyniki CSV do wyceny: **5** · czeka na wynik: **9**
 
-<sub>Otwarte: **1** · zlecenia freelance: **57** · zamknięte CSV: **14**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
+<sub>Otwarte: **1** · zlecenia freelance: **59** · zamknięte CSV: **14**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
 
 ## 1. Otwarte przetargi
 
@@ -26,10 +26,11 @@
 
 <sub>Ogłoszenia z portali freelance, nie przetargi: zwykle pośrednik, bez terminu — liczy się szybka odpowiedź. Najnowsze na górze.</sub>
 
-### Trafne (22)
+### Trafne (23)
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
+| [Expert:in für GxP-konforme Verpackungs- und Artwork-Prozesse in der P…](https://www.freelancermap.de/projekt/expert-in-fuer-gxp-konforme-verpackungs-und-artwork-prozesse-in-der-pharmaindustrie) | Junico GmbH | kontrakt · Stuttgart, remote 40% | 6 mies. | 16.12.2026 |
 | [SAP QM Consultant – QC Systems / S/4HANA / Pharma/GMP / Remote / Münc…](https://www.freelancermap.de/projekt/sap-qm-consultant-qc-systems-s-4hana-pharma-gmp-remote-muenchen) | SThree GmbH | kontrakt · Großraum München, remote 80% | 12 mies. | 15.12.2026 |
 | [Support Prozessvalidierung und Lieferantenqualität Medizintechnik (ID…](https://www.freelancermap.de/projekt/support-prozessvalidierung-und-lieferantenqualitaet-medizintechnik-id-1641) | Invenda GmbH | kontrakt · Wehrheim, remote 20% | 7 mies. | 14.12.2026 |
 | [1086388 Quality Engineer Medical](https://www.freelancermap.de/projekt/1086388-quality-engineer-medical) | SOLCOM GmbH | kontrakt · Göttingen, remote 50% | start: 18.01.2027 | 11.12.2026 |
@@ -53,10 +54,11 @@
 | [LabWare LIMS (m/f/d)](https://www.freelancermap.de/projekt/labware-lims-m-f-d) | A-SAP | kontrakt · frankfurt, 100% remote | start: asap · 12 mies. | 02.11.2026 |
 | [Key User LIMS-System LabWare](https://www.freelancermap.de/projekt/key-user-lims-system-labware) | A-SAP | kontrakt · frankfurt, remote 20% | start: asap · 6 mies. | 02.11.2026 |
 
-<details><summary>Słabiej dopasowane (35)</summary>
+<details><summary>Słabiej dopasowane (36)</summary>
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
+| [Prozessberater (m/w/d) in der Pharmaindustrie](https://www.freelancermap.de/projekt/prozessberater-m-w-d-in-der-pharmaindustrie) | AKKODIS | kontrakt · Mannheim, remote 50% | — | 16.12.2026 |
 | [Analytical Expert (HPLC UV) (m/w/d)](https://www.freelancermap.de/projekt/analytical-expert-hplc-uv-m-w-d) | Hays AG | kontrakt · Österreich | start: asap · 6 mies. | 15.12.2026 |
 | [SAP S/4HANA QM Consultant (m/w/d) – Pharma](https://www.freelancermap.de/projekt/sap-s-4hana-qm-consultant-m-w-d-pharma) | Randstad Professional GmbH (v… | kontrakt · Pfaffenhofen, 100% remote | 12 mies. | 15.12.2026 |
 | [Gesucht: Junior Data Steward (m/w/d) – SAP S/4HANA & Stammdatenmanage…](https://www.freelancermap.de/projekt/gesucht-junior-data-steward-m-w-d-sap-s-4hana-und-stammdatenmanagement) | Robert Half Deutschland GmbH … | ANÜ · München, 100% remote | start: ab sofort | 15.12.2026 |
@@ -246,7 +248,7 @@
 
 | Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
 |---|---:|---:|---:|---:|---:|---:|
-| DE | · | 57 | 4 | 9 | 7 | **77** |
+| DE | · | 59 | 4 | 9 | 7 | **79** |
 | PL | · | · | 7 | 3 | 4 | **14** |
 | CH | · | · | 1 | 2 | 1 | **4** |
 | BE | · | · | · | 1 | 2 | **3** |
