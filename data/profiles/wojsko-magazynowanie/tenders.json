@@ -1586,6 +1586,48 @@
   "key": "oev:57fa5dba-f062-4cf8-a687-6b68652e916c-01",
   "first_seen": "2026-12-08"
  },
+ "oev:69cfc9b1-d105-45c4-aef8-ecb06a5e71dd-01": {
+  "source": "oev",
+  "source_id": "69cfc9b1-d105-45c4-aef8-ecb06a5e71dd-01",
+  "title": "6003111593-BAAINBw E2.3Y",
+  "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=69cfc9b1-d105-45c4-aef8-ecb06a5e71dd&noticeVersion=01",
+  "description": "6003111593-BAAINBw E2.3Y 1 PLATTE, GLEIT-, KRAN 3950991855768 2 LAGERBUCHSE, GLEIT- 3120992173275 3 VENTIL, HALTE-, LADEBAUMZYLINDER 4820994719400 4 ROLLE, MATERIALUMSCHLAG 3990990007580 5 ZYLINDERBAUGRUPPE, ANTRIEBS-, LINEAR 3040995645698 6 WELLE(1), GLATT 3040991267984 7 WELLENBAUGRUPPE, GLATT 3040998479707",
+  "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
+  "country": "DEU",
+  "published": "2026-12-16",
+  "deadline": "",
+  "notice_type": "award",
+  "cpv": [
+   "35400000"
+  ],
+  "value": "",
+  "winners": [
+   "ISS GMBH"
+  ],
+  "tender_id": "oev:d7b2d4d0-1a88-4db2-9211-f9d1efb7cb3e",
+  "procedure": "Negotiated with prior publication of a call for competition / competitive with negotiation",
+  "estimated_value": "",
+  "award_value": "3 204 455 EUR",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "1",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "2026-12-13",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "kontenery / klatki siatkowe",
+  "score": 6.0,
+  "matched": [
+   "lagerbur",
+   "zamawiający wojskowy / obronny",
+   "zamykane / do przechowywania sprzętu"
+  ],
+  "key": "oev:69cfc9b1-d105-45c4-aef8-ecb06a5e71dd-01",
+  "first_seen": "2026-12-17"
+ },
  "oev:818481b6-a2dd-44a0-95c3-c1f4e7b3b84b-01": {
   "source": "oev",
   "source_id": "818481b6-a2dd-44a0-95c3-c1f4e7b3b84b-01",

@@ -1,37 +1,38 @@
-# Przetargi GxP/CSV — 2026-12-16
+# Przetargi GxP/CSV — 2026-12-17
 
-Nowe dziś (wszystkie przebiegi): **6**, w tym z ostatniego przebiegu: **2** (okno 2 dni).
+Nowe dziś (wszystkie przebiegi): **2**, w tym z ostatniego przebiegu: **2** (okno 2 dni).
 
 > **W skrócie**
-> - Otwarte przetargi: **0**
-> - Trafne zlecenia freelance: **2** (z ostatnich 7 dni: **2**)
+> - Otwarte przetargi: **1** — najbliższy termin: **25.01.2027** (Tirol Kliniken GmbH)
+> - Trafne zlecenia freelance: **0** (z ostatnich 7 dni: **0**)
 > - Wyniki CSV do wyceny: **0** · czeka na wynik: **0**
 
-<sub>Otwarte: **0** · zlecenia freelance: **6** · zamknięte CSV: **0**, z czego z wynikiem: **0** · sprzęt i serwis: **0** · inne: **0**</sub>
+<sub>Otwarte: **1** · zlecenia freelance: **1** · zamknięte CSV: **0**, z czego z wynikiem: **0** · sprzęt i serwis: **0** · inne: **0**</sub>
 
 ## 1. Otwarte przetargi
 
-_Brak otwartych._
+### Usługi walidacji CSV (1)
+
+#### [IT- und QM-Dienstleistungen](https://ted.europa.eu/en/notice/-/detail/878082-2026)
+
+**Tirol Kliniken GmbH** · AT · termin ofert: **25.01.2027** (**za 39 dni**) · score 10.0
+
+- Wartość szacunkowa: 8 000 000 EUR
+- Tryb: ograniczony
+- Umowa ramowa: tak
+- Realizacja: 480 month
+- Kryteria: quality, price
+- <sub>dopasowania: GAMP, validation, IQ/OQ/PQ, CPV 72* · źródło: ted · publikacja 17.12.2026</sub>
 
 ## 2. Zlecenia freelance
 
 <sub>Ogłoszenia z portali freelance, nie przetargi: zwykle pośrednik, bez terminu — liczy się szybka odpowiedź. Najnowsze na górze.</sub>
 
-### Trafne (2)
+<details><summary>Słabiej dopasowane (1)</summary>
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
-| [Expert:in für GxP-konforme Verpackungs- und Artwork-Prozesse in der P…](https://www.freelancermap.de/projekt/expert-in-fuer-gxp-konforme-verpackungs-und-artwork-prozesse-in-der-pharmaindustrie) | Junico GmbH | kontrakt · Stuttgart, remote 40% | 6 mies. | 16.12.2026 |
-| [SAP QM Consultant – QC Systems / S/4HANA / Pharma/GMP / Remote / Münc…](https://www.freelancermap.de/projekt/sap-qm-consultant-qc-systems-s-4hana-pharma-gmp-remote-muenchen) | SThree GmbH | kontrakt · Großraum München, remote 80% | 12 mies. | 15.12.2026 |
-
-<details><summary>Słabiej dopasowane (4)</summary>
-
-| Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
-|---|---|---|---|---|
-| [Prozessberater (m/w/d) in der Pharmaindustrie](https://www.freelancermap.de/projekt/prozessberater-m-w-d-in-der-pharmaindustrie) | AKKODIS | kontrakt · Mannheim, remote 50% | — | 16.12.2026 |
-| [Analytical Expert (HPLC UV) (m/w/d)](https://www.freelancermap.de/projekt/analytical-expert-hplc-uv-m-w-d) | Hays AG | kontrakt · Österreich | start: asap · 6 mies. | 15.12.2026 |
-| [SAP S/4HANA QM Consultant (m/w/d) – Pharma](https://www.freelancermap.de/projekt/sap-s-4hana-qm-consultant-m-w-d-pharma) | Randstad Professional GmbH (v… | kontrakt · Pfaffenhofen, 100% remote | 12 mies. | 15.12.2026 |
-| [Gesucht: Junior Data Steward (m/w/d) – SAP S/4HANA & Stammdatenmanage…](https://www.freelancermap.de/projekt/gesucht-junior-data-steward-m-w-d-sap-s-4hana-und-stammdatenmanagement) | Robert Half Deutschland GmbH … | ANÜ · München, 100% remote | start: ab sofort | 15.12.2026 |
+| [Freelancer QC Systems SAP (M/W/D)](https://www.freelancermap.de/projekt/freelancer-qc-systems-sap-m-w-d-3087839) | K-Recruiting | kontrakt · Deutschland, remote 80% | 12 mies. | 17.12.2026 |
 
 </details>
 
@@ -45,6 +46,9 @@ _Brak wyników._
 
 <sub>Z 0 rozstrzygniętych postępowań (wszystkie typy, poza freelance). Mała próba — traktuj jako orientację, nie cennik.</sub>
 
+- Tylko cena: 0/1 postępowań ze znanymi kryteriami — przy pozostałych liczą się też jakość/doświadczenie/termin, więc warto przygotować opis metodyki i CV.
+
+**Kryteria** (n=1): tylko cena 0/1 · wagi ceny: — · inne kryteria: quality ×1
 
 ## 5. Sprzęt z IQ/OQ i serwis urządzeń
 
@@ -62,17 +66,18 @@ _Brak._
 
 | Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
 |---|---:|---:|---:|---:|---:|---:|
-| DE | · | 6 | · | · | · | **6** |
+| AT | 1 | · | · | · | · | **1** |
+| DE | · | 1 | · | · | · | **1** |
 
 **Status źródeł (ostatni przebieg):**
 
-- **ted**: ok — przeskanowano 2, istotnych 0, nowych 0 (okno 2 dni)
-- **oev**: ok — przeskanowano 458, istotnych 0, nowych 0 (okno 2 dni)
-- **simap**: ok — przeskanowano 0, istotnych 0, nowych 0 (okno 2 dni)
-- **boamp**: ok — przeskanowano 33, istotnych 0, nowych 0 (okno 2 dni)
-- **contracts_finder**: ok — przeskanowano 211, istotnych 0, nowych 0 (okno 2 dni)
-- **ezamowienia**: ok — przeskanowano 2922, istotnych 0, nowych 0 (okno 2 dni)
-- **bk**: ok — przeskanowano 110, istotnych 0, nowych 0 (okno 2 dni)
-- **freelancermap**: ok — przeskanowano 47, istotnych 9, nowych 2 (okno 2 dni)
+- **ted**: ok — przeskanowano 3, istotnych 1, nowych 1 (okno 2 dni)
+- **oev**: ok — przeskanowano 1566, istotnych 0, nowych 0 (okno 2 dni)
+- **simap**: ok — przeskanowano 1, istotnych 0, nowych 0 (okno 2 dni)
+- **boamp**: ok — przeskanowano 71, istotnych 0, nowych 0 (okno 2 dni)
+- **contracts_finder**: ok — przeskanowano 237, istotnych 0, nowych 0 (okno 2 dni)
+- **ezamowienia**: ok — przeskanowano 2513, istotnych 0, nowych 0 (okno 2 dni)
+- **bk**: ok — przeskanowano 95, istotnych 0, nowych 0 (okno 2 dni)
+- **freelancermap**: ok — przeskanowano 45, istotnych 6, nowych 1 (okno 2 dni)
 
 </details>

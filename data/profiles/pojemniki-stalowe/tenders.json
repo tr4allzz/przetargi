@@ -3954,6 +3954,45 @@
   "key": "oev:26017308-1",
   "first_seen": "2026-12-08"
  },
+ "oev:379fae1d-46cd-4c02-8276-e2c28e0e0a25-01": {
+  "source": "oev",
+  "source_id": "379fae1d-46cd-4c02-8276-e2c28e0e0a25-01",
+  "title": "Rollcontainer mit technischer Beladung",
+  "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=379fae1d-46cd-4c02-8276-e2c28e0e0a25&noticeVersion=01",
+  "description": "Gegenstand der Beschaffung ist die Lieferung und Aufbau von Rollcontainern zur Aufnahme und zum Transport technischer Beladung für den Einsatz im Katastrophenschutz sowie im Feuerwehrdienst. Rollcontainer mit technischer Beladung Gegenstand der Beschaffung ist die Lieferung und der Aufbau von Rollcontainern zur Aufnahme und zum Transport technischer Beladung für den Einsatz im Katastrophenschutz sowie im Feuerwehrdienst.",
+  "buyer": "Land Schleswig-Holstein vertreten durch das Ministerium für Inneres, Kommunales, Wohnen und Sport des Landes Schleswig-Holstein endvertreten durch die Gebäudemanagement Schleswig-Holstein AöR",
+  "country": "DEU",
+  "published": "2026-12-16",
+  "deadline": "",
+  "notice_type": "tender",
+  "cpv": [
+   "44613600"
+  ],
+  "value": "",
+  "winners": [],
+  "tender_id": "oev:b22e13e9-f9f8-418c-b40f-b9e69a11c589",
+  "procedure": "Open",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa pojemników",
+  "score": 4.0,
+  "matched": [
+   "Rollcontainer",
+   "CPV 44613600"
+  ],
+  "key": "oev:379fae1d-46cd-4c02-8276-e2c28e0e0a25-01",
+  "first_seen": "2026-12-17"
+ },
  "oev:4da9df29-a6b6-40fc-a9ee-3db5c6101b0f-02": {
   "source": "oev",
   "source_id": "4da9df29-a6b6-40fc-a9ee-3db5c6101b0f-02",
