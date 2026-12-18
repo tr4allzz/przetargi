@@ -2,10 +2,10 @@
 
 > **W skrócie**
 > - Otwarte przetargi: **1** — najbliższy termin: **25.01.2027** (Tirol Kliniken GmbH)
-> - Trafne zlecenia freelance: **23** (z ostatnich 7 dni: **7**)
+> - Trafne zlecenia freelance: **21** (z ostatnich 7 dni: **7**)
 > - Wyniki CSV do wyceny: **5** · czeka na wynik: **9**
 
-<sub>Otwarte: **1** · zlecenia freelance: **60** · zamknięte CSV: **14**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
+<sub>Otwarte: **1** · zlecenia freelance: **58** · zamknięte CSV: **14**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
 
 ## 1. Otwarte przetargi
 
@@ -13,7 +13,7 @@
 
 #### [IT- und QM-Dienstleistungen](https://ted.europa.eu/en/notice/-/detail/878082-2026)
 
-**Tirol Kliniken GmbH** · AT · termin ofert: **25.01.2027** (**za 39 dni**) · score 10.0
+**Tirol Kliniken GmbH** · AT · termin ofert: **25.01.2027** (**za 38 dni**) · score 10.0
 
 - Wartość szacunkowa: 8 000 000 EUR
 - Tryb: ograniczony
@@ -26,7 +26,7 @@
 
 <sub>Ogłoszenia z portali freelance, nie przetargi: zwykle pośrednik, bez terminu — liczy się szybka odpowiedź. Najnowsze na górze.</sub>
 
-### Trafne (23)
+### Trafne (21)
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
@@ -51,8 +51,6 @@
 | [Senior GXP Consultant](https://www.freelancermap.de/projekt/senior-gxp-consultant) | Computer Futures, ein Geschäf… | kontrakt · München, 100% remote | start: ab sofort | 09.11.2026 |
 | [100% remote - Nearshore - Senior GXP Consultant (m/f/d)](https://www.freelancermap.de/projekt/100-prozent-remote-nearshore-senior-gxp-consultant-m-f-d) | nemensis AG | kontrakt · Hamburg, 100% remote | start: ab sofort · 6 mies. | 06.11.2026 |
 | [Senior SAP X-Steps Expert / SAP PP-PI Consultant & Developer (m/w/d) …](https://www.freelancermap.de/projekt/sap-s-4hana-pp-pi-x-steps-senior-consultant-und-developer-m-w-d-3068582) | JF-CONSULTING | etat · Raum Aalen + Umgebung | start: ab sofort | 04.11.2026 |
-| [LabWare LIMS (m/f/d)](https://www.freelancermap.de/projekt/labware-lims-m-f-d) | A-SAP | kontrakt · frankfurt, 100% remote | start: asap · 12 mies. | 02.11.2026 |
-| [Key User LIMS-System LabWare](https://www.freelancermap.de/projekt/key-user-lims-system-labware) | A-SAP | kontrakt · frankfurt, remote 20% | start: asap · 6 mies. | 02.11.2026 |
 
 <details><summary>Słabiej dopasowane (37)</summary>
 
@@ -249,7 +247,7 @@
 
 | Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
 |---|---:|---:|---:|---:|---:|---:|
-| DE | · | 60 | 4 | 9 | 7 | **80** |
+| DE | · | 58 | 4 | 9 | 7 | **78** |
 | PL | · | · | 7 | 3 | 4 | **14** |
 | CH | · | · | 1 | 2 | 1 | **4** |
 | BE | · | · | · | 1 | 2 | **3** |

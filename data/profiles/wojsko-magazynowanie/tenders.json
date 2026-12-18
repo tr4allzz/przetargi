@@ -7424,6 +7424,89 @@
   "key": "ezamowienia:2026/BZP 00595260",
   "first_seen": "2026-12-14"
  },
+ "ezamowienia:2026/BZP 00605249": {
+  "source": "ezamowienia",
+  "source_id": "2026/BZP 00605249",
+  "title": "Usługa przeglądów konserwacyjnych i naprawy sprzętu gastronomiczno- chłodniczego na rzecz 17 Wojskowego Oddziału Gospodarczego w roku 2027 (2 zadania).",
+  "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5c47-babd-9a5c-2a2b-3b0001da9198",
+  "description": "body { font-family: \"Calibri\", sans-serif; } span.normal { font-weight: 400 } .text-center { text-align: center } .bg-light { background-color: #F2F2F2 } * { box-sizing: border-box } .h1, h1 { font-size: 1.75rem } .h3, h3 { font-size: 11pt; font-weight: 700; margin-bottom: 1.25rem } .h1, h1 { font-size: 11pt; font-family: \"Arial\",sans-serif; } .h2, h2 { font-size: 12pt; font-family: \"Arial\",sans-serif; font-weight: bold; margin-bottom: 1.25rem } .p-3 { border: solid windowtext 1.0pt; background: #BFBFBF; padding: 0cm 5.4pt 0cm 5.4pt; } .mb-0 { margin-bottom: 0 !important } .mb-1 { margin-bottom: .5rem !important } .mb-2 { margin-bottom: 1rem !important } .mb-3 { margin-bottom: 1.5rem !important } .mb-4 { margin-bottom: 2rem !important } .mb-5 { margin-bottom: 2.5rem !important } .mb-6 { margin-bottom: 3rem !important } .mb-7 { margin-bottom: 3.5rem !important } .mb-8 { margin-bottom: 4rem !important } .mb-9 { margin-bottom: 4.5rem !important } .mb-10 { margin-bottom: 5rem !important } .mb-auto { margin-bottom: auto !important } Ogłoszenie nr 2026/BZP 00605249 z dnia 2026-12-17 .normal { color: black; } h1.title { } Ogłoszenie o zamówieniu Usługi Usługa przeglądów konserwacyjnych i naprawy sprzętu gastronomiczno- chłodniczego na rzecz 17 Wojskowego Oddziału Gospodarczego w roku 2027 (2 zadania). SEKCJA I - ZAMAWIAJĄCY 1.1.) Rola zamawiającego Postępowanie prowadzone jest samodzielnie przez zamawiającego 1.2.) Nazwa zamawiającego: 17 Wojskowy Oddział Gospodarczy 1.4) Krajowy Numer Identyfikacyjny: REGON 321203128 1.5) Adres zamawiającego 1.5.1.) Ulica: 4-go Marca 3 1.5.2.) Miejscowość: Koszalin 1.5.3.) Kod pocztowy: 75-901 1.5.4.) Województwo: zachodniopomorskie 1.5.5.) Kraj: Polska 1.5.6.) Lokalizacja NUTS 3: PL426 - Koszaliński 1.5.7.) Numer telefonu: 261456024 1.5.9.) Adres poczty elektronicznej: 17wog.przetargi@ron.mil.pl 1.5.10.) Adres strony internetowej zamawiającego: https://17wog.wp.mil.pl/ 1.6.) Rodzaj zamawiającego: Zamawiający publiczny - inna państwowa jednostka organizacyjna nieposiadająca osobowości prawnej 1.7.) Przedmiot działalności zamawiającego: Obrona SEKCJA II – INFORMACJE PODSTAWOWE 2.1.) Ogłoszenie dotyczy: Zamówienia publicznego 2.2.) Ogłoszenie dotyczy usług społecznych i innych szczególnych usług: Nie 2.3.) Nazwa zamówienia albo umowy ramowej: Usługa przeglądów konserwacyjnych i naprawy sprzętu gastronomiczno- chłodniczego na rzecz 17 Wojskowego Oddziału Gospodarczego w roku 2027 (2 zadania). 2.4.) Identyfikator postępowania: ocds-148610-f4f329ef-c3ed-4fac-8b87-7f2015871d68 2.5.) Numer ogłoszenia: 2026/BZP 00605249 2.6.) Wersja ogłoszenia: 01 2.7.) Data ogłoszenia: 2026-12-17 2.8.) Zamówienie albo umowa ramowa zostały ujęte w planie postępowań: Tak 2.9.) Numer planu postępowań w BZP: 2026/BZP 00104649/36/P 2.10.) Identyfikator pozycji planu postępowań: 1.3.16 Usługa przeglądów konserwacyjnych i naprawa sprzętu sprzętu gastronomiczno - chłodniczego (2 zadania). 2.11.) O udzielenie zamówienia mogą ubiegać się wyłącznie wyko",
+  "buyer": "17 Wojskowy Oddział Gospodarczy",
+  "country": "PL",
+  "published": "2026-12-17",
+  "deadline": "2026-12-30T08:00",
+  "notice_type": "ContractNotice",
+  "cpv": [
+   "50883000",
+   "71356100"
+  ],
+  "value": "",
+  "winners": [],
+  "tender_id": "ocds-148610-f4f329ef-c3ed-4fac-8b87-7f2015871d68",
+  "procedure": "Zamówienie udzielane jest w trybie podstawowym na podstawie: art. 275 pkt 1 ustawy",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [
+   "Cena 60",
+   "Okres gwarancji na naprawy 40"
+  ],
+  "duration": "",
+  "contract_date": "",
+  "framework": "",
+  "deposit": "Nie",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "naprawa / regeneracja",
+  "score": 4.5,
+  "matched": [
+   "zamawiający wojskowy / obronny",
+   "zamykane / do przechowywania sprzętu"
+  ],
+  "key": "ezamowienia:2026/BZP 00605249",
+  "first_seen": "2026-12-18"
+ },
+ "ezamowienia:2026/BZP 00605981": {
+  "source": "ezamowienia",
+  "source_id": "2026/BZP 00605981",
+  "title": "Dostawa sprzętu AGD do stołówek wojskowych oraz pralek i suszarek do 6. WOG Ustka w 2026 roku.",
+  "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5cdf-6451-fcfe-2a2b-3b0001da978e",
+  "description": "body { font-family: \"Calibri\", sans-serif; } span.normal { font-weight: 400 } .text-center { text-align: center } .bg-light { background-color: #F2F2F2 } * { box-sizing: border-box } .h1, h1 { font-size: 1.75rem } .h3, h3 { font-size: 11pt; font-weight: 700; margin-bottom: 1.25rem } .h1, h1 { font-size: 11pt; font-family: \"Arial\",sans-serif; } .h2, h2 { font-size: 12pt; font-family: \"Arial\",sans-serif; font-weight: bold; margin-bottom: 1.25rem } .p-3 { border: solid windowtext 1.0pt; background: #BFBFBF; padding: 0cm 5.4pt 0cm 5.4pt; } .mb-0 { margin-bottom: 0 !important } .mb-1 { margin-bottom: .5rem !important } .mb-2 { margin-bottom: 1rem !important } .mb-3 { margin-bottom: 1.5rem !important } .mb-4 { margin-bottom: 2rem !important } .mb-5 { margin-bottom: 2.5rem !important } .mb-6 { margin-bottom: 3rem !important } .mb-7 { margin-bottom: 3.5rem !important } .mb-8 { margin-bottom: 4rem !important } .mb-9 { margin-bottom: 4.5rem !important } .mb-10 { margin-bottom: 5rem !important } .mb-auto { margin-bottom: auto !important } Ogłoszenie nr 2026/BZP 00605981 z dnia 2026-12-18 .normal { color: black; } h1.title { } Ogłoszenie o wyniku postępowania Dostawy Dostawa sprzętu AGD do stołówek wojskowych oraz pralek i suszarek do 6. WOG Ustka w 2026 roku. SEKCJA I - ZAMAWIAJĄCY 1.1.) Rola zamawiającego Postępowanie prowadzone jest samodzielnie przez zamawiającego 1.2.) Nazwa zamawiającego: 6 Wojskowy Oddział Gospodarczy 1.4) Krajowy Numer Identyfikacyjny: REGON 220515410 1.5) Adres zamawiającego 1.5.1.) Ulica: 1N 1.5.2.) Miejscowość: Lędowo-Osiedle 1.5.3.) Kod pocztowy: 76-271 1.5.4.) Województwo: pomorskie 1.5.5.) Kraj: Polska 1.5.6.) Lokalizacja NUTS 3: PL636 - Słupski 1.5.9.) Adres poczty elektronicznej: 6wog.przetargi@ron.mil.pl 1.5.10.) Adres strony internetowej zamawiającego: www.6wog.wp.mil.pl 1.6.) Adres strony internetowej prowadzonego postępowania: https://platformazakupowa.pl/pn/6wog 1.7.) Rodzaj zamawiającego: Zamawiający publiczny - jednostka sektora finansów publicznych - jednostka budżetowa 1.8.) Przedmiot działalności zamawiającego: Obrona SEKCJA II – INFORMACJE PODSTAWOWE 2.1.) Ogłoszenie dotyczy: Zamówienia publicznego 2.2.) Ogłoszenie dotyczy usług społecznych i innych szczególnych usług: Nie 2.3.) Nazwa zamówienia albo umowy ramowej: Dostawa sprzętu AGD do stołówek wojskowych oraz pralek i suszarek do 6. WOG Ustka w 2026 roku. 2.4.) Identyfikator postępowania: ocds-148610-50d84c85-2429-4586-b2f4-19107393dd67 2.5.) Numer ogłoszenia: 2026/BZP 00605981 2.6.) Wersja ogłoszenia: 01 2.7.) Data ogłoszenia: 2026-12-18 2.8.) Zamówienie albo umowa ramowa zostały ujęte w planie postępowań: Tak 2.9.) Numer planu postępowań w BZP: 2026/BZP 00126944/24/P 2.10.) Identyfikator pozycji planu postępowań: 1.2.17 Dostawa sprzętu AGD do stołówek wojskowych oraz pralek i suszarek do 6. WOG Ustka w 2026 roku. 2.11.) Czy zamówienie albo umowa ramowa dotyczy projektu lub programu współfinansowanego ze środków Unii Europejskiej: Nie 2.13.) Zamówienie/umowa ra",
+  "buyer": "6 Wojskowy Oddział Gospodarczy",
+  "country": "PL",
+  "published": "2026-12-18",
+  "deadline": "",
+  "notice_type": "TenderResultNotice",
+  "cpv": [
+   "39220000",
+   "39713210"
+  ],
+  "value": "",
+  "winners": [],
+  "tender_id": "ocds-148610-50d84c85-2429-4586-b2f4-19107393dd67",
+  "procedure": "Zamówienie udzielane jest w trybie podstawowym na podstawie: art. 275 pkt 1 ustawy",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa",
+  "score": 4.5,
+  "matched": [
+   "zamawiający wojskowy / obronny",
+   "zamykane / do przechowywania sprzętu"
+  ],
+  "key": "ezamowienia:2026/BZP 00605981",
+  "first_seen": "2026-12-18"
+ },
  "oev:01cb5448-8de2-4c02-8a96-4c6fc2a7e743-01": {
   "source": "oev",
   "source_id": "01cb5448-8de2-4c02-8a96-4c6fc2a7e743-01",
@@ -11141,6 +11224,47 @@
   ],
   "key": "ezamowienia:2026/BZP 00601060",
   "first_seen": "2026-12-16"
+ },
+ "ezamowienia:2026/BZP 00604483": {
+  "source": "ezamowienia",
+  "source_id": "2026/BZP 00604483",
+  "title": "Dostawa regałów magazynowych do Punktu Selektywnej Zbiórki Odpadów Komunalnych (PSZOK)",
+  "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5c37-fb39-2ec9-2a2b-3b0001da8e1f",
+  "description": "body { font-family: \"Calibri\", sans-serif; } span.normal { font-weight: 400 } .text-center { text-align: center } .bg-light { background-color: #F2F2F2 } * { box-sizing: border-box } .h1, h1 { font-size: 1.75rem } .h3, h3 { font-size: 11pt; font-weight: 700; margin-bottom: 1.25rem } .h1, h1 { font-size: 11pt; font-family: \"Arial\",sans-serif; } .h2, h2 { font-size: 12pt; font-family: \"Arial\",sans-serif; font-weight: bold; margin-bottom: 1.25rem } .p-3 { border: solid windowtext 1.0pt; background: #BFBFBF; padding: 0cm 5.4pt 0cm 5.4pt; } .mb-0 { margin-bottom: 0 !important } .mb-1 { margin-bottom: .5rem !important } .mb-2 { margin-bottom: 1rem !important } .mb-3 { margin-bottom: 1.5rem !important } .mb-4 { margin-bottom: 2rem !important } .mb-5 { margin-bottom: 2.5rem !important } .mb-6 { margin-bottom: 3rem !important } .mb-7 { margin-bottom: 3.5rem !important } .mb-8 { margin-bottom: 4rem !important } .mb-9 { margin-bottom: 4.5rem !important } .mb-10 { margin-bottom: 5rem !important } .mb-auto { margin-bottom: auto !important } Ogłoszenie nr 2026/BZP 00604483 z dnia 2026-12-17 .normal { color: black; } h1.title { } Ogłoszenie o wyniku postępowania Dostawy Dostawa regałów magazynowych do Punktu Selektywnej Zbiórki Odpadów Komunalnych (PSZOK) SEKCJA I - ZAMAWIAJĄCY 1.1.) Rola zamawiającego Postępowanie prowadzone jest samodzielnie przez zamawiającego 1.2.) Nazwa zamawiającego: Jedlickie Przedsiębiorstwo Gospodarki Komunalnej i Mieszkaniowej Sp. z o.o. 1.4) Krajowy Numer Identyfikacyjny: REGON 370372858 1.5) Adres zamawiającego 1.5.1.) Ulica: Marii Konopnickiej 10 1.5.2.) Miejscowość: Jedlicze 1.5.3.) Kod pocztowy: 38-460 1.5.4.) Województwo: podkarpackie 1.5.5.) Kraj: Polska 1.5.6.) Lokalizacja NUTS 3: PL821 - Krośnieński 1.5.7.) Numer telefonu: 13 43 521 51 1.5.9.) Adres poczty elektronicznej: jpgkim@jpgkim.pl 1.5.10.) Adres strony internetowej zamawiającego: www.jpgkim.pl 1.6.) Adres strony internetowej prowadzonego postępowania: https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-963be728-f154-42f5-aa83-3e53491ce823 1.7.) Rodzaj zamawiającego: Zamawiający publiczny - jednostka sektora finansów publicznych - jednostka budżetowa 1.8.) Przedmiot działalności zamawiającego: Inna działalność gospodarka komunalna SEKCJA II – INFORMACJE PODSTAWOWE 2.1.) Ogłoszenie dotyczy: Zamówienia publicznego 2.2.) Ogłoszenie dotyczy usług społecznych i innych szczególnych usług: Nie 2.3.) Nazwa zamówienia albo umowy ramowej: Dostawa regałów magazynowych do Punktu Selektywnej Zbiórki Odpadów Komunalnych (PSZOK) 2.4.) Identyfikator postępowania: ocds-148610-963be728-f154-42f5-aa83-3e53491ce823 2.5.) Numer ogłoszenia: 2026/BZP 00604483 2.6.) Wersja ogłoszenia: 01 2.7.) Data ogłoszenia: 2026-12-17 2.8.) Zamówienie albo umowa ramowa zostały ujęte w planie postępowań: Tak 2.9.) Numer planu postępowań w BZP: 2026/BZP 00161520/08/P 2.10.) Identyfikator pozycji planu postępowań: 1.2.3 Dostawa wyposażenia Punktu Selektywnej Zbiórki Odpadów Komunalnych (PSZOK) 2.11.)",
+  "buyer": "Jedlickie Przedsiębiorstwo Gospodarki Komunalnej i Mieszkaniowej Sp. z o.o.",
+  "country": "PL",
+  "published": "2026-12-17",
+  "deadline": "",
+  "notice_type": "TenderResultNotice",
+  "cpv": [
+   "39141100"
+  ],
+  "value": "",
+  "winners": [
+   "Bor Piotr Borowiec"
+  ],
+  "tender_id": "ocds-148610-963be728-f154-42f5-aa83-3e53491ce823",
+  "procedure": "Zamówienie udzielane jest w trybie podstawowym na podstawie: art. 275 pkt 2 ustawy",
+  "estimated_value": "",
+  "award_value": "19 000 PLN",
+  "lowest_offer": "19 000 PLN",
+  "highest_offer": "44 309 PLN",
+  "offers": "9",
+  "criteria": [],
+  "duration": "10 dni",
+  "contract_date": "2026-12-09",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "regały / wyposażenie magazynu",
+  "score": 4.0,
+  "matched": [
+   "regał magazynowy",
+   "CPV 39141100"
+  ],
+  "key": "ezamowienia:2026/BZP 00604483",
+  "first_seen": "2026-12-18"
  },
  "oev:019a8d1a-9bd4-4e9d-a9e5-da016488e5aa-01": {
   "source": "oev",
@@ -16052,6 +16176,47 @@
   "key": "oev:5da13615-3647-45af-ad44-ccab9850d61a-01",
   "first_seen": "2026-12-08"
  },
+ "oev:5e9a3216-6470-40f9-bcbc-f9a0360b92b7-01": {
+  "source": "oev",
+  "source_id": "5e9a3216-6470-40f9-bcbc-f9a0360b92b7-01",
+  "title": "6002794543-BAAINBw E2.3Y - E23Y002936 - Achsen",
+  "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=5e9a3216-6470-40f9-bcbc-f9a0360b92b7&noticeVersion=01",
+  "description": "6002794543-BAAINBw E2.3Y - E23Y002936 ACHSE, FAHRZEUG, ANGETRIEBEN 30 EA KISTE, TRANSPORT- 30 EA ACHSE, FAHRZEUG, ANGETRIEBEN 30 EA KISTE, TRANSPORT- 30 EA ACHSE, FAHRZEUG, ANGETRIEBEN 30 EA KISTE, TRANSPORT- 30 EA ACHSE, FAHRZEUG, ANGETRIEBEN 30 EA KISTE, TRANSPORT- 30 EA",
+  "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
+  "country": "DEU",
+  "published": "2026-12-17",
+  "deadline": "",
+  "notice_type": "award",
+  "cpv": [
+   "35400000"
+  ],
+  "value": "",
+  "winners": [
+   "Rheinmetall MAN Military Vehicles GmbH"
+  ],
+  "tender_id": "oev:7058ea96-142e-41fa-8da3-75a984c140c0",
+  "procedure": "Negotiated without prior call for competition",
+  "estimated_value": "",
+  "award_value": "7 511 604 EUR",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "1",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "2025-08-27",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "inne",
+  "score": 4.0,
+  "matched": [
+   "zamawiający wojskowy / obronny",
+   "zamykane / do przechowywania sprzętu"
+  ],
+  "key": "oev:5e9a3216-6470-40f9-bcbc-f9a0360b92b7-01",
+  "first_seen": "2026-12-18"
+ },
  "oev:5f3948da-0a59-4e16-ab0e-ea98a58aa8ea-01": {
   "source": "oev",
   "source_id": "5f3948da-0a59-4e16-ab0e-ea98a58aa8ea-01",
@@ -16256,6 +16421,47 @@
   ],
   "key": "oev:637bb439-5ff6-4cd4-b8fe-5d737c66ced2-01",
   "first_seen": "2026-12-08"
+ },
+ "oev:66eede08-94ae-4c4a-835a-228a6da5dd23-01": {
+  "source": "oev",
+  "source_id": "66eede08-94ae-4c4a-835a-228a6da5dd23-01",
+  "title": "6003089906-BAAINBw E2.3Y_E23Y003292",
+  "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=66eede08-94ae-4c4a-835a-228a6da5dd23&noticeVersion=01",
+  "description": "6003089906-BAAINBw E2.3Y ERSATZTEILSATZ(1), DURCHFLUSZREGELVENTIL 620 EA VERTEILERBAUGRUPPE, HYDRAULIKANLAGE 250 EA",
+  "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
+  "country": "DEU",
+  "published": "2026-12-17",
+  "deadline": "",
+  "notice_type": "award",
+  "cpv": [
+   "35400000"
+  ],
+  "value": "",
+  "winners": [
+   "Rheinmetall MAN Military Vehicles GmbH"
+  ],
+  "tender_id": "oev:ba2dfa7a-8992-4f29-b414-eae703cbd40f",
+  "procedure": "Negotiated without prior call for competition",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "1",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "inne",
+  "score": 4.0,
+  "matched": [
+   "zamawiający wojskowy / obronny",
+   "zamykane / do przechowywania sprzętu"
+  ],
+  "key": "oev:66eede08-94ae-4c4a-835a-228a6da5dd23-01",
+  "first_seen": "2026-12-18"
  },
  "oev:6777e983-a24e-4094-9db1-8e7c61da6ddb-01": {
   "source": "oev",
@@ -19111,6 +19317,47 @@
   "key": "oev:c3295759-ac75-4418-9875-94d24920bdd7-01",
   "first_seen": "2026-12-08"
  },
+ "oev:c4ed8615-6701-49c5-9a1c-9d8a3546b3dd-01": {
+  "source": "oev",
+  "source_id": "c4ed8615-6701-49c5-9a1c-9d8a3546b3dd-01",
+  "title": "6002873662-BAAINBw E2.3V SV134",
+  "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c4ed8615-6701-49c5-9a1c-9d8a3546b3dd&noticeVersion=01",
+  "description": "6002873662-BAAINBw E2.3V SV134 NOTLAUFEINSATZ, LUFTREIFEN Beschaffung Notlaufeinsatz NOTLAUFEINSATZ, LUFTREIFEN Beschaffung von Notlaufeinsätzen NOTLAUFEINSATZ, LUFTREIFEN Beschaffung Notlaufeinsatz",
+  "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
+  "country": "DEU",
+  "published": "2026-12-17",
+  "deadline": "",
+  "notice_type": "award",
+  "cpv": [
+   "19500000"
+  ],
+  "value": "",
+  "winners": [
+   "Paar Logistik GmbH"
+  ],
+  "tender_id": "oev:f7b419a4-92fb-40de-b56c-bb20e148b082",
+  "procedure": "Negotiated with prior publication of a call for competition / competitive with negotiation",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "1",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa",
+  "score": 4.0,
+  "matched": [
+   "zamawiający wojskowy / obronny",
+   "zamykane / do przechowywania sprzętu"
+  ],
+  "key": "oev:c4ed8615-6701-49c5-9a1c-9d8a3546b3dd-01",
+  "first_seen": "2026-12-18"
+ },
  "oev:c57cadce-def4-49af-b4ed-4feaeab25abc-01": {
   "source": "oev",
   "source_id": "c57cadce-def4-49af-b4ed-4feaeab25abc-01",
@@ -19963,6 +20210,47 @@
   ],
   "key": "oev:dd867525-7c3b-4ca7-be75-717b59eb4294-01",
   "first_seen": "2026-12-08"
+ },
+ "oev:de15b40c-74cb-44f5-bdca-5e149d4eead4-01": {
+  "source": "oev",
+  "source_id": "de15b40c-74cb-44f5-bdca-5e149d4eead4-01",
+  "title": "6002934283-BAAINBw E2.3V SV221",
+  "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=de15b40c-74cb-44f5-bdca-5e149d4eead4&noticeVersion=01",
+  "description": "6002934283-BAAINBw E2.3V SV221 6002934283-BAAINBw E2.3V SV221 Beschaffung von 30 SE AUSTAUSCHMOTOR AUSZENBORDMOT. VERSENKBAR (2805-12-427-8598)",
+  "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
+  "country": "DEU",
+  "published": "2026-12-17",
+  "deadline": "",
+  "notice_type": "award",
+  "cpv": [
+   "35400000"
+  ],
+  "value": "",
+  "winners": [
+   "Uni-Safe Rettungsgeräte GmbH"
+  ],
+  "tender_id": "oev:18522bd6-d53b-4afb-86d4-a4b40baa0e83",
+  "procedure": "Negotiated without prior call for competition",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "1",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa",
+  "score": 4.0,
+  "matched": [
+   "zamawiający wojskowy / obronny",
+   "zamykane / do przechowywania sprzętu"
+  ],
+  "key": "oev:de15b40c-74cb-44f5-bdca-5e149d4eead4-01",
+  "first_seen": "2026-12-18"
  },
  "oev:de438fa8-2c03-4443-b83a-6afd79d35667-01": {
   "source": "oev",
