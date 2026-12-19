@@ -2,7 +2,7 @@
 
 > **W skrócie**
 > - Otwarte przetargi: **1** — najbliższy termin: **25.01.2027** (Tirol Kliniken GmbH)
-> - Trafne zlecenia freelance: **21** (z ostatnich 7 dni: **7**)
+> - Trafne zlecenia freelance: **21** (z ostatnich 7 dni: **3**)
 > - Wyniki CSV do wyceny: **5** · czeka na wynik: **9**
 
 <sub>Otwarte: **1** · zlecenia freelance: **58** · zamknięte CSV: **14**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
@@ -13,7 +13,7 @@
 
 #### [IT- und QM-Dienstleistungen](https://ted.europa.eu/en/notice/-/detail/878082-2026)
 
-**Tirol Kliniken GmbH** · AT · termin ofert: **25.01.2027** (**za 38 dni**) · score 10.0
+**Tirol Kliniken GmbH** · AT · termin ofert: **25.01.2027** (**za 37 dni**) · score 10.0
 
 - Wartość szacunkowa: 8 000 000 EUR
 - Tryb: ograniczony
