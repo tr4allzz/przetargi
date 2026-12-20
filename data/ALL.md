@@ -2,10 +2,10 @@
 
 > **W skrócie**
 > - Otwarte przetargi: **1** — najbliższy termin: **25.01.2027** (Tirol Kliniken GmbH)
-> - Trafne zlecenia freelance: **21** (z ostatnich 7 dni: **3**)
+> - Trafne zlecenia freelance: **20** (z ostatnich 7 dni: **3**)
 > - Wyniki CSV do wyceny: **5** · czeka na wynik: **9**
 
-<sub>Otwarte: **1** · zlecenia freelance: **58** · zamknięte CSV: **14**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **15**</sub>
+<sub>Otwarte: **1** · zlecenia freelance: **57** · zamknięte CSV: **14**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **16**</sub>
 
 ## 1. Otwarte przetargi
 
@@ -13,7 +13,7 @@
 
 #### [IT- und QM-Dienstleistungen](https://ted.europa.eu/en/notice/-/detail/878082-2026)
 
-**Tirol Kliniken GmbH** · AT · termin ofert: **25.01.2027** (**za 37 dni**) · score 10.0
+**Tirol Kliniken GmbH** · AT · termin ofert: **25.01.2027** (**za 36 dni**) · score 10.0
 
 - Wartość szacunkowa: 8 000 000 EUR
 - Tryb: ograniczony
@@ -26,7 +26,7 @@
 
 <sub>Ogłoszenia z portali freelance, nie przetargi: zwykle pośrednik, bez terminu — liczy się szybka odpowiedź. Najnowsze na górze.</sub>
 
-### Trafne (21)
+### Trafne (20)
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
@@ -50,7 +50,6 @@
 | [1085301 Senior CSV-Spezialist Pharma](https://www.freelancermap.de/projekt/1085301-senior-csv-spezialist-pharma) | SOLCOM GmbH | kontrakt · Zell (Kanton Luzern) | start: 30.11.2026 | 10.11.2026 |
 | [Senior GXP Consultant](https://www.freelancermap.de/projekt/senior-gxp-consultant) | Computer Futures, ein Geschäf… | kontrakt · München, 100% remote | start: ab sofort | 09.11.2026 |
 | [100% remote - Nearshore - Senior GXP Consultant (m/f/d)](https://www.freelancermap.de/projekt/100-prozent-remote-nearshore-senior-gxp-consultant-m-f-d) | nemensis AG | kontrakt · Hamburg, 100% remote | start: ab sofort · 6 mies. | 06.11.2026 |
-| [Senior SAP X-Steps Expert / SAP PP-PI Consultant & Developer (m/w/d) …](https://www.freelancermap.de/projekt/sap-s-4hana-pp-pi-x-steps-senior-consultant-und-developer-m-w-d-3068582) | JF-CONSULTING | etat · Raum Aalen + Umgebung | start: ab sofort | 04.11.2026 |
 
 <details><summary>Słabiej dopasowane (37)</summary>
 
@@ -219,7 +218,7 @@
 
 ## 6. Inne / prawdopodobny szum
 
-<details><summary>Pokaż (15)</summary>
+<details><summary>Pokaż (16)</summary>
 
 | Data | Typ | Zamawiający | Przedmiot | Umowa | Zwycięzca |
 |---|---|---|---|---:|---|
@@ -231,6 +230,7 @@
 | 04.08.2026 | inne | ASLab Science P.S.A. | [Zapytanie ofertowe na wynajem zestawu LC-HRMS-MS/MS na potr…](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/286214) | — | — |
 | 23.11.2026 | inne | Medizinische Universität Lausitz -… | [3. Bauabschnitt Nuklearmedizin - Zyklotron](https://oeffentlichevergabe.de/ui/de/search/details?noticeId=6afdcaa2-e52a-43ea-bf64-57e115717f62&noticeVersion=01) | 8 618 000 EUR | SPIE Life Science Engineering GmbH |
 | 08.11.2026 | inne | GLG Werner Forßmann Klinikum Ebers… | [Neubau Ost Haus 18 WFK Eberswalde_Bauleistungen BA 1_Vorinf…](https://oeffentlichevergabe.de/ui/de/search/details?noticeId=d957b368-c372-4a3a-be27-ff87b0117415&noticeVersion=01) | — | — |
+| 20.12.2026 | inne | SThree_Germany | [Interim QA Expert (m/f/d) / Pharmaceutical R&D & Lab](https://www.freelancermap.de/projekt/interim-qa-expert-m-f-d-pharmaceutical-r-und-d-und-lab) | — | — |
 | 24.10.2025 | inne | Universitätsmedizin der Johannes G… | [Belieferung von Reinraumbekleidung und -mopps](https://ted.europa.eu/en/notice/-/detail/771418-2025) | — | Elis Cleanroom GmbH |
 | 17.06.2026 | inne | Universitätsspital Basel / Healthc… | [Closed Loop Medication Management (CLMM), Architekt mit Ges…](https://www.simap.ch/de/project-detail/39601933-618d-45c1-9a65-912cf8eb0f33) | 391 117 CHF | Wirth + Wirth AG |
 | 17.07.2025 | inne | aptaskil asbl | [Marché de services pour les prestations de formateurs exter…](https://ted.europa.eu/en/notice/-/detail/468509-2025) | — | — |
@@ -247,7 +247,7 @@
 
 | Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
 |---|---:|---:|---:|---:|---:|---:|
-| DE | · | 58 | 4 | 9 | 7 | **78** |
+| DE | · | 57 | 4 | 9 | 8 | **78** |
 | PL | · | · | 7 | 3 | 4 | **14** |
 | CH | · | · | 1 | 2 | 1 | **4** |
 | BE | · | · | · | 1 | 2 | **3** |
