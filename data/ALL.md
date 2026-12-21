@@ -13,7 +13,7 @@
 
 #### [IT- und QM-Dienstleistungen](https://ted.europa.eu/en/notice/-/detail/878082-2026)
 
-**Tirol Kliniken GmbH** · AT · termin ofert: **25.01.2027** (**za 36 dni**) · score 10.0
+**Tirol Kliniken GmbH** · AT · termin ofert: **25.01.2027** (**za 35 dni**) · score 10.0
 
 - Wartość szacunkowa: 8 000 000 EUR
 - Tryb: ograniczony
@@ -55,6 +55,7 @@
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
+| [Lab Equipment On-site Support Engineer - Onsite-Germany](https://www.freelancermap.de/projekt/lab-equipment-on-site-support-engineer-onsite-germany) | CosMicIT GmbH | etat · Frankfurt, remote 20% | start: ab sofort · 12 mies. | 20.12.2026 |
 | [Freelancer QC Systems SAP (M/W/D)](https://www.freelancermap.de/projekt/freelancer-qc-systems-sap-m-w-d-3087839) | K-Recruiting | kontrakt · Deutschland, remote 80% | 12 mies. | 17.12.2026 |
 | [Prozessberater (m/w/d) in der Pharmaindustrie](https://www.freelancermap.de/projekt/prozessberater-m-w-d-in-der-pharmaindustrie) | AKKODIS | kontrakt · Mannheim, remote 50% | — | 16.12.2026 |
 | [Analytical Expert (HPLC UV) (m/w/d)](https://www.freelancermap.de/projekt/analytical-expert-hplc-uv-m-w-d) | Hays AG | kontrakt · Österreich | start: asap · 6 mies. | 15.12.2026 |
@@ -86,12 +87,11 @@
 | [Projektingenieur für Automatisierung und Prozessleittechnik (m/w/d)](https://www.freelancermap.de/projekt/projektingenieur-fuer-automatisierung-und-prozessleittechnik-m-w-d) | Randstad Professional GmbH (v… | etat · Sandhausen, remote 40% | start: ab sofort | 23.11.2026 |
 | [Senior SAP PP-PI Consultant (m/w/d) – XSteps / S/4HANA Greenfield /](https://www.freelancermap.de/projekt/senior-sap-pp-pi-consultant-m-w-d-xsteps-s-4hana-greenfield) | Büllesbach & Plöntzke GmbH | kontrakt · München, 100% remote | 10 mies. | 19.11.2026 |
 | [SAP PP PI Consultant (w/m/d) X-Steps System](https://www.freelancermap.de/projekt/sap-pp-pi-consultant-w-m-d-x-steps-system) | Etengo GmbH | kontrakt · Heilbronn, 100% remote | start: 12/2026 · 10 mies. | 18.11.2026 |
-| [DP Expert - Aseptic Fill-Finish (m/f/d)](https://www.freelancermap.de/projekt/dp-expert-aseptic-fill-finish-m-f-d) | SThree Germany | ANÜ · Alzey (55232) | — | 17.11.2026 |
+| [DP Expert - Aseptic Fill-Finish (m/f/d)](https://www.freelancermap.de/projekt/dp-expert-aseptic-fill-finish-m-f-d-3088883) | SThree Germany | ANÜ · Alzey (55232) | — | 17.11.2026 |
 | [Senior IAM Teilprojektleitung (m/w/d) – SAP S/4HANA](https://www.freelancermap.de/projekt/senior-iam-teilprojektleitung-m-w-d-sap-s-4hana) | mindsquare AG | kontrakt · remote, Sachsen-Anhalt, remote 20% | 9 mies. | 13.11.2026 |
 | [Aseptic Manufacturing Expert](https://www.freelancermap.de/projekt/aseptic-manufacturing-expert) | Invenda GmbH | kontrakt · Frankfurt | start: ab sofort · 3 mies. | 13.11.2026 |
 | [QC Scientist (ANÜ)](https://www.freelancermap.de/projekt/qc-scientist-anue) | JCW Search GmbH | ANÜ · Nordrhein Westfalen | start: ab sofort · 14 mies. | 12.11.2026 |
 | [Oberbauleiter und Inbetriebnahmeleiter (m/w/d)](https://www.freelancermap.de/projekt/oberbauleiter-und-inbetriebnahmeleiter-m-w-d) | SThree_Germany | kontrakt · Bayern | — | 07.11.2026 |
-| [Requirements Engineer (m/f/d) – Laboratory & Logistics Integration](https://www.freelancermap.de/projekt/requirements-engineer-m-f-d-laboratory-und-logistics-integration) | percision services GmbH | kontrakt · GR München, remote 40% | start: ab sofort · 12 mies. | 05.11.2026 |
 
 </details>
 
@@ -228,9 +228,9 @@
 | 28.06.2024 | inne | - Eigenerklärung zur Eignung FB 12… | [Neubau KRH-Zentralapotheke, Pharmamonitoring](https://ted.europa.eu/en/notice/-/detail/384734-2024) | — | eNeG Gesellschaft f. wirtsch. Energieei… |
 | 19.03.2026 | inne | Narodowy Instytut Onkologii im. Ma… | [Prace badawcze nad opracowaniem hodowli komórkowej mającej …](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/267836) | — | — |
 | 04.08.2026 | inne | ASLab Science P.S.A. | [Zapytanie ofertowe na wynajem zestawu LC-HRMS-MS/MS na potr…](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/286214) | — | — |
+| 20.12.2026 | inne | SThree_Germany | [Interim QA Expert (m/f/d) / Pharmaceutical R&D & Lab](https://www.freelancermap.de/projekt/interim-qa-expert-m-f-d-pharmaceutical-r-und-d-und-lab) | — | — |
 | 23.11.2026 | inne | Medizinische Universität Lausitz -… | [3. Bauabschnitt Nuklearmedizin - Zyklotron](https://oeffentlichevergabe.de/ui/de/search/details?noticeId=6afdcaa2-e52a-43ea-bf64-57e115717f62&noticeVersion=01) | 8 618 000 EUR | SPIE Life Science Engineering GmbH |
 | 08.11.2026 | inne | GLG Werner Forßmann Klinikum Ebers… | [Neubau Ost Haus 18 WFK Eberswalde_Bauleistungen BA 1_Vorinf…](https://oeffentlichevergabe.de/ui/de/search/details?noticeId=d957b368-c372-4a3a-be27-ff87b0117415&noticeVersion=01) | — | — |
-| 20.12.2026 | inne | SThree_Germany | [Interim QA Expert (m/f/d) / Pharmaceutical R&D & Lab](https://www.freelancermap.de/projekt/interim-qa-expert-m-f-d-pharmaceutical-r-und-d-und-lab) | — | — |
 | 24.10.2025 | inne | Universitätsmedizin der Johannes G… | [Belieferung von Reinraumbekleidung und -mopps](https://ted.europa.eu/en/notice/-/detail/771418-2025) | — | Elis Cleanroom GmbH |
 | 17.06.2026 | inne | Universitätsspital Basel / Healthc… | [Closed Loop Medication Management (CLMM), Architekt mit Ges…](https://www.simap.ch/de/project-detail/39601933-618d-45c1-9a65-912cf8eb0f33) | 391 117 CHF | Wirth + Wirth AG |
 | 17.07.2025 | inne | aptaskil asbl | [Marché de services pour les prestations de formateurs exter…](https://ted.europa.eu/en/notice/-/detail/468509-2025) | — | — |

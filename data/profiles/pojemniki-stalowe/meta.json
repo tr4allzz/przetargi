@@ -2,15 +2,15 @@
  "slug": "pojemniki-stalowe",
  "name": "Stalowe pojemniki transportowe, na odpady, regeneracja i pooling",
  "description": "Stalowe pojemniki transportowe wielokrotnego użytku (metal RTP): skrzynie/kontenery z blachy i siatki stalowej, często składane (ET BOX), skrzyniopalety, palety metalowe, roll kontenery i wózki magazynowe, do transportu i magazynowania części, preform PET, komponentów. Metalowe/siatkowe pojemniki na odpady produkcyjne (tektura, makulatura, folia). Duże zamykane kontenery i klatki siatkowe do przechowywania sprzętu (m.in. dla wojska), regały i ramy sztaplowane. Regeneracja i naprawa pojemników stalowych: przegląd, prostowanie, spawanie, wymiana elementów, malowanie/ocynk. Usługi: pooling i zarządzanie flotą pojemników zwrotnych (magazynowanie, czyszczenie, kontrola, dysponowanie, tracking), wynajem pojemników. Klienci: automotive, producenci opakowań PET, logistyka, poczta/kurierzy, wojsko, przemysł ciężki, magazyny centralne.",
- "run": "2026-12-20",
+ "run": "2026-12-21",
  "stats": {
-  "ted": "ok — przeskanowano 22, istotnych 0, nowych 0 (okno 2 dni)",
-  "oev": "ok — przeskanowano 1047, istotnych 0, nowych 0 (okno 2 dni)",
-  "simap": "ok — przeskanowano 0, istotnych 0, nowych 0 (okno 2 dni)",
-  "boamp": "ok — przeskanowano 12, istotnych 0, nowych 0 (okno 2 dni)",
-  "contracts_finder": "ok — przeskanowano 149, istotnych 0, nowych 0 (okno 2 dni)",
-  "ezamowienia": "ok — przeskanowano 946, istotnych 0, nowych 0 (okno 2 dni)",
-  "bk": "ok — przeskanowano 109, istotnych 0, nowych 0 (okno 2 dni)"
+  "ted": "ok — przeskanowano 11, istotnych 0, nowych 0 (okno 2 dni)",
+  "oev": "ok — przeskanowano 1045, istotnych 0, nowych 0 (okno 2 dni)",
+  "simap": "ok — przeskanowano 1, istotnych 0, nowych 0 (okno 2 dni)",
+  "boamp": "ok — przeskanowano 10, istotnych 0, nowych 0 (okno 2 dni)",
+  "contracts_finder": "ok — przeskanowano 0, istotnych 0, nowych 0 (okno 2 dni)",
+  "ezamowienia": "ok — przeskanowano 766, istotnych 0, nowych 0 (okno 2 dni)",
+  "bk": "ok — przeskanowano 90, istotnych 0, nowych 0 (okno 2 dni)"
  },
  "new": 0,
  "count": 594
