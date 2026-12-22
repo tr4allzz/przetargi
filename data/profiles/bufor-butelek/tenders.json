@@ -548,6 +548,47 @@
   "key": "ted:855071-2026",
   "first_seen": "2026-12-10"
  },
+ "ted:892112-2026": {
+  "source": "ted",
+  "source_id": "892112-2026",
+  "title": "Inovovaná plnicí linka pro fermentované mléčné výrobky",
+  "url": "https://ted.europa.eu/en/notice/-/detail/892112-2026",
+  "description": "Hlavním cílem projektu je výroba nového typu fermentovaného mléčného nápoje, který zvýší konkurenceschopnost společnosti Lacrum. Tento produkt s inovativními vlastnostmi doplní stávající sortiment. Dosažení tohoto cíle je podmíněno zavedením nového, vhodného plnicího zařízení s parametry stanovenými operační skupinou. Realizace projektu přinese nové poznatky, které bude možné využít při dalších činnostech Výzkumného ústavu mlékárenského i při rozšiřování výrobních a marketingových kapacit společnosti Lacrum. Předmětem zakázky je dodávka jednoho kompletního funkčního technologického celku pro Ultra Clean / ESL plnění mléka, kefíru a dalších tekutých či fermentovaných mléčných výrobků do PET lahví. Bližší popis uvádí zadávací dokumentace.",
+  "buyer": "LACRUM Velké Meziříčí, s.r.o.",
+  "country": "CZE",
+  "published": "2026-12-22",
+  "deadline": "2027-01-18",
+  "notice_type": "cn-standard",
+  "cpv": [
+   "42211000"
+  ],
+  "value": "",
+  "winners": [],
+  "tender_id": "",
+  "procedure": "otwarty",
+  "estimated_value": "14 000 000 CZK",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [
+   "nabídková cena"
+  ],
+  "duration": "",
+  "contract_date": "",
+  "framework": "nie",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "inne",
+  "score": 4.0,
+  "matched": [
+   "plnicí linka",
+   "PET / butelki"
+  ],
+  "key": "ted:892112-2026",
+  "first_seen": "2026-12-22"
+ },
  "bk:263847": {
   "source": "bk",
   "source_id": "263847",

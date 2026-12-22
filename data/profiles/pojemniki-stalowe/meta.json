@@ -2,16 +2,16 @@
  "slug": "pojemniki-stalowe",
  "name": "Stalowe pojemniki transportowe, na odpady, regeneracja i pooling",
  "description": "Stalowe pojemniki transportowe wielokrotnego użytku (metal RTP): skrzynie/kontenery z blachy i siatki stalowej, często składane (ET BOX), skrzyniopalety, palety metalowe, roll kontenery i wózki magazynowe, do transportu i magazynowania części, preform PET, komponentów. Metalowe/siatkowe pojemniki na odpady produkcyjne (tektura, makulatura, folia). Duże zamykane kontenery i klatki siatkowe do przechowywania sprzętu (m.in. dla wojska), regały i ramy sztaplowane. Regeneracja i naprawa pojemników stalowych: przegląd, prostowanie, spawanie, wymiana elementów, malowanie/ocynk. Usługi: pooling i zarządzanie flotą pojemników zwrotnych (magazynowanie, czyszczenie, kontrola, dysponowanie, tracking), wynajem pojemników. Klienci: automotive, producenci opakowań PET, logistyka, poczta/kurierzy, wojsko, przemysł ciężki, magazyny centralne.",
- "run": "2026-12-21",
+ "run": "2026-12-22",
  "stats": {
-  "ted": "ok — przeskanowano 11, istotnych 0, nowych 0 (okno 2 dni)",
-  "oev": "ok — przeskanowano 1045, istotnych 0, nowych 0 (okno 2 dni)",
+  "ted": "ok — przeskanowano 29, istotnych 3, nowych 3 (okno 2 dni)",
+  "oev": "ok — przeskanowano 923, istotnych 1, nowych 1 (okno 2 dni)",
   "simap": "ok — przeskanowano 1, istotnych 0, nowych 0 (okno 2 dni)",
   "boamp": "ok — przeskanowano 10, istotnych 0, nowych 0 (okno 2 dni)",
-  "contracts_finder": "ok — przeskanowano 0, istotnych 0, nowych 0 (okno 2 dni)",
-  "ezamowienia": "ok — przeskanowano 766, istotnych 0, nowych 0 (okno 2 dni)",
-  "bk": "ok — przeskanowano 90, istotnych 0, nowych 0 (okno 2 dni)"
+  "contracts_finder": "ok — przeskanowano 135, istotnych 0, nowych 0 (okno 2 dni)",
+  "ezamowienia": "ok — przeskanowano 1804, istotnych 1, nowych 1 (okno 2 dni)",
+  "bk": "ok — przeskanowano 181, istotnych 0, nowych 0 (okno 2 dni)"
  },
- "new": 0,
- "count": 594
+ "new": 5,
+ "count": 599
 }

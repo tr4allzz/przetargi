@@ -376,6 +376,48 @@
   "key": "ted:220059-2026",
   "first_seen": "2026-12-06"
  },
+ "ted:893456-2026": {
+  "source": "ted",
+  "source_id": "893456-2026",
+  "title": "1/DLII4/VV853-Rahmenvereinbarung 1/BIUD/W0668 über die Lieferung von Metallpaletten",
+  "url": "https://ted.europa.eu/en/notice/-/detail/893456-2026",
+  "description": "RV zur Lieferung von Metallpaletten mit vertraglichem Höchstwert i.H.v. 1.918.800,00 EUR/netto. Die spezifischen Eigenschaften sind den technischen Lieferbedingungen zu entnehmen.",
+  "buyer": "Bundesamt für Infrastruktur, Umweltschutz und Dienstleistungen der Bundeswehr",
+  "country": "DEU",
+  "published": "2026-12-22",
+  "deadline": "2027-01-26",
+  "notice_type": "cn-standard",
+  "cpv": [
+   "44619500"
+  ],
+  "value": "",
+  "winners": [],
+  "tender_id": "",
+  "procedure": "otwarty",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [
+   "Preis"
+  ],
+  "duration": "",
+  "contract_date": "",
+  "framework": "tak",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa pojemników",
+  "score": 6.0,
+  "matched": [
+   "Metallpalette",
+   "wojsko / obronność",
+   "CPV 44619500"
+  ],
+  "key": "ted:893456-2026",
+  "first_seen": "2026-12-22"
+ },
  "oev:24655942-1": {
   "source": "oev",
   "source_id": "24655942-1",
@@ -1058,6 +1100,47 @@
   ],
   "key": "ezamowienia:2026/BZP 00575741",
   "first_seen": "2026-12-08"
+ },
+ "ezamowienia:2026/BZP 00612233": {
+  "source": "ezamowienia",
+  "source_id": "2026/BZP 00612233",
+  "title": "Dzierżawa pojemników na odpady segregowane i niesegregowane",
+  "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df600d-80cd-03e0-2a2b-3b0001dabb31",
+  "description": "body { font-family: \"Calibri\", sans-serif; } span.normal { font-weight: 400 } .text-center { text-align: center } .bg-light { background-color: #F2F2F2 } * { box-sizing: border-box } .h1, h1 { font-size: 1.75rem } .h3, h3 { font-size: 11pt; font-weight: 700; margin-bottom: 1.25rem } .h1, h1 { font-size: 11pt; font-family: \"Arial\",sans-serif; } .h2, h2 { font-size: 12pt; font-family: \"Arial\",sans-serif; font-weight: bold; margin-bottom: 1.25rem } .p-3 { border: solid windowtext 1.0pt; background: #BFBFBF; padding: 0cm 5.4pt 0cm 5.4pt; } .mb-0 { margin-bottom: 0 !important } .mb-1 { margin-bottom: .5rem !important } .mb-2 { margin-bottom: 1rem !important } .mb-3 { margin-bottom: 1.5rem !important } .mb-4 { margin-bottom: 2rem !important } .mb-5 { margin-bottom: 2.5rem !important } .mb-6 { margin-bottom: 3rem !important } .mb-7 { margin-bottom: 3.5rem !important } .mb-8 { margin-bottom: 4rem !important } .mb-9 { margin-bottom: 4.5rem !important } .mb-10 { margin-bottom: 5rem !important } .mb-auto { margin-bottom: auto !important } Ogłoszenie nr 2026/BZP 00612233 z dnia 2026-12-22 .normal { color: black; } h1.title { } Ogłoszenie o wyniku postępowania Usługi Dzierżawa pojemników na odpady segregowane i niesegregowane SEKCJA I - ZAMAWIAJĄCY 1.1.) Rola zamawiającego Postępowanie prowadzone jest samodzielnie przez zamawiającego 1.2.) Nazwa zamawiającego: ZAKŁAD GOSPODARKI MIESZKANIOWEJ 1.4) Krajowy Numer Identyfikacyjny: REGON 271505550 1.5) Adres zamawiającego 1.5.1.) Ulica: ul. Tadeusza Kościuszki 17 1.5.2.) Miejscowość: Rybnik 1.5.3.) Kod pocztowy: 44-200 1.5.4.) Województwo: śląskie 1.5.5.) Kraj: Polska 1.5.6.) Lokalizacja NUTS 3: PL227 - Rybnicki 1.5.7.) Numer telefonu: 32 42 94 865 1.5.9.) Adres poczty elektronicznej: dzp@zgm.rybnik.pl 1.5.10.) Adres strony internetowej zamawiającego: https://www.zgm.rybnik.pl 1.6.) Adres strony internetowej prowadzonego postępowania: https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-23fc7a85-94e6-4240-af1f-258131384538 1.7.) Rodzaj zamawiającego: Zamawiający publiczny - jednostka sektora finansów publicznych - jednostka budżetowa 1.8.) Przedmiot działalności zamawiającego: Budownictwo i obiekty komunalne SEKCJA II – INFORMACJE PODSTAWOWE 2.1.) Ogłoszenie dotyczy: Zamówienia publicznego 2.2.) Ogłoszenie dotyczy usług społecznych i innych szczególnych usług: Nie 2.3.) Nazwa zamówienia albo umowy ramowej: Dzierżawa pojemników na odpady segregowane i niesegregowane 2.4.) Identyfikator postępowania: ocds-148610-23fc7a85-94e6-4240-af1f-258131384538 2.5.) Numer ogłoszenia: 2026/BZP 00612233 2.6.) Wersja ogłoszenia: 01 2.7.) Data ogłoszenia: 2026-12-22 2.8.) Zamówienie albo umowa ramowa zostały ujęte w planie postępowań: Tak 2.9.) Numer planu postępowań w BZP: 2025/BZP 00630574/23/P 2.10.) Identyfikator pozycji planu postępowań: 1.3.1 Dzierżawa pojemników na odpady segregowane i niesegregowane 2.11.) Czy zamówienie albo umowa ramowa dotyczy projektu lub programu współfinansowanego ze środków Unii Europejskiej:",
+  "buyer": "ZAKŁAD GOSPODARKI MIESZKANIOWEJ",
+  "country": "PL",
+  "published": "2026-12-22",
+  "deadline": "",
+  "notice_type": "TenderResultNotice",
+  "cpv": [
+   "50514000"
+  ],
+  "value": "",
+  "winners": [
+   "Eko Sp. z o.o."
+  ],
+  "tender_id": "ocds-148610-23fc7a85-94e6-4240-af1f-258131384538",
+  "procedure": "Zamówienie udzielane jest w trybie podstawowym na podstawie: art. 275 pkt 1 ustawy",
+  "estimated_value": "224 367 PLN",
+  "award_value": "260 222 PLN",
+  "lowest_offer": "260 222 PLN",
+  "highest_offer": "260 222 PLN",
+  "offers": "1",
+  "criteria": [],
+  "duration": "12 miesiące",
+  "contract_date": "2026-12-18",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "pooling / zarządzanie flotą / wynajem",
+  "score": 5.0,
+  "matched": [
+   "dzierżawa pojemników",
+   "CPV 50514000"
+  ],
+  "key": "ezamowienia:2026/BZP 00612233",
+  "first_seen": "2026-12-22"
  },
  "ted:109894-2024": {
   "source": "ted",
@@ -6289,6 +6372,48 @@
   ],
   "key": "ted:871312-2026",
   "first_seen": "2026-12-16"
+ },
+ "ted:893660-2026": {
+  "source": "ted",
+  "source_id": "893660-2026",
+  "title": "Beschaffung von Rollcontainern, Lieferleistung",
+  "url": "https://ted.europa.eu/en/notice/-/detail/893660-2026",
+  "description": "Das Amt für Gefahrenabwehr des Vogelsbergkreises führt das Ausschreibungsverfahren für den Vogelsbergkreis und die beteiligten kreisangehörigen Kommunen gemeinsam als Interkommunale Zusammenarbeit durch. Das Verfahren wird im Namen und im Auftrag der beteiligten öffentlichen Auftraggeber durchgeführt. Sämtliche Rollcontainer sind als feuerwehrgeeignete Rollcontainer auszuführen nach der Fachempfehlung des Fachausschusses Technik der deutschen Feuerwehren (Fachempfehlung Nr. 2 vom 30.Juli 2014, ersetzt Fassung vom 1.Juli 2005) Grundmaß: 1.200 x 800 mm Totmannbremse: Betätigung durch Druck von oben. Alle Rollcontainer sollen mit zwei Staplerlaschen nach Norm versehen werden.",
+  "buyer": "Kreisausschuss des Vogelsbergkreises",
+  "country": "DEU",
+  "published": "2026-12-22",
+  "deadline": "2027-02-11",
+  "notice_type": "cn-standard",
+  "cpv": [
+   "44613600"
+  ],
+  "value": "",
+  "winners": [],
+  "tender_id": "",
+  "procedure": "otwarty",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [
+   "Liefertermin",
+   "Preis"
+  ],
+  "duration": "6 month",
+  "contract_date": "",
+  "framework": "nie",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa pojemników",
+  "score": 4.0,
+  "matched": [
+   "Rollcontainer",
+   "CPV 44613600"
+  ],
+  "key": "ted:893660-2026",
+  "first_seen": "2026-12-22"
  },
  "oev:30119f52-e2db-461c-8b9b-afa98baab287-01": {
   "source": "oev",
@@ -15702,6 +15827,48 @@
   ],
   "key": "oev:6467e6f6-5b78-44cf-8140-38b63c2ef19d-01",
   "first_seen": "2026-12-08"
+ },
+ "oev:692aec21-772a-4716-ab91-8358eb8cae63-01": {
+  "source": "oev",
+  "source_id": "692aec21-772a-4716-ab91-8358eb8cae63-01",
+  "title": "Lieferung eines Tragkraftspritzenfahrzeug-Logistik TSF-L mit Beladung und Rollcontainern",
+  "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=692aec21-772a-4716-ab91-8358eb8cae63&noticeVersion=01",
+  "description": "Lieferung eines Tragkraftspritzenfahrzeug-Logistik TSF-L gem. Baubeschreibung des Bayer. Staatsministeriums des Innern und für Integration sowie dem Leistungsverzeichnis mit Beladung und Rollcontainern, wobei die Lose 1 und 2 gemeinsam anzubieten sind.  Fahrgestell Lieferung eines Fahrgestells für ein Tragkraftspritzenfahrzeug-Logistik TSF-L gem. Baubeschreibung des Bayer. Staatsministeriums des Innern und für Integration und dem Leistungsverzeichnis Aufbau Lieferung eines Aufbaus für ein Tragkraftspritzenfahrzeug-Logistik TSF-L gem. Baubeschreibung des Bayer. Staatsministeriums des Innern und für Integration und dem Leistungsverzeichnis Bealdung Lieferung der Beladung für ein Tragkraftspritzenfahrzeug-Logistik TSF-L gem. Baubeschreibung des Bayer. Staatsministeriums des Innern und für Integration und dem Leistungsverzeichnis Rollcontainer Lieferung der Rollcontainer für ein Tragkraftspritzenfahrzeug-Logistik TSF-L gem. Baubeschreibung des Bayer. Staatsministeriums des Innern und für Integration und dem Leistungsverzeichnis",
+  "buyer": "Gemeinde Grainet",
+  "country": "DEU",
+  "published": "2026-12-21",
+  "deadline": "",
+  "notice_type": "award",
+  "cpv": [
+   "34144210"
+  ],
+  "value": "",
+  "winners": [
+   "Furtner & Ammer KG",
+   "Munk GmbH",
+   "Sturm Feuerschutz GmbH"
+  ],
+  "tender_id": "oev:db10a528-9532-47a4-9be1-a65e44fbd5ef",
+  "procedure": "Open",
+  "estimated_value": "",
+  "award_value": "300 376 EUR",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "3",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "2026-12-03",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa pojemników",
+  "score": 3.0,
+  "matched": [
+   "Rollcontainer"
+  ],
+  "key": "oev:692aec21-772a-4716-ab91-8358eb8cae63-01",
+  "first_seen": "2026-12-22"
  },
  "oev:6b64f020-2c50-4403-bde3-1d5469550118-01": {
   "source": "oev",
@@ -25158,6 +25325,55 @@
   ],
   "key": "ted:88449-2024",
   "first_seen": "2026-12-06"
+ },
+ "ted:892224-2026": {
+  "source": "ted",
+  "source_id": "892224-2026",
+  "title": "Lieferung eines Tragkraftspritzenfahrzeug-Logistik TSF-L mit Beladung und Rollcontainern",
+  "url": "https://ted.europa.eu/en/notice/-/detail/892224-2026",
+  "description": "Lieferung eines Fahrgestells für ein Tragkraftspritzenfahrzeug-Logistik TSF-L gem. Baubeschreibung des Bayer. Staatsministeriums des Innern und für Integration und dem Leistungsverzeichnis; Lieferung eines Aufbaus für ein Tragkraftspritzenfahrzeug-Logistik TSF-L gem. Baubeschreibung des Bayer. Staatsministeriums des Innern und für Integration und dem Leistungsverzeichnis; Lieferung der Beladung für ein Tragkraftspritzenfahrzeug-Logistik TSF-L gem. Baubeschreibung des Bayer. Staatsministeriums des Innern und für Integration und dem Leistungsverzeichnis; Lieferung der Rollcontainer für ein Tragkraftspritzenfahrzeug-Logistik TSF-L gem. Baubeschreibung des Bayer. Staatsministeriums des Innern und für Integration und dem Leistungsverzeichnis",
+  "buyer": "Gemeinde Grainet",
+  "country": "DEU",
+  "published": "2026-12-22",
+  "deadline": "",
+  "notice_type": "can-standard",
+  "cpv": [
+   "34144210",
+   "35111000"
+  ],
+  "value": "",
+  "winners": [
+   "Furtner & Ammer KG",
+   "Munk GmbH",
+   "Sturm Feuerschutz GmbH"
+  ],
+  "tender_id": "",
+  "procedure": "otwarty",
+  "estimated_value": "",
+  "award_value": "100 450 EUR / 164 509 EUR / 25 300 EUR / 10 117 EUR",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "2 / 2 / 1 / 4",
+  "criteria": [
+   "-"
+  ],
+  "duration": "",
+  "contract_date": "2026-12-04",
+  "framework": "nie",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [
+   "DEU, medium",
+   "DEU, small",
+   "DEU, small"
+  ],
+  "kind": "dostawa pojemników",
+  "score": 3.0,
+  "matched": [
+   "Rollcontainer"
+  ],
+  "key": "ted:892224-2026",
+  "first_seen": "2026-12-22"
  },
  "ted:93878-2026": {
   "source": "ted",

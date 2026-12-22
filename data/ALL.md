@@ -5,7 +5,7 @@
 > - Trafne zlecenia freelance: **20** (z ostatnich 7 dni: **3**)
 > - Wyniki CSV do wyceny: **5** · czeka na wynik: **9**
 
-<sub>Otwarte: **1** · zlecenia freelance: **57** · zamknięte CSV: **14**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **16**</sub>
+<sub>Otwarte: **1** · zlecenia freelance: **59** · zamknięte CSV: **14**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **16**</sub>
 
 ## 1. Otwarte przetargi
 
@@ -13,7 +13,7 @@
 
 #### [IT- und QM-Dienstleistungen](https://ted.europa.eu/en/notice/-/detail/878082-2026)
 
-**Tirol Kliniken GmbH** · AT · termin ofert: **25.01.2027** (**za 35 dni**) · score 10.0
+**Tirol Kliniken GmbH** · AT · termin ofert: **25.01.2027** (**za 34 dni**) · score 10.0
 
 - Wartość szacunkowa: 8 000 000 EUR
 - Tryb: ograniczony
@@ -30,6 +30,7 @@
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
+| [Senior SAP Cloud ALM Berater (m/w/d) – GMP / CSV / Test- & Defect-Man…](https://www.freelancermap.de/projekt/senior-sap-cloud-alm-consultant-m-w-d-gmp-csv-test-und-defect-management-pharma-remote) | Dietrich Spohr Personalagentu… | kontrakt · bonn, 100% remote | 6 mies. | 22.12.2026 |
 | [Expert:in für GxP-konforme Verpackungs- und Artwork-Prozesse in der P…](https://www.freelancermap.de/projekt/expert-in-fuer-gxp-konforme-verpackungs-und-artwork-prozesse-in-der-pharmaindustrie) | Junico GmbH | kontrakt · Stuttgart, remote 40% | 6 mies. | 16.12.2026 |
 | [SAP QM Consultant – QC Systems / S/4HANA / Pharma/GMP / Remote / Münc…](https://www.freelancermap.de/projekt/sap-qm-consultant-qc-systems-s-4hana-pharma-gmp-remote-muenchen) | SThree GmbH | kontrakt · Großraum München, remote 80% | 12 mies. | 15.12.2026 |
 | [Support Prozessvalidierung und Lieferantenqualität Medizintechnik (ID…](https://www.freelancermap.de/projekt/support-prozessvalidierung-und-lieferantenqualitaet-medizintechnik-id-1641) | Invenda GmbH | kontrakt · Wehrheim, remote 20% | 7 mies. | 14.12.2026 |
@@ -49,12 +50,13 @@
 | [SAP PP-PI XSteps Berater und Entwickler, S/4HANA im Pharma-GMP-Umfeld](https://www.freelancermap.de/projekt/sap-pp-pi-xsteps-berater-und-entwickler-s-4hana-im-pharma-gmp-umfeld) | Effection Network | kontrakt · Düsseldorf, 100% remote | start: ab sofort · 9 mies. | 10.11.2026 |
 | [1085301 Senior CSV-Spezialist Pharma](https://www.freelancermap.de/projekt/1085301-senior-csv-spezialist-pharma) | SOLCOM GmbH | kontrakt · Zell (Kanton Luzern) | start: 30.11.2026 | 10.11.2026 |
 | [Senior GXP Consultant](https://www.freelancermap.de/projekt/senior-gxp-consultant) | Computer Futures, ein Geschäf… | kontrakt · München, 100% remote | start: ab sofort | 09.11.2026 |
-| [100% remote - Nearshore - Senior GXP Consultant (m/f/d)](https://www.freelancermap.de/projekt/100-prozent-remote-nearshore-senior-gxp-consultant-m-f-d) | nemensis AG | kontrakt · Hamburg, 100% remote | start: ab sofort · 6 mies. | 06.11.2026 |
 
-<details><summary>Słabiej dopasowane (37)</summary>
+<details><summary>Słabiej dopasowane (39)</summary>
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
+| [Junior CPV / Quality Engineer (m/w/d) / Pharma /](https://www.freelancermap.de/projekt/junior-cpv-quality-engineer-m-w-d-pharma) | NXT Hero GmbH | kontrakt · Rhein-Main-Gebiet | start: ab sofort | 22.12.2026 |
+| [MSAT Visual Inspection Process Engineer (m/w/d) / Pharma](https://www.freelancermap.de/projekt/msat-visual-inspection-process-engineer-m-w-d-pharma) | NXT Hero GmbH | kontrakt · Rhein-Main-Gebiet | start: ab sofort | 22.12.2026 |
 | [Lab Equipment On-site Support Engineer - Onsite-Germany](https://www.freelancermap.de/projekt/lab-equipment-on-site-support-engineer-onsite-germany) | CosMicIT GmbH | etat · Frankfurt, remote 20% | start: ab sofort · 12 mies. | 20.12.2026 |
 | [Freelancer QC Systems SAP (M/W/D)](https://www.freelancermap.de/projekt/freelancer-qc-systems-sap-m-w-d-3087839) | K-Recruiting | kontrakt · Deutschland, remote 80% | 12 mies. | 17.12.2026 |
 | [Prozessberater (m/w/d) in der Pharmaindustrie](https://www.freelancermap.de/projekt/prozessberater-m-w-d-in-der-pharmaindustrie) | AKKODIS | kontrakt · Mannheim, remote 50% | — | 16.12.2026 |
@@ -247,7 +249,7 @@
 
 | Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
 |---|---:|---:|---:|---:|---:|---:|
-| DE | · | 57 | 4 | 9 | 8 | **78** |
+| DE | · | 59 | 4 | 9 | 8 | **80** |
 | PL | · | · | 7 | 3 | 4 | **14** |
 | CH | · | · | 1 | 2 | 1 | **4** |
 | BE | · | · | · | 1 | 2 | **3** |
