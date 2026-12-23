@@ -336,6 +336,46 @@
   "key": "oev:25724754-1",
   "first_seen": "2026-12-08"
  },
+ "oev:71a7393e-1af7-4c6a-b3ef-9521b1d878d2-01": {
+  "source": "oev",
+  "source_id": "71a7393e-1af7-4c6a-b3ef-9521b1d878d2-01",
+  "title": "1/DLII4/VV853-Rahmenvereinbarung 1/BIUD/W0668 über die Lieferung von Metallpaletten",
+  "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=71a7393e-1af7-4c6a-b3ef-9521b1d878d2&noticeVersion=01",
+  "description": "Rahmenvereinbarung 1/BIUD/W0668 mit vertraglichem Höchstwert über die Lieferung von Metallpaletten 1/DLII4/VV853-Rahmenvereinbarung 1/BIUD/W0668 über die Lieferung von Metallpaletten RV zur Lieferung von Metallpaletten mit vertraglichem Höchstwert i.H.v. 1.918.800,00 EUR/netto.\n\nDie spezifischen Eigenschaften sind den technischen Lieferbedingungen zu entnehmen.",
+  "buyer": "Bundesamt für Infrastruktur, Umweltschutz und Dienstleistungen der Bundeswehr",
+  "country": "DEU",
+  "published": "2026-12-22",
+  "deadline": "",
+  "notice_type": "tender",
+  "cpv": [
+   "44619500"
+  ],
+  "value": "",
+  "winners": [],
+  "tender_id": "oev:ba61fde9-fda3-4b6f-943c-d9ebb4b44342",
+  "procedure": "Open",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa pojemników",
+  "score": 6.0,
+  "matched": [
+   "Metallpalette",
+   "wojsko / obronność",
+   "CPV 44619500"
+  ],
+  "key": "oev:71a7393e-1af7-4c6a-b3ef-9521b1d878d2-01",
+  "first_seen": "2026-12-23"
+ },
  "ted:220059-2026": {
   "source": "ted",
   "source_id": "220059-2026",
@@ -4158,6 +4198,45 @@
   "key": "oev:4da9df29-a6b6-40fc-a9ee-3db5c6101b0f-02",
   "first_seen": "2026-12-06"
  },
+ "oev:6d80426e-698b-44dd-a9cb-6577ea8fc459-01": {
+  "source": "oev",
+  "source_id": "6d80426e-698b-44dd-a9cb-6577ea8fc459-01",
+  "title": "Beschaffung von Rollcontainern, Lieferleistung ",
+  "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=6d80426e-698b-44dd-a9cb-6577ea8fc459&noticeVersion=01",
+  "description": "Beschaffung von Rollcontainern, Lieferleistung,\nim Rahmen der interkommunalen Zusammenarbeit für den Kreisausschuss des Vogelsbergkreises, für den Magistrat der Kreisstadt Lauterbach, für den Magistrat der Stadt Herbstein, für den Magistrat der Stadt Homberg (Ohm), für den Magistrat der Stadt Schlitz und für den Gemeindevorstand der Gemeinde Grebenhain. Beschaffung von Rollcontainern, Lieferleistung  Das Amt für Gefahrenabwehr des Vogelsbergkreises führt das Ausschreibungsverfahren für den Vogelsbergkreis und die beteiligten kreisangehörigen Kommunen gemeinsam als Interkommunale Zusammenarbeit durch. Das Verfahren wird im Namen und im Auftrag der beteiligten öffentlichen Auftraggeber durchgeführt.\n\nSämtliche Rollcontainer sind als feuerwehrgeeignete Rollcontainer auszuführen nach der Fachempfehlung des Fachausschusses Technik der deutschen Feuerwehren (Fachempfehlung Nr. 2 vom 30.Juli 2014, ersetzt Fassung vom 1.Juli 2005)\nGrundmaß: 1.200 x 800 mm\nTotmannbremse: Betätigung durch Druck von oben.  \nAlle Rollcontainer sollen mit zwei Staplerlaschen nach Norm versehen werden.",
+  "buyer": "Kreisausschuss des Vogelsbergkreises",
+  "country": "DEU",
+  "published": "2026-12-22",
+  "deadline": "",
+  "notice_type": "tender",
+  "cpv": [
+   "44613600"
+  ],
+  "value": "",
+  "winners": [],
+  "tender_id": "oev:045c76ab-3e7b-482f-a7f3-180765299210",
+  "procedure": "Open",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa pojemników",
+  "score": 4.0,
+  "matched": [
+   "Rollcontainer",
+   "CPV 44613600"
+  ],
+  "key": "oev:6d80426e-698b-44dd-a9cb-6577ea8fc459-01",
+  "first_seen": "2026-12-23"
+ },
  "oev:6dbc9fe7-aaa3-4e4c-b6ee-72e53d43653c-01": {
   "source": "oev",
   "source_id": "6dbc9fe7-aaa3-4e4c-b6ee-72e53d43653c-01",
@@ -6414,6 +6493,56 @@
   ],
   "key": "ted:893660-2026",
   "first_seen": "2026-12-22"
+ },
+ "ezamowienia:2026/BZP 00614472": {
+  "source": "ezamowienia",
+  "source_id": "2026/BZP 00614472",
+  "title": "Dostawa sprzętu w ramach zadania: Tworzenie i utrzymanie zasobów ochrony ludności na obszarze Gminy Korzenna, niezbędnych do realizacji zadań ochrony ludności i obrony cywilnej. Wydatki bieżące.",
+  "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df6072-b05a-bdbf-2a2b-3b0001dac5bd",
+  "description": "body { font-family: \"Calibri\", sans-serif; } span.normal { font-weight: 400 } .text-center { text-align: center } .bg-light { background-color: #F2F2F2 } * { box-sizing: border-box } .h1, h1 { font-size: 1.75rem } .h3, h3 { font-size: 11pt; font-weight: 700; margin-bottom: 1.25rem } .h1, h1 { font-size: 11pt; font-family: \"Arial\",sans-serif; } .h2, h2 { font-size: 12pt; font-family: \"Arial\",sans-serif; font-weight: bold; margin-bottom: 1.25rem } .p-3 { border: solid windowtext 1.0pt; background: #BFBFBF; padding: 0cm 5.4pt 0cm 5.4pt; } .mb-0 { margin-bottom: 0 !important } .mb-1 { margin-bottom: .5rem !important } .mb-2 { margin-bottom: 1rem !important } .mb-3 { margin-bottom: 1.5rem !important } .mb-4 { margin-bottom: 2rem !important } .mb-5 { margin-bottom: 2.5rem !important } .mb-6 { margin-bottom: 3rem !important } .mb-7 { margin-bottom: 3.5rem !important } .mb-8 { margin-bottom: 4rem !important } .mb-9 { margin-bottom: 4.5rem !important } .mb-10 { margin-bottom: 5rem !important } .mb-auto { margin-bottom: auto !important } Ogłoszenie nr 2026/BZP 00614472 z dnia 2026-12-22 .normal { color: black; } h1.title { } Ogłoszenie o wyniku postępowania Dostawy Dostawa sprzętu w ramach zadania: Tworzenie i utrzymanie zasobów ochrony ludności na obszarze Gminy Korzenna, niezbędnych do realizacji zadań ochrony ludności i obrony cywilnej. Wydatki bieżące. SEKCJA I - ZAMAWIAJĄCY 1.1.) Rola zamawiającego Postępowanie prowadzone jest samodzielnie przez zamawiającego 1.2.) Nazwa zamawiającego: GMINA KORZENNA 1.4) Krajowy Numer Identyfikacyjny: REGON 491892297 1.5) Adres zamawiającego 1.5.1.) Ulica: KORZENNA 325 1.5.2.) Miejscowość: Korzenna 1.5.3.) Kod pocztowy: 33-322 1.5.4.) Województwo: małopolskie 1.5.5.) Kraj: Polska 1.5.6.) Lokalizacja NUTS 3: PL218 - Nowosądecki 1.5.7.) Numer telefonu: 0 1.5.9.) Adres poczty elektronicznej: czechowski_bar@interia.pl 1.5.10.) Adres strony internetowej zamawiającego: www.korzenna.pl 1.6.) Adres strony internetowej prowadzonego postępowania: https://gminakorzenna.ezamawiajacy.pl/pn/KORZENNA/demand/333954/notice/public/details 1.7.) Rodzaj zamawiającego: Zamawiający publiczny - jednostka sektora finansów publicznych - jednostka samorządu terytorialnego 1.8.) Przedmiot działalności zamawiającego: Ogólne usługi publiczne SEKCJA II – INFORMACJE PODSTAWOWE 2.1.) Ogłoszenie dotyczy: Zamówienia publicznego 2.2.) Ogłoszenie dotyczy usług społecznych i innych szczególnych usług: Nie 2.3.) Nazwa zamówienia albo umowy ramowej: Dostawa sprzętu w ramach zadania: Tworzenie i utrzymanie zasobów ochrony ludności na obszarze Gminy Korzenna, niezbędnych do realizacji zadań ochrony ludności i obrony cywilnej. Wydatki bieżące. 2.4.) Identyfikator postępowania: ocds-148610-ecb0ddba-8815-47fe-bb52-7b07e812ca53 2.5.) Numer ogłoszenia: 2026/BZP 00614472 2.6.) Wersja ogłoszenia: 01 2.7.) Data ogłoszenia: 2026-12-22 2.8.) Zamówienie albo umowa ramowa zostały ujęte w planie postępowań: Nie 2.11.) Czy zamówienie albo umowa ramowa dotyczy projektu lu",
+  "buyer": "GMINA KORZENNA",
+  "country": "PL",
+  "published": "2026-12-22",
+  "deadline": "",
+  "notice_type": "TenderResultNotice",
+  "cpv": [
+   "34921100",
+   "39141100",
+   "39290000",
+   "39522530",
+   "39525300",
+   "39721321",
+   "43812000",
+   "44423200",
+   "44619500"
+  ],
+  "value": "",
+  "winners": [
+   "MARABUT Sp. z o.o.",
+   "SENTRO Sp. z o.o."
+  ],
+  "tender_id": "ocds-148610-ecb0ddba-8815-47fe-bb52-7b07e812ca53",
+  "procedure": "Zamówienie udzielane jest w trybie podstawowym na podstawie: art. 275 pkt 2 ustawy",
+  "estimated_value": "31 796 PLN",
+  "award_value": "2 049 PLN / 3 500 PLN",
+  "lowest_offer": "2 049 PLN / 3 500 PLN",
+  "highest_offer": "26 194 PLN / 3 937 PLN",
+  "offers": "4 / 3",
+  "criteria": [],
+  "duration": "do 2026-12-04",
+  "contract_date": "2026-12-04",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa pojemników",
+  "score": 3.5,
+  "matched": [
+   "wojsko / obronność",
+   "CPV 44619500"
+  ],
+  "key": "ezamowienia:2026/BZP 00614472",
+  "first_seen": "2026-12-23"
  },
  "oev:30119f52-e2db-461c-8b9b-afa98baab287-01": {
   "source": "oev",
@@ -13922,6 +14051,50 @@
   ],
   "key": "ezamowienia:2026/BZP 00592370",
   "first_seen": "2026-12-11"
+ },
+ "ezamowienia:2026/BZP 00615312": {
+  "source": "ezamowienia",
+  "source_id": "2026/BZP 00615312",
+  "title": "Odbiór, transport i zagospodarowanie odpadów wraz z dzierżawą pojemników i kontenerów dla SP ZOZ Sanatorium Uzdrowiskowego MSWiA w Kołobrzegu",
+  "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df60d8-53bb-43eb-2a2b-3b0001dacc32",
+  "description": "body { font-family: \"Calibri\", sans-serif; } span.normal { font-weight: 400 } .text-center { text-align: center } .bg-light { background-color: #F2F2F2 } * { box-sizing: border-box } .h1, h1 { font-size: 1.75rem } .h3, h3 { font-size: 11pt; font-weight: 700; margin-bottom: 1.25rem } .h1, h1 { font-size: 11pt; font-family: \"Arial\",sans-serif; } .h2, h2 { font-size: 12pt; font-family: \"Arial\",sans-serif; font-weight: bold; margin-bottom: 1.25rem } .p-3 { border: solid windowtext 1.0pt; background: #BFBFBF; padding: 0cm 5.4pt 0cm 5.4pt; } .mb-0 { margin-bottom: 0 !important } .mb-1 { margin-bottom: .5rem !important } .mb-2 { margin-bottom: 1rem !important } .mb-3 { margin-bottom: 1.5rem !important } .mb-4 { margin-bottom: 2rem !important } .mb-5 { margin-bottom: 2.5rem !important } .mb-6 { margin-bottom: 3rem !important } .mb-7 { margin-bottom: 3.5rem !important } .mb-8 { margin-bottom: 4rem !important } .mb-9 { margin-bottom: 4.5rem !important } .mb-10 { margin-bottom: 5rem !important } .mb-auto { margin-bottom: auto !important } Ogłoszenie nr 2026/BZP 00615312 z dnia 2026-12-23 .normal { color: black; } h1.title { } Ogłoszenie o wyniku postępowania Usługi Odbiór, transport i zagospodarowanie odpadów wraz z dzierżawą pojemników i kontenerów dla SP ZOZ Sanatorium Uzdrowiskowego MSWiA w Kołobrzegu SEKCJA I - ZAMAWIAJĄCY 1.1.) Rola zamawiającego Postępowanie prowadzone jest samodzielnie przez zamawiającego 1.2.) Nazwa zamawiającego: SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ SANATORIUM UZDROWISKOWE MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJIW KOŁOBRZEGU 1.4) Krajowy Numer Identyfikacyjny: REGON 330904944 1.5) Adres zamawiającego 1.5.1.) Ulica: ul. Portowa 22 1.5.2.) Miejscowość: Kołobrzeg 1.5.3.) Kod pocztowy: 78-100 1.5.4.) Województwo: zachodniopomorskie 1.5.5.) Kraj: Polska 1.5.6.) Lokalizacja NUTS 3: PL426 - Koszaliński 1.5.7.) Numer telefonu: 94 3544620 1.5.9.) Adres poczty elektronicznej: a.stawska@mswia.kolobrzeg.pl 1.5.10.) Adres strony internetowej zamawiającego: https://mswia.kolobrzeg.pl/ 1.6.) Adres strony internetowej prowadzonego postępowania: https://platformazakupowa.pl/pn/mswia.kolobrzeg/proceedings 1.7.) Rodzaj zamawiającego: Zamawiający publiczny - jednostka sektora finansów publicznych - samodzielny publiczny zakład opieki zdrowotnej 1.8.) Przedmiot działalności zamawiającego: Zdrowie SEKCJA II – INFORMACJE PODSTAWOWE 2.1.) Ogłoszenie dotyczy: Zamówienia publicznego 2.2.) Ogłoszenie dotyczy usług społecznych i innych szczególnych usług: Nie 2.3.) Nazwa zamówienia albo umowy ramowej: Odbiór, transport i zagospodarowanie odpadów wraz z dzierżawą pojemników i kontenerów dla SP ZOZ Sanatorium Uzdrowiskowego MSWiA w Kołobrzegu 2.4.) Identyfikator postępowania: ocds-148610-44fe9257-3fcb-40cb-85a2-aca7f9b07caf 2.5.) Numer ogłoszenia: 2026/BZP 00615312 2.6.) Wersja ogłoszenia: 01 2.7.) Data ogłoszenia: 2026-12-23 2.8.) Zamówienie albo umowa ramowa zostały ujęte w planie postępowań: Tak 2.9.) Numer planu postępowań w BZP: 2026/BZP 0",
+  "buyer": "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ SANATORIUM UZDROWISKOWE MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJIW KOŁOBRZEGU",
+  "country": "PL",
+  "published": "2026-12-23",
+  "deadline": "",
+  "notice_type": "TenderResultNotice",
+  "cpv": [
+   "90500000",
+   "90510000",
+   "90511000",
+   "90512000",
+   "90513000"
+  ],
+  "value": "",
+  "winners": [
+   "Miejski Zakład Zieleni, Dróg i Ochrony Środowiska w Kołobrzegu Sp. z o.o."
+  ],
+  "tender_id": "ocds-148610-44fe9257-3fcb-40cb-85a2-aca7f9b07caf",
+  "procedure": "Zamówienie udzielane jest w trybie podstawowym na podstawie: art. 275 pkt 2 ustawy",
+  "estimated_value": "",
+  "award_value": "407 927 PLN",
+  "lowest_offer": "407 927 PLN",
+  "highest_offer": "407 927 PLN",
+  "offers": "1",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "2026-12-22",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "pooling / zarządzanie flotą / wynajem",
+  "score": 3.0,
+  "matched": [
+   "dzierżawa pojemników"
+  ],
+  "key": "ezamowienia:2026/BZP 00615312",
+  "first_seen": "2026-12-23"
  },
  "oev:09b5569c-e82f-4c7c-8226-1184a45ff96f-01": {
   "source": "oev",

@@ -589,6 +589,55 @@
   "key": "ted:892112-2026",
   "first_seen": "2026-12-22"
  },
+ "ezamowienia:2026/BZP 00614616": {
+  "source": "ezamowienia",
+  "source_id": "2026/BZP 00614616",
+  "title": "Przebudowa i dostosowanie budynku zakładu produkcji wody mineralnej Buskowianka do potrzeb uruchomienia linii produkcyjnej do rozlewu naturalnej wody mineralnej do butelek szklanych– II postępowanie",
+  "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df60c3-5082-7c61-2a2b-3b0001dac8f8",
+  "description": "body { font-family: \"Calibri\", sans-serif; } span.normal { font-weight: 400 } .text-center { text-align: center } .bg-light { background-color: #F2F2F2 } * { box-sizing: border-box } .h1, h1 { font-size: 1.75rem } .h3, h3 { font-size: 11pt; font-weight: 700; margin-bottom: 1.25rem } .h1, h1 { font-size: 11pt; font-family: \"Arial\",sans-serif; } .h2, h2 { font-size: 12pt; font-family: \"Arial\",sans-serif; font-weight: bold; margin-bottom: 1.25rem } .p-3 { border: solid windowtext 1.0pt; background: #BFBFBF; padding: 0cm 5.4pt 0cm 5.4pt; } .mb-0 { margin-bottom: 0 !important } .mb-1 { margin-bottom: .5rem !important } .mb-2 { margin-bottom: 1rem !important } .mb-3 { margin-bottom: 1.5rem !important } .mb-4 { margin-bottom: 2rem !important } .mb-5 { margin-bottom: 2.5rem !important } .mb-6 { margin-bottom: 3rem !important } .mb-7 { margin-bottom: 3.5rem !important } .mb-8 { margin-bottom: 4rem !important } .mb-9 { margin-bottom: 4.5rem !important } .mb-10 { margin-bottom: 5rem !important } .mb-auto { margin-bottom: auto !important } Ogłoszenie nr 2026/BZP 00614616 z dnia 2026-12-23 .normal { color: black; } h1.title { } Ogłoszenie o wyniku postępowania Roboty budowlane Przebudowa i dostosowanie budynku zakładu produkcji wody mineralnej Buskowianka do potrzeb uruchomienia linii produkcyjnej do rozlewu naturalnej wody mineralnej do butelek szklanych– II postępowanie SEKCJA I - ZAMAWIAJĄCY 1.1.) Rola zamawiającego Postępowanie prowadzone jest samodzielnie przez zamawiającego 1.2.) Nazwa zamawiającego: &#34;Uzdrowisko Busko-Zdrój&#34; S.A. 1.4) Krajowy Numer Identyfikacyjny: REGON 000288165 1.5) Adres zamawiającego 1.5.1.) Ulica: Gen. F. Rzewuskiego 1 1.5.2.) Miejscowość: Busko-Zdrój 1.5.3.) Kod pocztowy: 28-100 1.5.4.) Województwo: świętokrzyskie 1.5.5.) Kraj: Polska 1.5.6.) Lokalizacja NUTS 3: PL722 - Sandomiersko-jędrzejowski 1.5.9.) Adres poczty elektronicznej: zamowienia@ubz.pl 1.5.10.) Adres strony internetowej zamawiającego: http://www.ubz.pl 1.6.) Adres strony internetowej prowadzonego postępowania: https://ubz.ezamawiajacy.pl/servlet/HomeServlet 1.7.) Rodzaj zamawiającego: Zamawiający publiczny - inny zamawiający Spółka Akcyjna 1.8.) Przedmiot działalności zamawiającego: Zdrowie SEKCJA II – INFORMACJE PODSTAWOWE 2.1.) Ogłoszenie dotyczy: Zamówienia publicznego 2.2.) Ogłoszenie dotyczy usług społecznych i innych szczególnych usług: Nie 2.3.) Nazwa zamówienia albo umowy ramowej: Przebudowa i dostosowanie budynku zakładu produkcji wody mineralnej Buskowianka do potrzeb uruchomienia linii produkcyjnej do rozlewu naturalnej wody mineralnej do butelek szklanych– II postępowanie 2.4.) Identyfikator postępowania: ocds-148610-e11fbdb8-483a-49cd-9a91-e5354338fbd0 2.5.) Numer ogłoszenia: 2026/BZP 00614616 2.6.) Wersja ogłoszenia: 01 2.7.) Data ogłoszenia: 2026-12-23 2.8.) Zamówienie albo umowa ramowa zostały ujęte w planie postępowań: Nie 2.11.) Czy zamówienie albo umowa ramowa dotyczy projektu lub programu współfinansowanego ze środków Unii Europejskiej: N",
+  "buyer": "\"Uzdrowisko Busko-Zdrój\" S.A.",
+  "country": "PL",
+  "published": "2026-12-23",
+  "deadline": "",
+  "notice_type": "TenderResultNotice",
+  "cpv": [
+   "45000000",
+   "45231300",
+   "45310000",
+   "45330000",
+   "45331200",
+   "45333000",
+   "71320000"
+  ],
+  "value": "",
+  "winners": [
+   "PPIB Sp. z o. o."
+  ],
+  "tender_id": "ocds-148610-e11fbdb8-483a-49cd-9a91-e5354338fbd0",
+  "procedure": "Zamówienie udzielane jest w trybie podstawowym na podstawie: art. 275 pkt 2 ustawy",
+  "estimated_value": "",
+  "award_value": "2 178 500 PLN",
+  "lowest_offer": "2 178 500 PLN",
+  "highest_offer": "2 350 000 PLN",
+  "offers": "2",
+  "criteria": [],
+  "duration": "6 miesiące",
+  "contract_date": "2026-11-06",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "linia rozlewnicza (kontekst)",
+  "score": 3.5,
+  "matched": [
+   "linia do rozlewu",
+   "rozlewni wody",
+   "PET / butelki",
+   "-wody mineralnej"
+  ],
+  "key": "ezamowienia:2026/BZP 00614616",
+  "first_seen": "2026-12-23"
+ },
  "bk:263847": {
   "source": "bk",
   "source_id": "263847",

@@ -7550,6 +7550,89 @@
   "key": "ezamowienia:2026/BZP 00611360",
   "first_seen": "2026-12-22"
  },
+ "ezamowienia:2026/BZP 00613788": {
+  "source": "ezamowienia",
+  "source_id": "2026/BZP 00613788",
+  "title": "Zakup wyposażenia i sprzętu w ramach krajowego Programu ochrony ludności i obrony cywilnej na lata 2025–2026: Uzupełnienie wyposażenia magazynu OLiOC - zapory przeciwpowodziowe- 100 sztuk.",
+  "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df602c-1a54-f32d-2a2b-3b0001dac268",
+  "description": "body { font-family: \"Calibri\", sans-serif; } span.normal { font-weight: 400 } .text-center { text-align: center } .bg-light { background-color: #F2F2F2 } * { box-sizing: border-box } .h1, h1 { font-size: 1.75rem } .h3, h3 { font-size: 11pt; font-weight: 700; margin-bottom: 1.25rem } .h1, h1 { font-size: 11pt; font-family: \"Arial\",sans-serif; } .h2, h2 { font-size: 12pt; font-family: \"Arial\",sans-serif; font-weight: bold; margin-bottom: 1.25rem } .p-3 { border: solid windowtext 1.0pt; background: #BFBFBF; padding: 0cm 5.4pt 0cm 5.4pt; } .mb-0 { margin-bottom: 0 !important } .mb-1 { margin-bottom: .5rem !important } .mb-2 { margin-bottom: 1rem !important } .mb-3 { margin-bottom: 1.5rem !important } .mb-4 { margin-bottom: 2rem !important } .mb-5 { margin-bottom: 2.5rem !important } .mb-6 { margin-bottom: 3rem !important } .mb-7 { margin-bottom: 3.5rem !important } .mb-8 { margin-bottom: 4rem !important } .mb-9 { margin-bottom: 4.5rem !important } .mb-10 { margin-bottom: 5rem !important } .mb-auto { margin-bottom: auto !important } Ogłoszenie nr 2026/BZP 00613788 z dnia 2026-12-22 .normal { color: black; } h1.title { } Ogłoszenie o wyniku postępowania Dostawy Zakup wyposażenia i sprzętu w ramach krajowego Programu ochrony ludności i obrony cywilnej na lata 2025–2026: Uzupełnienie wyposażenia magazynu OLiOC - zapory przeciwpowodziowe- 100 sztuk. SEKCJA I - ZAMAWIAJĄCY 1.1.) Rola zamawiającego Postępowanie prowadzone jest samodzielnie przez zamawiającego 1.2.) Nazwa zamawiającego: GMINA MIEDŹNA 1.4) Krajowy Numer Identyfikacyjny: REGON 276258291 1.5) Adres zamawiającego 1.5.1.) Ulica: ul. Wiejska 131 1.5.2.) Miejscowość: Miedźna 1.5.3.) Kod pocztowy: 43-227 1.5.4.) Województwo: śląskie 1.5.5.) Kraj: Polska 1.5.6.) Lokalizacja NUTS 3: PL22C - Tyski 1.5.9.) Adres poczty elektronicznej: zp@miedzna.pl 1.5.10.) Adres strony internetowej zamawiającego: www.miedzna.pl 1.6.) Adres strony internetowej prowadzonego postępowania: https://miedzna.logintrade.net/zapytania_email,239710,4a8203339fd6afcb333a7faefac0e6af.html 1.7.) Rodzaj zamawiającego: Zamawiający publiczny - jednostka sektora finansów publicznych - jednostka samorządu terytorialnego 1.8.) Przedmiot działalności zamawiającego: Ogólne usługi publiczne SEKCJA II – INFORMACJE PODSTAWOWE 2.1.) Ogłoszenie dotyczy: Zamówienia publicznego 2.2.) Ogłoszenie dotyczy usług społecznych i innych szczególnych usług: Nie 2.3.) Nazwa zamówienia albo umowy ramowej: Zakup wyposażenia i sprzętu w ramach krajowego Programu ochrony ludności i obrony cywilnej na lata 2025–2026: Uzupełnienie wyposażenia magazynu OLiOC - zapory przeciwpowodziowe- 100 sztuk. 2.4.) Identyfikator postępowania: ocds-148610-d87d48ea-6e60-42f5-9d1f-f3b2243f8e59 2.5.) Numer ogłoszenia: 2026/BZP 00613788 2.6.) Wersja ogłoszenia: 01 2.7.) Data ogłoszenia: 2026-12-22 2.8.) Zamówienie albo umowa ramowa zostały ujęte w planie postępowań: Tak 2.9.) Numer planu postępowań w BZP: 2026/BZP 00034618/11/P 2.10.) Identyfikator pozycji planu postępowań: 1.2.5 Z",
+  "buyer": "GMINA MIEDŹNA",
+  "country": "PL",
+  "published": "2026-12-22",
+  "deadline": "",
+  "notice_type": "TenderResultNotice",
+  "cpv": [
+   "44212382",
+   "44212383"
+  ],
+  "value": "",
+  "winners": [
+   "P.U.H KING STEN TRANS"
+  ],
+  "tender_id": "ocds-148610-d87d48ea-6e60-42f5-9d1f-f3b2243f8e59",
+  "procedure": "Zamówienie udzielane jest w trybie podstawowym na podstawie: art. 275 pkt 1 ustawy",
+  "estimated_value": "",
+  "award_value": "134 999 PLN",
+  "lowest_offer": "134 999 PLN",
+  "highest_offer": "881 014 PLN",
+  "offers": "22",
+  "criteria": [],
+  "duration": "do 2026-11-30",
+  "contract_date": "2026-10-14",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "regały / wyposażenie magazynu",
+  "score": 4.5,
+  "matched": [
+   "wyposażenie magazynu",
+   "zamykane / do przechowywania sprzętu"
+  ],
+  "key": "ezamowienia:2026/BZP 00613788",
+  "first_seen": "2026-12-23"
+ },
+ "ezamowienia:2026/BZP 00615033": {
+  "source": "ezamowienia",
+  "source_id": "2026/BZP 00615033",
+  "title": "Naprawa i konserwacja sprzętu kuchennego – gastronomicznego, chłodniczego, grzewczego, myjącego i polowego oraz badań rezystancji \nna potrzeby 43 WOG.",
+  "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df60d0-42a9-385c-2a2b-3b0001dacadc",
+  "description": "body { font-family: \"Calibri\", sans-serif; } span.normal { font-weight: 400 } .text-center { text-align: center } .bg-light { background-color: #F2F2F2 } * { box-sizing: border-box } .h1, h1 { font-size: 1.75rem } .h3, h3 { font-size: 11pt; font-weight: 700; margin-bottom: 1.25rem } .h1, h1 { font-size: 11pt; font-family: \"Arial\",sans-serif; } .h2, h2 { font-size: 12pt; font-family: \"Arial\",sans-serif; font-weight: bold; margin-bottom: 1.25rem } .p-3 { border: solid windowtext 1.0pt; background: #BFBFBF; padding: 0cm 5.4pt 0cm 5.4pt; } .mb-0 { margin-bottom: 0 !important } .mb-1 { margin-bottom: .5rem !important } .mb-2 { margin-bottom: 1rem !important } .mb-3 { margin-bottom: 1.5rem !important } .mb-4 { margin-bottom: 2rem !important } .mb-5 { margin-bottom: 2.5rem !important } .mb-6 { margin-bottom: 3rem !important } .mb-7 { margin-bottom: 3.5rem !important } .mb-8 { margin-bottom: 4rem !important } .mb-9 { margin-bottom: 4.5rem !important } .mb-10 { margin-bottom: 5rem !important } .mb-auto { margin-bottom: auto !important } Ogłoszenie nr 2026/BZP 00615033 z dnia 2026-12-23 .normal { color: black; } h1.title { } Ogłoszenie o zamówieniu Usługi Naprawa i konserwacja sprzętu kuchennego – gastronomicznego, chłodniczego, grzewczego, myjącego i polowego oraz badań rezystancji na potrzeby 43 WOG. SEKCJA I - ZAMAWIAJĄCY 1.1.) Rola zamawiającego Postępowanie prowadzone jest samodzielnie przez zamawiającego 1.2.) Nazwa zamawiającego: 43 WOJSKOWY ODDZIAŁ GOSPODARCZY 1.4) Krajowy Numer Identyfikacyjny: REGON 021509084 1.5) Adres zamawiającego 1.5.1.) Ulica: Saperska 2 1.5.2.) Miejscowość: Świętoszów 1.5.3.) Kod pocztowy: 59-726 1.5.4.) Województwo: dolnośląskie 1.5.5.) Kraj: Polska 1.5.6.) Lokalizacja NUTS 3: PL515 - Jeleniogórski 1.5.9.) Adres poczty elektronicznej: 43wog.szp@ron.mil.pl 1.5.10.) Adres strony internetowej zamawiającego: https://43wog.wp.mil.pl/pl/ 1.6.) Rodzaj zamawiającego: Zamawiający publiczny - jednostka sektora finansów publicznych - jednostka budżetowa 1.7.) Przedmiot działalności zamawiającego: Ogólne usługi publiczne SEKCJA II – INFORMACJE PODSTAWOWE 2.1.) Ogłoszenie dotyczy: Zamówienia publicznego 2.2.) Ogłoszenie dotyczy usług społecznych i innych szczególnych usług: Nie 2.3.) Nazwa zamówienia albo umowy ramowej: Naprawa i konserwacja sprzętu kuchennego – gastronomicznego, chłodniczego, grzewczego, myjącego i polowego oraz badań rezystancji na potrzeby 43 WOG. 2.4.) Identyfikator postępowania: ocds-148610-803a9ee4-9a76-49aa-ae48-3bc991286bbd 2.5.) Numer ogłoszenia: 2026/BZP 00615033 2.6.) Wersja ogłoszenia: 01 2.7.) Data ogłoszenia: 2026-12-23 2.8.) Zamówienie albo umowa ramowa zostały ujęte w planie postępowań: Nie 2.11.) O udzielenie zamówienia mogą ubiegać się wyłącznie wykonawcy, o których mowa w art. 94 ustawy: Nie 2.14.) Czy zamówienie albo umowa ramowa dotyczy projektu lub programu współfinansowanego ze środków Unii Europejskiej: Nie 2.16.) Tryb udzielenia zamówienia wraz z podstawą prawną Zamówienie udzielane jest w tryb",
+  "buyer": "43 WOJSKOWY ODDZIAŁ GOSPODARCZY",
+  "country": "PL",
+  "published": "2026-12-23",
+  "deadline": "2027-01-04T07:00",
+  "notice_type": "ContractNotice",
+  "cpv": [
+   "50000000"
+  ],
+  "value": "",
+  "winners": [],
+  "tender_id": "ocds-148610-803a9ee4-9a76-49aa-ae48-3bc991286bbd",
+  "procedure": "Zamówienie udzielane jest w trybie podstawowym na podstawie: art. 275 pkt 1 ustawy",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [
+   "Cena 100"
+  ],
+  "duration": "do 2027-12-31",
+  "contract_date": "",
+  "framework": "",
+  "deposit": "Nie",
+  "conditions": "Nie 5.5.) Zamawiający wymaga złożenia oświadczenia, o którym mowa w art.125 ust. 1 ustawy: Tak",
+  "winner_info": [],
+  "kind": "naprawa / regeneracja",
+  "score": 4.5,
+  "matched": [
+   "zamawiający wojskowy / obronny",
+   "zamykane / do przechowywania sprzętu"
+  ],
+  "key": "ezamowienia:2026/BZP 00615033",
+  "first_seen": "2026-12-23"
+ },
  "oev:01cb5448-8de2-4c02-8a96-4c6fc2a7e743-01": {
   "source": "oev",
   "source_id": "01cb5448-8de2-4c02-8a96-4c6fc2a7e743-01",
