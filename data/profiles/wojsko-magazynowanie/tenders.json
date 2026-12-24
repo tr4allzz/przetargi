@@ -19404,6 +19404,47 @@
   "key": "oev:bf20b8b0-ec95-4de6-a5c6-f9767970fa42-01",
   "first_seen": "2026-12-08"
  },
+ "oev:bf7613a3-fc3f-4fa8-8519-207579b8f171-01": {
+  "source": "oev",
+  "source_id": "bf7613a3-fc3f-4fa8-8519-207579b8f171-01",
+  "title": "6003120152-BAAINBw E2.3V TV153",
+  "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=bf7613a3-fc3f-4fa8-8519-207579b8f171&noticeVersion=01",
+  "description": "6003120152-BAAINBw E2.3V TV153 6003120152-BAAINBw E2.3V TV153 Beschaffung von 500 EA Notlaufeinsätzen/Luftreifen (2630-12-364-2135)",
+  "buyer": "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr",
+  "country": "DEU",
+  "published": "2026-12-23",
+  "deadline": "",
+  "notice_type": "award",
+  "cpv": [
+   "35400000"
+  ],
+  "value": "",
+  "winners": [
+   "Hutchinson GmbH"
+  ],
+  "tender_id": "oev:e5181203-a1e8-4317-8331-159ccf6c3c47",
+  "procedure": "Restricted",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "1",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa",
+  "score": 4.0,
+  "matched": [
+   "zamawiający wojskowy / obronny",
+   "zamykane / do przechowywania sprzętu"
+  ],
+  "key": "oev:bf7613a3-fc3f-4fa8-8519-207579b8f171-01",
+  "first_seen": "2026-12-24"
+ },
  "oev:c28c4802-c46f-4d01-a134-5defce851c11-01": {
   "source": "oev",
   "source_id": "c28c4802-c46f-4d01-a134-5defce851c11-01",

@@ -638,6 +638,45 @@
   "key": "ezamowienia:2026/BZP 00614616",
   "first_seen": "2026-12-23"
  },
+ "ted:900541-2026": {
+  "source": "ted",
+  "source_id": "900541-2026",
+  "title": "Unité d'embouteillage d'eau de Hamoir : Changement de moule de soufflage de préformes en PET pour le passage au format 5 litres",
+  "url": "https://ted.europa.eu/en/notice/-/detail/900541-2026",
+  "description": "La Compagnie Intercommunale Liégeoise des Eaux (CILE) consulte le marché avant de lancer un marché public portant sur un nouveau moule de soufflage de préformes en PET, première étape de l'adaptation de sa ligne d'embouteillage d'eau du format 10 litres au format 5 litres.",
+  "buyer": "Compagnie Intercommunale Liégeoise des Eaux",
+  "country": "BEL",
+  "published": "2026-12-24",
+  "deadline": "",
+  "notice_type": "pmc",
+  "cpv": [
+   "42994200"
+  ],
+  "value": "",
+  "winners": [],
+  "tender_id": "",
+  "procedure": "",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "linia rozlewnicza (kontekst)",
+  "score": 3.5,
+  "matched": [
+   "ligne d'embouteillage",
+   "PET / butelki"
+  ],
+  "key": "ted:900541-2026",
+  "first_seen": "2026-12-24"
+ },
  "bk:263847": {
   "source": "bk",
   "source_id": "263847",

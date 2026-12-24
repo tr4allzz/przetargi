@@ -2,10 +2,10 @@
 
 > **W skrócie**
 > - Otwarte przetargi: **1** — najbliższy termin: **25.01.2027** (Tirol Kliniken GmbH)
-> - Trafne zlecenia freelance: **21** (z ostatnich 7 dni: **3**)
+> - Trafne zlecenia freelance: **21** (z ostatnich 7 dni: **2**)
 > - Wyniki CSV do wyceny: **5** · czeka na wynik: **9**
 
-<sub>Otwarte: **1** · zlecenia freelance: **60** · zamknięte CSV: **14**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **16**</sub>
+<sub>Otwarte: **1** · zlecenia freelance: **61** · zamknięte CSV: **14**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **16**</sub>
 
 ## 1. Otwarte przetargi
 
@@ -13,7 +13,7 @@
 
 #### [IT- und QM-Dienstleistungen](https://ted.europa.eu/en/notice/-/detail/878082-2026)
 
-**Tirol Kliniken GmbH** · AT · termin ofert: **25.01.2027** (**za 33 dni**) · score 10.0
+**Tirol Kliniken GmbH** · AT · termin ofert: **25.01.2027** (**za 32 dni**) · score 10.0
 
 - Wartość szacunkowa: 8 000 000 EUR
 - Tryb: ograniczony
@@ -52,10 +52,11 @@
 | [1085301 Senior CSV-Spezialist Pharma](https://www.freelancermap.de/projekt/1085301-senior-csv-spezialist-pharma) | SOLCOM GmbH | kontrakt · Zell (Kanton Luzern) | start: 30.11.2026 | 10.11.2026 |
 | [Senior GXP Consultant](https://www.freelancermap.de/projekt/senior-gxp-consultant) | Computer Futures, ein Geschäf… | kontrakt · München, 100% remote | start: ab sofort | 09.11.2026 |
 
-<details><summary>Słabiej dopasowane (39)</summary>
+<details><summary>Słabiej dopasowane (40)</summary>
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
+| [Freelance MBR Designer – PharmaSuite / EU Remote](https://www.freelancermap.de/projekt/freelance-mbr-designer-pharmasuite-eu-remote) | JCW Search GmbH | kontrakt · Hessen, 100% remote | 12 mies. | 23.12.2026 |
 | [Junior CPV / Quality Engineer (m/w/d) / Pharma /](https://www.freelancermap.de/projekt/junior-cpv-quality-engineer-m-w-d-pharma) | NXT Hero GmbH | kontrakt · Rhein-Main-Gebiet | start: ab sofort | 22.12.2026 |
 | [Interim Head of IT / CIO – IT Carve-out Pharma (m/w/d)](https://www.freelancermap.de/projekt/interim-head-of-it-cio-it-carve-out-pharma-m-w-d) | freelance.de GmbH | kontrakt · Ulm, remote 80% | 6 mies. | 22.12.2026 |
 | [MSAT Visual Inspection Process Engineer (m/w/d) / Pharma](https://www.freelancermap.de/projekt/msat-visual-inspection-process-engineer-m-w-d-pharma) | NXT Hero GmbH | kontrakt · Rhein-Main-Gebiet | start: ab sofort | 22.12.2026 |
@@ -250,7 +251,7 @@
 
 | Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
 |---|---:|---:|---:|---:|---:|---:|
-| DE | · | 60 | 4 | 9 | 8 | **81** |
+| DE | · | 61 | 4 | 9 | 8 | **82** |
 | PL | · | · | 7 | 3 | 4 | **14** |
 | CH | · | · | 1 | 2 | 1 | **4** |
 | BE | · | · | · | 1 | 2 | **3** |

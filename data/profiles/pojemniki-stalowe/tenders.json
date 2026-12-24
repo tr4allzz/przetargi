@@ -6494,6 +6494,51 @@
   "key": "ted:893660-2026",
   "first_seen": "2026-12-22"
  },
+ "ted:900369-2026": {
+  "source": "ted",
+  "source_id": "900369-2026",
+  "title": "SW-KatS Rollcontainer für Fachdienstausstattung",
+  "url": "https://ted.europa.eu/en/notice/-/detail/900369-2026",
+  "description": "Gegenstand der Lieferung sind 243 Sätze Rollcontainer. 1 Satz besteht aus 4 Stück Rollcontainer Schlauchverlegung und 1 Stück Rollcontainer feuerwehrtechnische Ausstattung.",
+  "buyer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium des Innern, vertreten durch das Beschaffungsamt des BMI",
+  "country": "DEU",
+  "published": "2026-12-24",
+  "deadline": "",
+  "notice_type": "can-standard",
+  "cpv": [
+   "44613600"
+  ],
+  "value": "",
+  "winners": [
+   "MUNK Group"
+  ],
+  "tender_id": "",
+  "procedure": "otwarty",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "7",
+  "criteria": [
+   "Preis"
+  ],
+  "duration": "36 month",
+  "contract_date": "2026-12-15",
+  "framework": "nie",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [
+   "DEU, large"
+  ],
+  "kind": "dostawa pojemników",
+  "score": 4.0,
+  "matched": [
+   "Rollcontainer",
+   "CPV 44613600"
+  ],
+  "key": "ted:900369-2026",
+  "first_seen": "2026-12-24"
+ },
  "ezamowienia:2026/BZP 00614472": {
   "source": "ezamowienia",
   "source_id": "2026/BZP 00614472",
