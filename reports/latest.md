@@ -1,13 +1,13 @@
-# Przetargi GxP/CSV — 2026-12-24
+# Przetargi GxP/CSV — 2026-12-25
 
-Nowe dziś (wszystkie przebiegi): **1**, w tym z ostatniego przebiegu: **1** (okno 2 dni).
+Nowe dziś (wszystkie przebiegi): **0**, w tym z ostatniego przebiegu: **0** (okno 2 dni).
 
 > **W skrócie**
 > - Otwarte przetargi: **0**
 > - Trafne zlecenia freelance: **0** (z ostatnich 7 dni: **0**)
 > - Wyniki CSV do wyceny: **0** · czeka na wynik: **0**
 
-<sub>Otwarte: **0** · zlecenia freelance: **1** · zamknięte CSV: **0**, z czego z wynikiem: **0** · sprzęt i serwis: **0** · inne: **0**</sub>
+<sub>Otwarte: **0** · zlecenia freelance: **0** · zamknięte CSV: **0**, z czego z wynikiem: **0** · sprzęt i serwis: **0** · inne: **0**</sub>
 
 ## 1. Otwarte przetargi
 
@@ -17,13 +17,7 @@ _Brak otwartych._
 
 <sub>Ogłoszenia z portali freelance, nie przetargi: zwykle pośrednik, bez terminu — liczy się szybka odpowiedź. Najnowsze na górze.</sub>
 
-<details><summary>Słabiej dopasowane (1)</summary>
-
-| Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
-|---|---|---|---|---|
-| [Freelance MBR Designer – PharmaSuite / EU Remote](https://www.freelancermap.de/projekt/freelance-mbr-designer-pharmasuite-eu-remote) | JCW Search GmbH | kontrakt · Hessen, 100% remote | 12 mies. | 23.12.2026 |
-
-</details>
+_Brak._
 
 ## 3. Wyniki CSV — do wyceny
 
@@ -50,19 +44,17 @@ _Brak._
 
 <details><summary>Podsumowanie wg kraju i status źródeł</summary>
 
-| Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
-|---|---:|---:|---:|---:|---:|---:|
-| DE | · | 1 | · | · | · | **1** |
+_Brak danych._
 
 **Status źródeł (ostatni przebieg):**
 
 - **ted**: ok — przeskanowano 1, istotnych 0, nowych 0 (okno 2 dni)
-- **oev**: ok — przeskanowano 1692, istotnych 0, nowych 0 (okno 2 dni)
+- **oev**: ok — przeskanowano 1608, istotnych 0, nowych 0 (okno 2 dni)
 - **simap**: ok — przeskanowano 2, istotnych 0, nowych 0 (okno 2 dni)
-- **boamp**: ok — przeskanowano 79, istotnych 0, nowych 0 (okno 2 dni)
-- **contracts_finder**: ok — przeskanowano 202, istotnych 0, nowych 0 (okno 2 dni)
-- **ezamowienia**: ok — przeskanowano 1888, istotnych 0, nowych 0 (okno 2 dni)
-- **bk**: ok — przeskanowano 90, istotnych 0, nowych 0 (okno 2 dni)
-- **freelancermap**: ok — przeskanowano 43, istotnych 6, nowych 1 (okno 2 dni)
+- **boamp**: ok — przeskanowano 62, istotnych 0, nowych 0 (okno 2 dni)
+- **contracts_finder**: ok — przeskanowano 76, istotnych 0, nowych 0 (okno 2 dni)
+- **ezamowienia**: ok — przeskanowano 768, istotnych 0, nowych 0 (okno 2 dni)
+- **bk**: ok — przeskanowano 41, istotnych 0, nowych 0 (okno 2 dni)
+- **freelancermap**: ok — przeskanowano 21, istotnych 2, nowych 0 (okno 2 dni)
 
 </details>

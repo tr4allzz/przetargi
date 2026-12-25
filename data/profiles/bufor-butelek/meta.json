@@ -2,16 +2,16 @@
  "slug": "bufor-butelek",
  "name": "Offline bottle buffer / process buffer system (PET, FMCG)",
  "description": "Offline bufor procesowy butelek (Elkom Bottle System) między wydmuchiwaniem butelek PET a linią rozlewniczą: buforowanie i akumulacja pustych butelek poza linią, magazyn buforowy, systemy buforowe dla rozlewni napojów, wody, nabiału, chemii gospodarczej i FMCG. Kupujący: rozlewnie i producenci FMCG, w tym firmy realizujące projekty z dofinansowaniem UE (Baza Konkurencyjności).",
- "run": "2026-12-24",
+ "run": "2026-12-25",
  "stats": {
-  "ted": "ok — przeskanowano 6, istotnych 2, nowych 1 (okno 2 dni)",
-  "oev": "ok — przeskanowano 1692, istotnych 0, nowych 0 (okno 2 dni)",
+  "ted": "ok — przeskanowano 4, istotnych 1, nowych 0 (okno 2 dni)",
+  "oev": "ok — przeskanowano 1608, istotnych 0, nowych 0 (okno 2 dni)",
   "simap": "ok — przeskanowano 0, istotnych 0, nowych 0 (okno 2 dni)",
   "boamp": "ok — przeskanowano 0, istotnych 0, nowych 0 (okno 2 dni)",
-  "contracts_finder": "ok — przeskanowano 202, istotnych 0, nowych 0 (okno 2 dni)",
-  "ezamowienia": "ok — przeskanowano 1888, istotnych 1, nowych 0 (okno 2 dni)",
-  "bk": "ok — przeskanowano 63, istotnych 0, nowych 0 (okno 2 dni)"
+  "contracts_finder": "ok — przeskanowano 76, istotnych 0, nowych 0 (okno 2 dni)",
+  "ezamowienia": "ok — przeskanowano 768, istotnych 1, nowych 0 (okno 2 dni)",
+  "bk": "ok — przeskanowano 37, istotnych 0, nowych 0 (okno 2 dni)"
  },
- "new": 1,
+ "new": 0,
  "count": 27
 }

@@ -4118,6 +4118,47 @@
   "key": "oev:26017308-1",
   "first_seen": "2026-12-08"
  },
+ "oev:2f3030a2-256b-4592-9df1-5149d6ec59af-01": {
+  "source": "oev",
+  "source_id": "2f3030a2-256b-4592-9df1-5149d6ec59af-01",
+  "title": "SW-KatS Rollcontainer für Fachdienstausstattung",
+  "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=2f3030a2-256b-4592-9df1-5149d6ec59af&noticeVersion=01",
+  "description": "Lieferung von  243 Satz Rollcontainer für Fachdienstausstattung SW-KatS SW-KatS Rollcontainer für Fachdienstausstattung Gegenstand der Lieferung sind 243 Sätze Rollcontainer. 1 Satz besteht aus 4 Stück Rollcontainer Schlauchverlegung und 1 Stück Rollcontainer feuerwehrtechnische Ausstattung.",
+  "buyer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium des Innern, vertreten durch das Beschaffungsamt des BMI",
+  "country": "DEU",
+  "published": "2026-12-24",
+  "deadline": "",
+  "notice_type": "award",
+  "cpv": [
+   "44613600"
+  ],
+  "value": "",
+  "winners": [
+   "MUNK Group"
+  ],
+  "tender_id": "oev:dff7c24c-79d5-4858-8086-b0bfe487b2ba",
+  "procedure": "Open",
+  "estimated_value": "",
+  "award_value": "",
+  "lowest_offer": "",
+  "highest_offer": "",
+  "offers": "1",
+  "criteria": [],
+  "duration": "",
+  "contract_date": "",
+  "framework": "",
+  "deposit": "",
+  "conditions": "",
+  "winner_info": [],
+  "kind": "dostawa pojemników",
+  "score": 4.0,
+  "matched": [
+   "Rollcontainer",
+   "CPV 44613600"
+  ],
+  "key": "oev:2f3030a2-256b-4592-9df1-5149d6ec59af-01",
+  "first_seen": "2026-12-25"
+ },
  "oev:379fae1d-46cd-4c02-8276-e2c28e0e0a25-01": {
   "source": "oev",
   "source_id": "379fae1d-46cd-4c02-8276-e2c28e0e0a25-01",
