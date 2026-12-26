@@ -2,10 +2,10 @@
 
 > **W skrócie**
 > - Otwarte przetargi: **1** — najbliższy termin: **25.01.2027** (Tirol Kliniken GmbH)
-> - Trafne zlecenia freelance: **20** (z ostatnich 7 dni: **2**)
+> - Trafne zlecenia freelance: **17** (z ostatnich 7 dni: **2**)
 > - Wyniki CSV do wyceny: **5** · czeka na wynik: **9**
 
-<sub>Otwarte: **1** · zlecenia freelance: **60** · zamknięte CSV: **14**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **16**</sub>
+<sub>Otwarte: **1** · zlecenia freelance: **57** · zamknięte CSV: **14**, z czego z wynikiem: **5** · sprzęt i serwis: **20** · inne: **16**</sub>
 
 ## 1. Otwarte przetargi
 
@@ -13,7 +13,7 @@
 
 #### [IT- und QM-Dienstleistungen](https://ted.europa.eu/en/notice/-/detail/878082-2026)
 
-**Tirol Kliniken GmbH** · AT · termin ofert: **25.01.2027** (**za 31 dni**) · score 10.0
+**Tirol Kliniken GmbH** · AT · termin ofert: **25.01.2027** (**za 30 dni**) · score 10.0
 
 - Wartość szacunkowa: 8 000 000 EUR
 - Tryb: ograniczony
@@ -26,7 +26,7 @@
 
 <sub>Ogłoszenia z portali freelance, nie przetargi: zwykle pośrednik, bez terminu — liczy się szybka odpowiedź. Najnowsze na górze.</sub>
 
-### Trafne (20)
+### Trafne (17)
 
 | Zlecenie | Firma / pośrednik | Gdzie · forma | Start · czas | Dodano |
 |---|---|---|---|---|
@@ -47,9 +47,6 @@
 | [Freelance: Senior GMP Manufacturing & AI Advisor für KI-Initiative im…](https://www.freelancermap.de/projekt/freelance-senior-gmp-manufacturing-und-ai-advisor-fuer-ki-initiative-im-pharmaumfeld) | Halian GmbH | kontrakt · 100% remote | start: ab sofort · 1 mies. | 16.11.2026 |
 | [1085339 CSV-Experte (Pharma) (m/w/d)](https://www.freelancermap.de/projekt/1085339-csv-experte-pharma-m-w-d) | SOLCOM GmbH | kontrakt · Zell (Kanton Luzern) | start: 30.11.2026 | 11.11.2026 |
 | [1085300 CSV-Experte (Pharma)](https://www.freelancermap.de/projekt/1085300-csv-experte-pharma) | SOLCOM GmbH | kontrakt · Zell (Kanton Luzern) | start: 30.11.2026 | 11.11.2026 |
-| [SAP X-Steps EXPERTE (m/w/d) – Mehrf. Implementierungserfahrung zwinge…](https://www.freelancermap.de/projekt/sap-x-steps-experte-m-w-d-mehrf-implementierungserfahrung-zwingend-erforderlich-s-4hana-pp-pi) | JF-CONSULTING | kontrakt · Grossraum Aalen, remote 20% | start: ab sofort · 3 mies. | 10.11.2026 |
-| [SAP PP-PI XSteps Berater und Entwickler, S/4HANA im Pharma-GMP-Umfeld](https://www.freelancermap.de/projekt/sap-pp-pi-xsteps-berater-und-entwickler-s-4hana-im-pharma-gmp-umfeld) | Effection Network | kontrakt · Düsseldorf, 100% remote | start: ab sofort · 9 mies. | 10.11.2026 |
-| [1085301 Senior CSV-Spezialist Pharma](https://www.freelancermap.de/projekt/1085301-senior-csv-spezialist-pharma) | SOLCOM GmbH | kontrakt · Zell (Kanton Luzern) | start: 30.11.2026 | 10.11.2026 |
 
 <details><summary>Słabiej dopasowane (40)</summary>
 
@@ -250,7 +247,7 @@
 
 | Kraj | Otwarte | Freelance | CSV | Sprzęt/serwis | Inne | Razem |
 |---|---:|---:|---:|---:|---:|---:|
-| DE | · | 60 | 4 | 9 | 8 | **81** |
+| DE | · | 57 | 4 | 9 | 8 | **78** |
 | PL | · | · | 7 | 3 | 4 | **14** |
 | CH | · | · | 1 | 2 | 1 | **4** |
 | BE | · | · | · | 1 | 2 | **3** |
